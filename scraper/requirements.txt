@@ -8,7 +8,9 @@ requests
 curl_cffi>=0.17.0
 # Pinned so it matches the Playwright Chromium baked into the Dockerfile
 # image (mcr.microsoft.com/playwright/python:v1.59.0-jammy). Bump both
-# together when you want a newer browser.
+# together when you want a newer browser — and check that the `runs-on`
+# Ubuntu version in .github/workflows/scrape.yml and scraper-health.yml (fix
+# job) is one the new Playwright can install Chromium on.
 playwright==1.59.*
 beautifulsoup4
 pytest

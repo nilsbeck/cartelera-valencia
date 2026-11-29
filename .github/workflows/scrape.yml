@@ -15,7 +15,10 @@ concurrency:
 
 jobs:
   scrape:
-    runs-on: ubuntu-latest
+    # Not ubuntu-latest: that is now Ubuntu 26.04, which Playwright 1.59
+    # (pinned in scraper/requirements.txt to match the Docker image) cannot
+    # install Chromium on. Move this forward when you bump Playwright.
+    runs-on: ubuntu-24.04
     permissions:
       contents: write
 
