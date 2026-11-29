@@ -154,7 +154,10 @@ jobs:
   fix:
     needs: check
     if: needs.check.outputs.status == 'broken' && needs.check.outputs.already_open != 'true'
-    runs-on: ubuntu-latest
+    # Not ubuntu-latest: that is now Ubuntu 26.04, which Playwright 1.59
+    # (pinned in scraper/requirements.txt to match the Docker image) cannot
+    # install Chromium on. Move this forward when you bump Playwright.
+    runs-on: ubuntu-24.04
     timeout-minutes: 60
     permissions:
       contents: write
