@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T07:00:00Z",
+  "updated_at": "2026-11-29T07:00:00Z",
   "movies": [
     {
       "id": "tmdb-791523",
@@ -11726,6 +11726,13 @@
           "date": "2026-12-04",
           "time": "19:25",
           "url": "https://kinepolis.es/movies/detail/35287/HO00006387/0/spider-man-brand-new-day"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-05",
+          "time": "19:30",
+          "url": "https://kinepolis.es/movies/detail/35287/HO00006387/0/spider-man-brand-new-day"
         }
       ]
     },
@@ -11754,6 +11761,20 @@
           "cinema": "yelmo",
           "language": "VOSE",
           "date": "2026-12-04",
+          "time": "18:00",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "ES",
+          "date": "2026-12-05",
+          "time": "20:00",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "VOSE",
+          "date": "2026-12-05",
           "time": "18:00",
           "url": "https://cineyelmo.com/es"
         }
@@ -16646,6 +16667,34 @@
           "date": "2026-12-05",
           "time": "21:00",
           "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/dune-parte-dos/1504/"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "VO",
+          "date": "2026-12-05",
+          "time": "16:15",
+          "url": "https://kinepolis.es/movies/detail/21341/HO00004848/0/dune-parte-dos"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-05",
+          "time": "20:00",
+          "url": "https://kinepolis.es/movies/detail/21341/HO00004847/0/dune-parte-dos"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "ES",
+          "date": "2026-12-05",
+          "time": "20:30",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "VOSE",
+          "date": "2026-12-05",
+          "time": "17:00",
+          "url": "https://cineyelmo.com/es"
         }
       ]
     },
@@ -16703,6 +16752,20 @@
           "date": "2026-12-05",
           "time": "18:00",
           "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/dune/237/"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-05",
+          "time": "16:15",
+          "url": "https://kinepolis.es/movies/detail/8387/HO00003237/0/dune"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "VO",
+          "date": "2026-12-05",
+          "time": "19:50",
+          "url": "https://kinepolis.es/movies/detail/8387/HO00003238/0/dune"
         }
       ]
     },
@@ -16826,28 +16889,13 @@
           "date": "2026-12-03",
           "time": "18:05",
           "url": "https://cineyelmo.com/es"
-        }
-      ]
-    },
-    {
-      "id": "tmdb-1585239",
-      "title": "Club Kid",
-      "title_local": "Club Kid",
-      "poster": "posters/club-kid.jpg",
-      "rating": 7.9,
-      "duration": 122,
-      "genres": [
-        "Comedia",
-        "Drama"
-      ],
-      "trailer_youtube_id": "guKEdb_iRXw",
-      "showtimes": [
+        },
         {
-          "cinema": "kinepolis",
-          "language": "ES",
-          "date": "2026-11-28",
-          "time": "19:00",
-          "url": "https://kinepolis.es/movies/detail/38909/HO00006802/0/club-kid"
+          "cinema": "yelmo",
+          "language": "VOSE",
+          "date": "2026-11-29",
+          "time": "16:10",
+          "url": "https://cineyelmo.com/es"
         }
       ]
     },
@@ -20299,6 +20347,13 @@
           "date": "2026-12-03",
           "time": "20:40",
           "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "ES",
+          "date": "2026-11-29",
+          "time": "15:45",
+          "url": "https://cineyelmo.com/es"
         }
       ]
     },
@@ -20381,6 +20436,20 @@
           "cinema": "dor",
           "language": "ES",
           "date": "2026-12-04",
+          "time": "22:10",
+          "url": "https://www.reservaentradas.com/cine/valencia/cinestudiodor"
+        },
+        {
+          "cinema": "dor",
+          "language": "ES",
+          "date": "2026-12-05",
+          "time": "18:10",
+          "url": "https://www.reservaentradas.com/cine/valencia/cinestudiodor"
+        },
+        {
+          "cinema": "dor",
+          "language": "ES",
+          "date": "2026-12-05",
           "time": "22:10",
           "url": "https://www.reservaentradas.com/cine/valencia/cinestudiodor"
         }
@@ -22162,6 +22231,13 @@
           "date": "2026-11-29",
           "time": "21:00",
           "url": "https://tickets.ocinepremiumaqua.es/?nocap=1#/DetallPelicula/11143"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "ES",
+          "date": "2026-11-29",
+          "time": "18:05",
+          "url": "https://cineyelmo.com/es"
         }
       ]
     },
@@ -23238,6 +23314,13 @@
           "date": "2026-11-29",
           "time": "15:45",
           "url": "https://tickets.ocinepremiumaqua.es/?nocap=1#/DetallPelicula/11236"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "ES",
+          "date": "2026-11-29",
+          "time": "22:35",
+          "url": "https://cineyelmo.com/es"
         }
       ]
     },
@@ -26509,6 +26592,20 @@
           "cinema": "dor",
           "language": "VO",
           "date": "2026-12-04",
+          "time": "20:30",
+          "url": "https://www.reservaentradas.com/cine/valencia/cinestudiodor"
+        },
+        {
+          "cinema": "dor",
+          "language": "VO",
+          "date": "2026-12-05",
+          "time": "16:30",
+          "url": "https://www.reservaentradas.com/cine/valencia/cinestudiodor"
+        },
+        {
+          "cinema": "dor",
+          "language": "VO",
+          "date": "2026-12-05",
           "time": "20:30",
           "url": "https://www.reservaentradas.com/cine/valencia/cinestudiodor"
         }
@@ -54917,25 +55014,6 @@
       ]
     },
     {
-      "id": "local-babelitos-el-secreto-del-herrerillo",
-      "title": "Babelitos – El secreto del herrerillo",
-      "title_local": "Babelitos – El secreto del herrerillo",
-      "poster": null,
-      "rating": null,
-      "duration": null,
-      "genres": [],
-      "trailer_youtube_id": null,
-      "showtimes": [
-        {
-          "cinema": "babel",
-          "language": "VO",
-          "date": "2026-11-28",
-          "time": "12:00",
-          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/babelitos-el-secreto-del-herrerillo/68445/?step=2"
-        }
-      ]
-    },
-    {
       "id": "tmdb-1550356",
       "title": "El Director",
       "title_local": "El Director",
@@ -57214,277 +57292,6 @@
           "date": "2026-12-03",
           "time": "22:05",
           "url": "https://cineyelmo.com/es"
-        }
-      ]
-    },
-    {
-      "id": "tmdb-1740884",
-      "title": "Un hombre en un puente",
-      "title_local": "Un hombre en un puente",
-      "poster": "posters/un-hombre-en-un-puente.jpg",
-      "rating": null,
-      "duration": 116,
-      "genres": [
-        "Drama"
-      ],
-      "trailer_youtube_id": null,
-      "showtimes": [
-        {
-          "cinema": "yelmo",
-          "language": "ES",
-          "date": "2026-11-27",
-          "time": "20:20",
-          "url": "https://cineyelmo.com/es"
-        },
-        {
-          "cinema": "yelmo",
-          "language": "ES",
-          "date": "2026-11-28",
-          "time": "20:20",
-          "url": "https://cineyelmo.com/es"
-        },
-        {
-          "cinema": "yelmo",
-          "language": "ES",
-          "date": "2026-11-29",
-          "time": "20:20",
-          "url": "https://cineyelmo.com/es"
-        },
-        {
-          "cinema": "yelmo",
-          "language": "ES",
-          "date": "2026-11-30",
-          "time": "20:20",
-          "url": "https://cineyelmo.com/es"
-        },
-        {
-          "cinema": "yelmo",
-          "language": "ES",
-          "date": "2026-12-01",
-          "time": "17:35",
-          "url": "https://cineyelmo.com/es"
-        },
-        {
-          "cinema": "abc_park",
-          "language": "ES",
-          "date": "2026-11-27",
-          "time": "16:00",
-          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/un-hombre-en-un-puente/3605/"
-        },
-        {
-          "cinema": "abc_park",
-          "language": "ES",
-          "date": "2026-11-28",
-          "time": "16:00",
-          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/un-hombre-en-un-puente/3605/"
-        },
-        {
-          "cinema": "abc_park",
-          "language": "ES",
-          "date": "2026-11-29",
-          "time": "16:00",
-          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/un-hombre-en-un-puente/3605/"
-        },
-        {
-          "cinema": "abc_park",
-          "language": "ES",
-          "date": "2026-11-30",
-          "time": "16:00",
-          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/un-hombre-en-un-puente/3605/"
-        },
-        {
-          "cinema": "abc_park",
-          "language": "ES",
-          "date": "2026-12-02",
-          "time": "16:00",
-          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/un-hombre-en-un-puente/3605/"
-        },
-        {
-          "cinema": "abc_park",
-          "language": "ES",
-          "date": "2026-12-03",
-          "time": "16:00",
-          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/un-hombre-en-un-puente/3605/"
-        },
-        {
-          "cinema": "babel",
-          "language": "ES",
-          "date": "2026-11-27",
-          "time": "18:00",
-          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/un-hombre-en-un-puente/68330/?step=2"
-        },
-        {
-          "cinema": "babel",
-          "language": "ES",
-          "date": "2026-11-28",
-          "time": "18:00",
-          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/un-hombre-en-un-puente/68347/?step=2"
-        },
-        {
-          "cinema": "babel",
-          "language": "ES",
-          "date": "2026-11-29",
-          "time": "18:00",
-          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/un-hombre-en-un-puente/68366/?step=2"
-        },
-        {
-          "cinema": "babel",
-          "language": "ES",
-          "date": "2026-11-30",
-          "time": "18:00",
-          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/un-hombre-en-un-puente/68384/?step=2"
-        },
-        {
-          "cinema": "babel",
-          "language": "ES",
-          "date": "2026-12-01",
-          "time": "18:00",
-          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/un-hombre-en-un-puente/68402/?step=2"
-        },
-        {
-          "cinema": "babel",
-          "language": "ES",
-          "date": "2026-12-01",
-          "time": "22:00",
-          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/un-hombre-en-un-puente/68389/?step=2"
-        },
-        {
-          "cinema": "babel",
-          "language": "ES",
-          "date": "2026-12-02",
-          "time": "18:00",
-          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/un-hombre-en-un-puente/68421/?step=2"
-        },
-        {
-          "cinema": "yelmo",
-          "language": "ES",
-          "date": "2026-12-02",
-          "time": "20:20",
-          "url": "https://cineyelmo.com/es"
-        },
-        {
-          "cinema": "babel",
-          "language": "ES",
-          "date": "2026-12-03",
-          "time": "18:00",
-          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/un-hombre-en-un-puente/68439/?step=2"
-        },
-        {
-          "cinema": "mn4",
-          "language": "ES",
-          "date": "2026-11-27",
-          "time": "20:00",
-          "url": "https://www.reservaentradas.com/entrada/valencia/cinesmn4/un-hombre-en-un-puente/93893/?step=2"
-        },
-        {
-          "cinema": "mn4",
-          "language": "ES",
-          "date": "2026-11-27",
-          "time": "22:20",
-          "url": "https://www.reservaentradas.com/entrada/valencia/cinesmn4/un-hombre-en-un-puente/93894/?step=2"
-        },
-        {
-          "cinema": "mn4",
-          "language": "ES",
-          "date": "2026-11-28",
-          "time": "20:00",
-          "url": "https://www.reservaentradas.com/entrada/valencia/cinesmn4/un-hombre-en-un-puente/93895/?step=2"
-        },
-        {
-          "cinema": "mn4",
-          "language": "ES",
-          "date": "2026-11-28",
-          "time": "22:20",
-          "url": "https://www.reservaentradas.com/entrada/valencia/cinesmn4/un-hombre-en-un-puente/93896/?step=2"
-        },
-        {
-          "cinema": "mn4",
-          "language": "ES",
-          "date": "2026-11-29",
-          "time": "20:00",
-          "url": "https://www.reservaentradas.com/entrada/valencia/cinesmn4/un-hombre-en-un-puente/93897/?step=2"
-        },
-        {
-          "cinema": "mn4",
-          "language": "ES",
-          "date": "2026-11-29",
-          "time": "22:20",
-          "url": "https://www.reservaentradas.com/entrada/valencia/cinesmn4/un-hombre-en-un-puente/93898/?step=2"
-        },
-        {
-          "cinema": "mn4",
-          "language": "ES",
-          "date": "2026-11-30",
-          "time": "20:00",
-          "url": "https://www.reservaentradas.com/entrada/valencia/cinesmn4/un-hombre-en-un-puente/93899/?step=2"
-        },
-        {
-          "cinema": "mn4",
-          "language": "ES",
-          "date": "2026-11-30",
-          "time": "22:20",
-          "url": "https://www.reservaentradas.com/entrada/valencia/cinesmn4/un-hombre-en-un-puente/93900/?step=2"
-        },
-        {
-          "cinema": "mn4",
-          "language": "ES",
-          "date": "2026-12-01",
-          "time": "20:00",
-          "url": "https://www.reservaentradas.com/entrada/valencia/cinesmn4/un-hombre-en-un-puente/93901/?step=2"
-        },
-        {
-          "cinema": "mn4",
-          "language": "ES",
-          "date": "2026-12-01",
-          "time": "22:20",
-          "url": "https://www.reservaentradas.com/entrada/valencia/cinesmn4/un-hombre-en-un-puente/93902/?step=2"
-        },
-        {
-          "cinema": "mn4",
-          "language": "ES",
-          "date": "2026-12-02",
-          "time": "20:00",
-          "url": "https://www.reservaentradas.com/entrada/valencia/cinesmn4/un-hombre-en-un-puente/93903/?step=2"
-        },
-        {
-          "cinema": "mn4",
-          "language": "ES",
-          "date": "2026-12-02",
-          "time": "22:20",
-          "url": "https://www.reservaentradas.com/entrada/valencia/cinesmn4/un-hombre-en-un-puente/93904/?step=2"
-        },
-        {
-          "cinema": "mn4",
-          "language": "ES",
-          "date": "2026-12-03",
-          "time": "22:20",
-          "url": "https://www.reservaentradas.com/entrada/valencia/cinesmn4/un-hombre-en-un-puente/93905/?step=2"
-        },
-        {
-          "cinema": "yelmo",
-          "language": "ES",
-          "date": "2026-12-03",
-          "time": "20:20",
-          "url": "https://cineyelmo.com/es"
-        }
-      ]
-    },
-    {
-      "id": "local-lorca-en-babel-la-bola-negra",
-      "title": "Lorca en Babel –  La bola negra",
-      "title_local": "Lorca en Babel –  La bola negra",
-      "poster": null,
-      "rating": null,
-      "duration": null,
-      "genres": [],
-      "trailer_youtube_id": null,
-      "showtimes": [
-        {
-          "cinema": "babel",
-          "language": "ES",
-          "date": "2026-11-28",
-          "time": "18:30",
-          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/lorca-en-babel-la-bola-negra/68161/?step=2"
         }
       ]
     },
@@ -61503,6 +61310,265 @@
           "date": "2026-12-03",
           "time": "22:00",
           "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "ES",
+          "date": "2026-11-29",
+          "time": "16:15",
+          "url": "https://cineyelmo.com/es"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-1740884",
+      "title": "Un hombre en un puente",
+      "title_local": "Un hombre en un puente",
+      "poster": "posters/un-hombre-en-un-puente.jpg",
+      "rating": null,
+      "duration": 116,
+      "genres": [
+        "Drama"
+      ],
+      "trailer_youtube_id": null,
+      "showtimes": [
+        {
+          "cinema": "yelmo",
+          "language": "ES",
+          "date": "2026-11-27",
+          "time": "20:20",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "ES",
+          "date": "2026-11-28",
+          "time": "20:20",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "ES",
+          "date": "2026-11-29",
+          "time": "20:20",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "ES",
+          "date": "2026-11-30",
+          "time": "20:20",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "ES",
+          "date": "2026-12-01",
+          "time": "17:35",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "abc_park",
+          "language": "ES",
+          "date": "2026-11-27",
+          "time": "16:00",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/un-hombre-en-un-puente/3605/"
+        },
+        {
+          "cinema": "abc_park",
+          "language": "ES",
+          "date": "2026-11-28",
+          "time": "16:00",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/un-hombre-en-un-puente/3605/"
+        },
+        {
+          "cinema": "abc_park",
+          "language": "ES",
+          "date": "2026-11-29",
+          "time": "16:00",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/un-hombre-en-un-puente/3605/"
+        },
+        {
+          "cinema": "abc_park",
+          "language": "ES",
+          "date": "2026-11-30",
+          "time": "16:00",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/un-hombre-en-un-puente/3605/"
+        },
+        {
+          "cinema": "abc_park",
+          "language": "ES",
+          "date": "2026-12-02",
+          "time": "16:00",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/un-hombre-en-un-puente/3605/"
+        },
+        {
+          "cinema": "abc_park",
+          "language": "ES",
+          "date": "2026-12-03",
+          "time": "16:00",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/un-hombre-en-un-puente/3605/"
+        },
+        {
+          "cinema": "babel",
+          "language": "ES",
+          "date": "2026-11-27",
+          "time": "18:00",
+          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/un-hombre-en-un-puente/68330/?step=2"
+        },
+        {
+          "cinema": "babel",
+          "language": "ES",
+          "date": "2026-11-28",
+          "time": "18:00",
+          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/un-hombre-en-un-puente/68347/?step=2"
+        },
+        {
+          "cinema": "babel",
+          "language": "ES",
+          "date": "2026-11-29",
+          "time": "18:00",
+          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/un-hombre-en-un-puente/68366/?step=2"
+        },
+        {
+          "cinema": "babel",
+          "language": "ES",
+          "date": "2026-11-30",
+          "time": "18:00",
+          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/un-hombre-en-un-puente/68384/?step=2"
+        },
+        {
+          "cinema": "babel",
+          "language": "ES",
+          "date": "2026-12-01",
+          "time": "18:00",
+          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/un-hombre-en-un-puente/68402/?step=2"
+        },
+        {
+          "cinema": "babel",
+          "language": "ES",
+          "date": "2026-12-01",
+          "time": "22:00",
+          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/un-hombre-en-un-puente/68389/?step=2"
+        },
+        {
+          "cinema": "babel",
+          "language": "ES",
+          "date": "2026-12-02",
+          "time": "18:00",
+          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/un-hombre-en-un-puente/68421/?step=2"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "ES",
+          "date": "2026-12-02",
+          "time": "20:20",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "babel",
+          "language": "ES",
+          "date": "2026-12-03",
+          "time": "18:00",
+          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/un-hombre-en-un-puente/68439/?step=2"
+        },
+        {
+          "cinema": "mn4",
+          "language": "ES",
+          "date": "2026-11-27",
+          "time": "20:00",
+          "url": "https://www.reservaentradas.com/entrada/valencia/cinesmn4/un-hombre-en-un-puente/93893/?step=2"
+        },
+        {
+          "cinema": "mn4",
+          "language": "ES",
+          "date": "2026-11-27",
+          "time": "22:20",
+          "url": "https://www.reservaentradas.com/entrada/valencia/cinesmn4/un-hombre-en-un-puente/93894/?step=2"
+        },
+        {
+          "cinema": "mn4",
+          "language": "ES",
+          "date": "2026-11-28",
+          "time": "20:00",
+          "url": "https://www.reservaentradas.com/entrada/valencia/cinesmn4/un-hombre-en-un-puente/93895/?step=2"
+        },
+        {
+          "cinema": "mn4",
+          "language": "ES",
+          "date": "2026-11-28",
+          "time": "22:20",
+          "url": "https://www.reservaentradas.com/entrada/valencia/cinesmn4/un-hombre-en-un-puente/93896/?step=2"
+        },
+        {
+          "cinema": "mn4",
+          "language": "ES",
+          "date": "2026-11-29",
+          "time": "20:00",
+          "url": "https://www.reservaentradas.com/entrada/valencia/cinesmn4/un-hombre-en-un-puente/93897/?step=2"
+        },
+        {
+          "cinema": "mn4",
+          "language": "ES",
+          "date": "2026-11-29",
+          "time": "22:20",
+          "url": "https://www.reservaentradas.com/entrada/valencia/cinesmn4/un-hombre-en-un-puente/93898/?step=2"
+        },
+        {
+          "cinema": "mn4",
+          "language": "ES",
+          "date": "2026-11-30",
+          "time": "20:00",
+          "url": "https://www.reservaentradas.com/entrada/valencia/cinesmn4/un-hombre-en-un-puente/93899/?step=2"
+        },
+        {
+          "cinema": "mn4",
+          "language": "ES",
+          "date": "2026-11-30",
+          "time": "22:20",
+          "url": "https://www.reservaentradas.com/entrada/valencia/cinesmn4/un-hombre-en-un-puente/93900/?step=2"
+        },
+        {
+          "cinema": "mn4",
+          "language": "ES",
+          "date": "2026-12-01",
+          "time": "20:00",
+          "url": "https://www.reservaentradas.com/entrada/valencia/cinesmn4/un-hombre-en-un-puente/93901/?step=2"
+        },
+        {
+          "cinema": "mn4",
+          "language": "ES",
+          "date": "2026-12-01",
+          "time": "22:20",
+          "url": "https://www.reservaentradas.com/entrada/valencia/cinesmn4/un-hombre-en-un-puente/93902/?step=2"
+        },
+        {
+          "cinema": "mn4",
+          "language": "ES",
+          "date": "2026-12-02",
+          "time": "20:00",
+          "url": "https://www.reservaentradas.com/entrada/valencia/cinesmn4/un-hombre-en-un-puente/93903/?step=2"
+        },
+        {
+          "cinema": "mn4",
+          "language": "ES",
+          "date": "2026-12-02",
+          "time": "22:20",
+          "url": "https://www.reservaentradas.com/entrada/valencia/cinesmn4/un-hombre-en-un-puente/93904/?step=2"
+        },
+        {
+          "cinema": "mn4",
+          "language": "ES",
+          "date": "2026-12-03",
+          "time": "22:20",
+          "url": "https://www.reservaentradas.com/entrada/valencia/cinesmn4/un-hombre-en-un-puente/93905/?step=2"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "ES",
+          "date": "2026-12-03",
+          "time": "20:20",
+          "url": "https://cineyelmo.com/es"
         }
       ]
     },
@@ -61639,6 +61705,25 @@
       ]
     },
     {
+      "id": "local-wilder-cinema-nebraska",
+      "title": "Wilder Cinema – Nebraska",
+      "title_local": "Wilder Cinema – Nebraska",
+      "poster": null,
+      "rating": null,
+      "duration": null,
+      "genres": [],
+      "trailer_youtube_id": null,
+      "showtimes": [
+        {
+          "cinema": "babel",
+          "language": "ES",
+          "date": "2026-12-14",
+          "time": "20:15",
+          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/wilder-cinema-nebraska/68485/?step=2"
+        }
+      ]
+    },
+    {
       "id": "local-dune-parte-tres-preestrenos-exclusivos",
       "title": "Dune: Parte Tres – Preestrenos exclusivos",
       "title_local": "Dune: Parte Tres – Preestrenos exclusivos",
@@ -61680,6 +61765,44 @@
           "date": "2026-12-21",
           "time": "19:30",
           "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/morfilm-cuando-harry-encontro-a-sally/68308/?step=2"
+        }
+      ]
+    },
+    {
+      "id": "local-wilder-cinema-que-bello-es-vivir",
+      "title": "Wilder Cinema – ¡Qué bello es vivir!",
+      "title_local": "Wilder Cinema – ¡Qué bello es vivir!",
+      "poster": null,
+      "rating": null,
+      "duration": null,
+      "genres": [],
+      "trailer_youtube_id": null,
+      "showtimes": [
+        {
+          "cinema": "babel",
+          "language": "ES",
+          "date": "2026-12-21",
+          "time": "20:15",
+          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/wilder-cinema-iexcl-que-bello-es-vivir/68487/?step=2"
+        }
+      ]
+    },
+    {
+      "id": "local-wilder-cinema-fanny-y-alexander",
+      "title": "Wilder Cinema – Fanny y Alexander",
+      "title_local": "Wilder Cinema – Fanny y Alexander",
+      "poster": null,
+      "rating": null,
+      "duration": null,
+      "genres": [],
+      "trailer_youtube_id": null,
+      "showtimes": [
+        {
+          "cinema": "babel",
+          "language": "ES",
+          "date": "2026-12-28",
+          "time": "20:15",
+          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/wilder-cinema-fanny-y-alexander/68486/?step=2"
         }
       ]
     },
@@ -67835,6 +67958,34 @@
           "date": "2026-12-04",
           "time": "20:35",
           "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "ES",
+          "date": "2026-11-29",
+          "time": "17:50",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "ES",
+          "date": "2026-12-05",
+          "time": "15:45",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "ES",
+          "date": "2026-12-05",
+          "time": "18:10",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "ES",
+          "date": "2026-12-05",
+          "time": "20:35",
+          "url": "https://cineyelmo.com/es"
         }
       ]
     },
@@ -72695,6 +72846,13 @@
           "date": "2026-11-29",
           "time": "21:15",
           "url": "https://tickets.ocinepremiumaqua.es/?nocap=1#/DetallPelicula/10874"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "VOSE",
+          "date": "2026-11-29",
+          "time": "20:05",
+          "url": "https://cineyelmo.com/es"
         }
       ]
     },
@@ -72884,6 +73042,175 @@
           "date": "2026-12-03",
           "time": "16:15",
           "url": "https://kinepolis.es/movies/detail/39130/HO00006783/0/las-nuevas-desventuras-de-cliff-booth"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-1228569",
+      "title": "Hora y veinte",
+      "title_local": "Hora y veinte",
+      "poster": "posters/hora-y-veinte.jpg",
+      "rating": null,
+      "duration": 80,
+      "genres": [
+        "Crimen",
+        "Suspense"
+      ],
+      "trailer_youtube_id": null,
+      "showtimes": [
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-11-28",
+          "time": "16:45",
+          "url": "https://kinepolis.es/movies/detail/39757/HO00006804/0/hora-y-veinte"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-11-28",
+          "time": "19:30",
+          "url": "https://kinepolis.es/movies/detail/39757/HO00006804/0/hora-y-veinte"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-11-29",
+          "time": "16:45",
+          "url": "https://kinepolis.es/movies/detail/39757/HO00006804/0/hora-y-veinte"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-11-29",
+          "time": "19:30",
+          "url": "https://kinepolis.es/movies/detail/39757/HO00006804/0/hora-y-veinte"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-11-27",
+          "time": "19:30",
+          "url": "https://kinepolis.es/movies/detail/39757/HO00006804/0/hora-y-veinte"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-11-30",
+          "time": "15:30",
+          "url": "https://kinepolis.es/movies/detail/39757/HO00006804/0/hora-y-veinte"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-11-30",
+          "time": "21:00",
+          "url": "https://kinepolis.es/movies/detail/39757/HO00006804/0/hora-y-veinte"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-01",
+          "time": "21:00",
+          "url": "https://kinepolis.es/movies/detail/39757/HO00006804/0/hora-y-veinte"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-01",
+          "time": "16:00",
+          "url": "https://kinepolis.es/movies/detail/39757/HO00006804/0/hora-y-veinte"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-11-27",
+          "time": "16:45",
+          "url": "https://kinepolis.es/movies/detail/39757/HO00006804/0/hora-y-veinte"
+        },
+        {
+          "cinema": "abc_park",
+          "language": "ES",
+          "date": "2026-11-27",
+          "time": "19:40",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/hora-y-veinte/3599/"
+        },
+        {
+          "cinema": "abc_park",
+          "language": "ES",
+          "date": "2026-11-28",
+          "time": "19:40",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/hora-y-veinte/3599/"
+        },
+        {
+          "cinema": "abc_park",
+          "language": "ES",
+          "date": "2026-11-29",
+          "time": "19:40",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/hora-y-veinte/3599/"
+        },
+        {
+          "cinema": "abc_park",
+          "language": "ES",
+          "date": "2026-11-30",
+          "time": "19:55",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/hora-y-veinte/3599/"
+        },
+        {
+          "cinema": "abc_park",
+          "language": "ES",
+          "date": "2026-12-01",
+          "time": "16:00",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/hora-y-veinte/3599/"
+        },
+        {
+          "cinema": "abc_park",
+          "language": "ES",
+          "date": "2026-12-02",
+          "time": "20:00",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/hora-y-veinte/3599/"
+        },
+        {
+          "cinema": "abc_park",
+          "language": "ES",
+          "date": "2026-12-03",
+          "time": "16:00",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/hora-y-veinte/3599/"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-02",
+          "time": "21:00",
+          "url": "https://kinepolis.es/movies/detail/39757/HO00006804/0/hora-y-veinte"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-02",
+          "time": "15:30",
+          "url": "https://kinepolis.es/movies/detail/39757/HO00006804/0/hora-y-veinte"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-11-29",
+          "time": "19:10",
+          "url": "https://kinepolis.es/movies/detail/39757/HO00006804/0/hora-y-veinte"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-03",
+          "time": "15:30",
+          "url": "https://kinepolis.es/movies/detail/39757/HO00006804/0/hora-y-veinte"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-03",
+          "time": "21:00",
+          "url": "https://kinepolis.es/movies/detail/39757/HO00006804/0/hora-y-veinte"
         }
       ]
     },
@@ -81513,175 +81840,6 @@
       ]
     },
     {
-      "id": "tmdb-1228569",
-      "title": "Hora y veinte",
-      "title_local": "Hora y veinte",
-      "poster": "posters/hora-y-veinte.jpg",
-      "rating": null,
-      "duration": 80,
-      "genres": [
-        "Crimen",
-        "Suspense"
-      ],
-      "trailer_youtube_id": null,
-      "showtimes": [
-        {
-          "cinema": "kinepolis",
-          "language": "ES",
-          "date": "2026-11-28",
-          "time": "16:45",
-          "url": "https://kinepolis.es/movies/detail/39757/HO00006804/0/hora-y-veinte"
-        },
-        {
-          "cinema": "kinepolis",
-          "language": "ES",
-          "date": "2026-11-28",
-          "time": "19:30",
-          "url": "https://kinepolis.es/movies/detail/39757/HO00006804/0/hora-y-veinte"
-        },
-        {
-          "cinema": "kinepolis",
-          "language": "ES",
-          "date": "2026-11-29",
-          "time": "16:45",
-          "url": "https://kinepolis.es/movies/detail/39757/HO00006804/0/hora-y-veinte"
-        },
-        {
-          "cinema": "kinepolis",
-          "language": "ES",
-          "date": "2026-11-29",
-          "time": "19:30",
-          "url": "https://kinepolis.es/movies/detail/39757/HO00006804/0/hora-y-veinte"
-        },
-        {
-          "cinema": "kinepolis",
-          "language": "ES",
-          "date": "2026-11-27",
-          "time": "19:30",
-          "url": "https://kinepolis.es/movies/detail/39757/HO00006804/0/hora-y-veinte"
-        },
-        {
-          "cinema": "kinepolis",
-          "language": "ES",
-          "date": "2026-11-30",
-          "time": "15:30",
-          "url": "https://kinepolis.es/movies/detail/39757/HO00006804/0/hora-y-veinte"
-        },
-        {
-          "cinema": "kinepolis",
-          "language": "ES",
-          "date": "2026-11-30",
-          "time": "21:00",
-          "url": "https://kinepolis.es/movies/detail/39757/HO00006804/0/hora-y-veinte"
-        },
-        {
-          "cinema": "kinepolis",
-          "language": "ES",
-          "date": "2026-12-01",
-          "time": "21:00",
-          "url": "https://kinepolis.es/movies/detail/39757/HO00006804/0/hora-y-veinte"
-        },
-        {
-          "cinema": "kinepolis",
-          "language": "ES",
-          "date": "2026-12-01",
-          "time": "16:00",
-          "url": "https://kinepolis.es/movies/detail/39757/HO00006804/0/hora-y-veinte"
-        },
-        {
-          "cinema": "kinepolis",
-          "language": "ES",
-          "date": "2026-11-27",
-          "time": "16:45",
-          "url": "https://kinepolis.es/movies/detail/39757/HO00006804/0/hora-y-veinte"
-        },
-        {
-          "cinema": "abc_park",
-          "language": "ES",
-          "date": "2026-11-27",
-          "time": "19:40",
-          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/hora-y-veinte/3599/"
-        },
-        {
-          "cinema": "abc_park",
-          "language": "ES",
-          "date": "2026-11-28",
-          "time": "19:40",
-          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/hora-y-veinte/3599/"
-        },
-        {
-          "cinema": "abc_park",
-          "language": "ES",
-          "date": "2026-11-29",
-          "time": "19:40",
-          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/hora-y-veinte/3599/"
-        },
-        {
-          "cinema": "abc_park",
-          "language": "ES",
-          "date": "2026-11-30",
-          "time": "19:55",
-          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/hora-y-veinte/3599/"
-        },
-        {
-          "cinema": "abc_park",
-          "language": "ES",
-          "date": "2026-12-01",
-          "time": "16:00",
-          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/hora-y-veinte/3599/"
-        },
-        {
-          "cinema": "abc_park",
-          "language": "ES",
-          "date": "2026-12-02",
-          "time": "20:00",
-          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/hora-y-veinte/3599/"
-        },
-        {
-          "cinema": "abc_park",
-          "language": "ES",
-          "date": "2026-12-03",
-          "time": "16:00",
-          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/hora-y-veinte/3599/"
-        },
-        {
-          "cinema": "kinepolis",
-          "language": "ES",
-          "date": "2026-12-02",
-          "time": "21:00",
-          "url": "https://kinepolis.es/movies/detail/39757/HO00006804/0/hora-y-veinte"
-        },
-        {
-          "cinema": "kinepolis",
-          "language": "ES",
-          "date": "2026-12-02",
-          "time": "15:30",
-          "url": "https://kinepolis.es/movies/detail/39757/HO00006804/0/hora-y-veinte"
-        },
-        {
-          "cinema": "kinepolis",
-          "language": "ES",
-          "date": "2026-11-29",
-          "time": "19:10",
-          "url": "https://kinepolis.es/movies/detail/39757/HO00006804/0/hora-y-veinte"
-        },
-        {
-          "cinema": "kinepolis",
-          "language": "ES",
-          "date": "2026-12-03",
-          "time": "15:30",
-          "url": "https://kinepolis.es/movies/detail/39757/HO00006804/0/hora-y-veinte"
-        },
-        {
-          "cinema": "kinepolis",
-          "language": "ES",
-          "date": "2026-12-03",
-          "time": "21:00",
-          "url": "https://kinepolis.es/movies/detail/39757/HO00006804/0/hora-y-veinte"
-        }
-      ]
-    },
-    {
       "id": "local-cine-a-ciegas",
       "title": "CINE A CIEGAS",
       "title_local": "CINE A CIEGAS",
@@ -88112,6 +88270,25 @@
       ]
     },
     {
+      "id": "local-samson-et-dalila-saint-saens-met-live-26-27",
+      "title": "SAMSON ET DALILA (Saint-Saëns) - MET LIVE 26-27",
+      "title_local": "SAMSON ET DALILA (Saint-Saëns) - MET LIVE 26-27",
+      "poster": null,
+      "rating": null,
+      "duration": null,
+      "genres": [],
+      "trailer_youtube_id": null,
+      "showtimes": [
+        {
+          "cinema": "yelmo",
+          "language": "VOSE",
+          "date": "2026-12-05",
+          "time": "18:00",
+          "url": "https://cineyelmo.com/es"
+        }
+      ]
+    },
+    {
       "id": "tmdb-1831171",
       "title": "EL CIELO ES PARA SIEMPRE",
       "title_local": "El cielo es para siempre",
@@ -88162,6 +88339,34 @@
           "date": "2026-12-03",
           "time": "16:10",
           "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/el-cielo-es-para-siempre/3561/"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-1824086",
+      "title": "NMIXX 1ST WORLD TOUR  EPISODE 1: ZERO FRONTIER  FINALE IN INCHEON Live Viewing",
+      "title_local": "NMIXX 1ST WORLD TOUR 〈EPISODE 1: ZERO FRONTIER〉 FINALE IN INCHEON LIVE VIEWING",
+      "poster": "posters/nmixx-1st-world-tour-episode-1-zero-frontier-finale-in-incheon-live-viewing.jpg",
+      "rating": null,
+      "duration": 210,
+      "genres": [
+        "Música"
+      ],
+      "trailer_youtube_id": null,
+      "showtimes": [
+        {
+          "cinema": "abc_park",
+          "language": "VOSE",
+          "date": "2026-11-29",
+          "time": "14:00",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/nmixx-1st-world-tour-episode-1-zero-frontier-finale-in-incheon-live-viewing/3597/"
+        },
+        {
+          "cinema": "abc_park",
+          "language": "VOSE",
+          "date": "2026-12-01",
+          "time": "18:00",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/nmixx-1st-world-tour-episode-1-zero-frontier-finale-in-incheon-live-viewing/3597/"
         }
       ]
     },
@@ -88296,34 +88501,6 @@
           "date": "2026-12-03",
           "time": "22:15",
           "url": "https://www.reservaentradas.com/sesiones/xirivella/abcgranturia/para-vivir-el-implacable-tiempo-de-pablo-milanes/3565/"
-        }
-      ]
-    },
-    {
-      "id": "tmdb-1824086",
-      "title": "NMIXX 1ST WORLD TOUR  EPISODE 1: ZERO FRONTIER  FINALE IN INCHEON Live Viewing",
-      "title_local": "NMIXX 1ST WORLD TOUR 〈EPISODE 1: ZERO FRONTIER〉 FINALE IN INCHEON LIVE VIEWING",
-      "poster": "posters/nmixx-1st-world-tour-episode-1-zero-frontier-finale-in-incheon-live-viewing.jpg",
-      "rating": null,
-      "duration": 210,
-      "genres": [
-        "Música"
-      ],
-      "trailer_youtube_id": null,
-      "showtimes": [
-        {
-          "cinema": "abc_park",
-          "language": "VOSE",
-          "date": "2026-11-29",
-          "time": "14:00",
-          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/nmixx-1st-world-tour-episode-1-zero-frontier-finale-in-incheon-live-viewing/3597/"
-        },
-        {
-          "cinema": "abc_park",
-          "language": "VOSE",
-          "date": "2026-12-01",
-          "time": "18:00",
-          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/nmixx-1st-world-tour-episode-1-zero-frontier-finale-in-incheon-live-viewing/3597/"
         }
       ]
     },
