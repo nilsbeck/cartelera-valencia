@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T07:00:00Z",
+  "updated_at": "2026-12-12T07:00:00Z",
   "movies": [
     {
       "id": "tmdb-1408207",
@@ -11384,6 +11384,315 @@
     },
     {
       "id": "tmdb-693134",
+      "title": "Dune",
+      "title_local": "Dune: Parte dos",
+      "poster": "posters/dune.jpg",
+      "rating": 8.1,
+      "duration": 167,
+      "genres": [
+        "Ciencia ficción",
+        "Aventura"
+      ],
+      "trailer_youtube_id": "U2Qp5pL3ovA",
+      "showtimes": [
+        {
+          "cinema": "kinepolis",
+          "language": "VO",
+          "date": "2026-12-04",
+          "time": "16:30",
+          "url": "https://kinepolis.es/movies/detail/8387/HO00003238/0/dune"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-04",
+          "time": "19:45",
+          "url": "https://kinepolis.es/movies/detail/8387/HO00003237/0/dune"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "ES",
+          "date": "2026-12-04",
+          "time": "20:30",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "VOSE",
+          "date": "2026-12-04",
+          "time": "17:15",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "abc_park",
+          "language": "VOSE",
+          "date": "2026-12-04",
+          "time": "18:00",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/dune/237/"
+        },
+        {
+          "cinema": "abc_park",
+          "language": "ES",
+          "date": "2026-12-05",
+          "time": "18:00",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/dune/237/"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-05",
+          "time": "16:15",
+          "url": "https://kinepolis.es/movies/detail/8387/HO00003237/0/dune"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "VO",
+          "date": "2026-12-05",
+          "time": "19:50",
+          "url": "https://kinepolis.es/movies/detail/8387/HO00003238/0/dune"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "VO",
+          "date": "2026-12-06",
+          "time": "16:30",
+          "url": "https://kinepolis.es/movies/detail/8387/HO00003238/0/dune"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-06",
+          "time": "19:45",
+          "url": "https://kinepolis.es/movies/detail/8387/HO00003237/0/dune"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "ES",
+          "date": "2026-12-06",
+          "time": "20:30",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "VOSE",
+          "date": "2026-12-06",
+          "time": "17:15",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "VO",
+          "date": "2026-12-08",
+          "time": "16:30",
+          "url": "https://kinepolis.es/movies/detail/8387/HO00003238/0/dune"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-08",
+          "time": "19:45",
+          "url": "https://kinepolis.es/movies/detail/8387/HO00003237/0/dune"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "VO",
+          "date": "2026-12-07",
+          "time": "16:30",
+          "url": "https://kinepolis.es/movies/detail/8387/HO00003238/0/dune"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "ES",
+          "date": "2026-12-08",
+          "time": "20:30",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "VOSE",
+          "date": "2026-12-08",
+          "time": "17:15",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "abc_park",
+          "language": "VOSE",
+          "date": "2026-12-06",
+          "time": "11:15",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/dune/237/"
+        },
+        {
+          "cinema": "abc_park",
+          "language": "VOSE",
+          "date": "2026-12-07",
+          "time": "21:40",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/dune/237/"
+        },
+        {
+          "cinema": "abc_park",
+          "language": "VOSE",
+          "date": "2026-12-09",
+          "time": "16:00",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/dune/237/"
+        },
+        {
+          "cinema": "abc_elsaler",
+          "language": "VOSE",
+          "date": "2026-12-04",
+          "time": "18:00",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcelsaler/dune/237/"
+        },
+        {
+          "cinema": "abc_elsaler",
+          "language": "VOSE",
+          "date": "2026-12-05",
+          "time": "18:00",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcelsaler/dune/237/"
+        },
+        {
+          "cinema": "abc_elsaler",
+          "language": "VOSE",
+          "date": "2026-12-06",
+          "time": "18:00",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcelsaler/dune/237/"
+        },
+        {
+          "cinema": "abc_elsaler",
+          "language": "VOSE",
+          "date": "2026-12-07",
+          "time": "18:00",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcelsaler/dune/237/"
+        },
+        {
+          "cinema": "abc_elsaler",
+          "language": "VOSE",
+          "date": "2026-12-09",
+          "time": "18:00",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcelsaler/dune/237/"
+        },
+        {
+          "cinema": "abc_granturia",
+          "language": "ES",
+          "date": "2026-12-04",
+          "time": "18:00",
+          "url": "https://www.reservaentradas.com/sesiones/xirivella/abcgranturia/dune/237/"
+        },
+        {
+          "cinema": "abc_granturia",
+          "language": "ES",
+          "date": "2026-12-05",
+          "time": "18:00",
+          "url": "https://www.reservaentradas.com/sesiones/xirivella/abcgranturia/dune/237/"
+        },
+        {
+          "cinema": "abc_granturia",
+          "language": "ES",
+          "date": "2026-12-06",
+          "time": "18:00",
+          "url": "https://www.reservaentradas.com/sesiones/xirivella/abcgranturia/dune/237/"
+        },
+        {
+          "cinema": "abc_granturia",
+          "language": "ES",
+          "date": "2026-12-07",
+          "time": "18:00",
+          "url": "https://www.reservaentradas.com/sesiones/xirivella/abcgranturia/dune/237/"
+        },
+        {
+          "cinema": "abc_granturia",
+          "language": "ES",
+          "date": "2026-12-08",
+          "time": "18:00",
+          "url": "https://www.reservaentradas.com/sesiones/xirivella/abcgranturia/dune/237/"
+        },
+        {
+          "cinema": "abc_granturia",
+          "language": "ES",
+          "date": "2026-12-09",
+          "time": "18:00",
+          "url": "https://www.reservaentradas.com/sesiones/xirivella/abcgranturia/dune/237/"
+        },
+        {
+          "cinema": "abc_granturia",
+          "language": "ES",
+          "date": "2026-12-10",
+          "time": "18:00",
+          "url": "https://www.reservaentradas.com/sesiones/xirivella/abcgranturia/dune/237/"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "VO",
+          "date": "2026-12-09",
+          "time": "19:30",
+          "url": "https://kinepolis.es/movies/detail/8387/HO00003238/0/dune"
+        },
+        {
+          "cinema": "abc_elsaler",
+          "language": "ES",
+          "date": "2026-12-06",
+          "time": "18:00",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcelsaler/dune/237/"
+        },
+        {
+          "cinema": "abc_elsaler",
+          "language": "ES",
+          "date": "2026-12-09",
+          "time": "18:00",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcelsaler/dune/237/"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-11",
+          "time": "17:30",
+          "url": "https://kinepolis.es/movies/detail/8387/HO00003237/0/dune"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-12",
+          "time": "21:00",
+          "url": "https://kinepolis.es/movies/detail/8387/HO00003237/0/dune"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-13",
+          "time": "21:00",
+          "url": "https://kinepolis.es/movies/detail/8387/HO00003237/0/dune"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-13",
+          "time": "20:50",
+          "url": "https://kinepolis.es/movies/detail/8387/HO00003237/0/dune"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-14",
+          "time": "16:00",
+          "url": "https://kinepolis.es/movies/detail/8387/HO00003237/0/dune"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-16",
+          "time": "16:00",
+          "url": "https://kinepolis.es/movies/detail/8387/HO00003237/0/dune"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-17",
+          "time": "21:00",
+          "url": "https://kinepolis.es/movies/detail/8387/HO00003237/0/dune"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-693134",
       "title": "Dune: Parte Dos",
       "title_local": "Dune: Parte dos",
       "poster": "posters/dune-parte-dos.jpg",
@@ -11814,315 +12123,6 @@
           "date": "2026-12-17",
           "time": "14:15",
           "url": "https://kinepolis.es/movies/detail/21341/HO00004847/0/dune-parte-dos"
-        }
-      ]
-    },
-    {
-      "id": "tmdb-693134",
-      "title": "Dune",
-      "title_local": "Dune: Parte dos",
-      "poster": "posters/dune.jpg",
-      "rating": 8.1,
-      "duration": 167,
-      "genres": [
-        "Ciencia ficción",
-        "Aventura"
-      ],
-      "trailer_youtube_id": "U2Qp5pL3ovA",
-      "showtimes": [
-        {
-          "cinema": "kinepolis",
-          "language": "VO",
-          "date": "2026-12-04",
-          "time": "16:30",
-          "url": "https://kinepolis.es/movies/detail/8387/HO00003238/0/dune"
-        },
-        {
-          "cinema": "kinepolis",
-          "language": "ES",
-          "date": "2026-12-04",
-          "time": "19:45",
-          "url": "https://kinepolis.es/movies/detail/8387/HO00003237/0/dune"
-        },
-        {
-          "cinema": "yelmo",
-          "language": "ES",
-          "date": "2026-12-04",
-          "time": "20:30",
-          "url": "https://cineyelmo.com/es"
-        },
-        {
-          "cinema": "yelmo",
-          "language": "VOSE",
-          "date": "2026-12-04",
-          "time": "17:15",
-          "url": "https://cineyelmo.com/es"
-        },
-        {
-          "cinema": "abc_park",
-          "language": "VOSE",
-          "date": "2026-12-04",
-          "time": "18:00",
-          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/dune/237/"
-        },
-        {
-          "cinema": "abc_park",
-          "language": "ES",
-          "date": "2026-12-05",
-          "time": "18:00",
-          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/dune/237/"
-        },
-        {
-          "cinema": "kinepolis",
-          "language": "ES",
-          "date": "2026-12-05",
-          "time": "16:15",
-          "url": "https://kinepolis.es/movies/detail/8387/HO00003237/0/dune"
-        },
-        {
-          "cinema": "kinepolis",
-          "language": "VO",
-          "date": "2026-12-05",
-          "time": "19:50",
-          "url": "https://kinepolis.es/movies/detail/8387/HO00003238/0/dune"
-        },
-        {
-          "cinema": "kinepolis",
-          "language": "VO",
-          "date": "2026-12-06",
-          "time": "16:30",
-          "url": "https://kinepolis.es/movies/detail/8387/HO00003238/0/dune"
-        },
-        {
-          "cinema": "kinepolis",
-          "language": "ES",
-          "date": "2026-12-06",
-          "time": "19:45",
-          "url": "https://kinepolis.es/movies/detail/8387/HO00003237/0/dune"
-        },
-        {
-          "cinema": "yelmo",
-          "language": "ES",
-          "date": "2026-12-06",
-          "time": "20:30",
-          "url": "https://cineyelmo.com/es"
-        },
-        {
-          "cinema": "yelmo",
-          "language": "VOSE",
-          "date": "2026-12-06",
-          "time": "17:15",
-          "url": "https://cineyelmo.com/es"
-        },
-        {
-          "cinema": "kinepolis",
-          "language": "VO",
-          "date": "2026-12-08",
-          "time": "16:30",
-          "url": "https://kinepolis.es/movies/detail/8387/HO00003238/0/dune"
-        },
-        {
-          "cinema": "kinepolis",
-          "language": "ES",
-          "date": "2026-12-08",
-          "time": "19:45",
-          "url": "https://kinepolis.es/movies/detail/8387/HO00003237/0/dune"
-        },
-        {
-          "cinema": "kinepolis",
-          "language": "VO",
-          "date": "2026-12-07",
-          "time": "16:30",
-          "url": "https://kinepolis.es/movies/detail/8387/HO00003238/0/dune"
-        },
-        {
-          "cinema": "yelmo",
-          "language": "ES",
-          "date": "2026-12-08",
-          "time": "20:30",
-          "url": "https://cineyelmo.com/es"
-        },
-        {
-          "cinema": "yelmo",
-          "language": "VOSE",
-          "date": "2026-12-08",
-          "time": "17:15",
-          "url": "https://cineyelmo.com/es"
-        },
-        {
-          "cinema": "abc_park",
-          "language": "VOSE",
-          "date": "2026-12-06",
-          "time": "11:15",
-          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/dune/237/"
-        },
-        {
-          "cinema": "abc_park",
-          "language": "VOSE",
-          "date": "2026-12-07",
-          "time": "21:40",
-          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/dune/237/"
-        },
-        {
-          "cinema": "abc_park",
-          "language": "VOSE",
-          "date": "2026-12-09",
-          "time": "16:00",
-          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/dune/237/"
-        },
-        {
-          "cinema": "abc_elsaler",
-          "language": "VOSE",
-          "date": "2026-12-04",
-          "time": "18:00",
-          "url": "https://www.reservaentradas.com/sesiones/valencia/abcelsaler/dune/237/"
-        },
-        {
-          "cinema": "abc_elsaler",
-          "language": "VOSE",
-          "date": "2026-12-05",
-          "time": "18:00",
-          "url": "https://www.reservaentradas.com/sesiones/valencia/abcelsaler/dune/237/"
-        },
-        {
-          "cinema": "abc_elsaler",
-          "language": "VOSE",
-          "date": "2026-12-06",
-          "time": "18:00",
-          "url": "https://www.reservaentradas.com/sesiones/valencia/abcelsaler/dune/237/"
-        },
-        {
-          "cinema": "abc_elsaler",
-          "language": "VOSE",
-          "date": "2026-12-07",
-          "time": "18:00",
-          "url": "https://www.reservaentradas.com/sesiones/valencia/abcelsaler/dune/237/"
-        },
-        {
-          "cinema": "abc_elsaler",
-          "language": "VOSE",
-          "date": "2026-12-09",
-          "time": "18:00",
-          "url": "https://www.reservaentradas.com/sesiones/valencia/abcelsaler/dune/237/"
-        },
-        {
-          "cinema": "abc_granturia",
-          "language": "ES",
-          "date": "2026-12-04",
-          "time": "18:00",
-          "url": "https://www.reservaentradas.com/sesiones/xirivella/abcgranturia/dune/237/"
-        },
-        {
-          "cinema": "abc_granturia",
-          "language": "ES",
-          "date": "2026-12-05",
-          "time": "18:00",
-          "url": "https://www.reservaentradas.com/sesiones/xirivella/abcgranturia/dune/237/"
-        },
-        {
-          "cinema": "abc_granturia",
-          "language": "ES",
-          "date": "2026-12-06",
-          "time": "18:00",
-          "url": "https://www.reservaentradas.com/sesiones/xirivella/abcgranturia/dune/237/"
-        },
-        {
-          "cinema": "abc_granturia",
-          "language": "ES",
-          "date": "2026-12-07",
-          "time": "18:00",
-          "url": "https://www.reservaentradas.com/sesiones/xirivella/abcgranturia/dune/237/"
-        },
-        {
-          "cinema": "abc_granturia",
-          "language": "ES",
-          "date": "2026-12-08",
-          "time": "18:00",
-          "url": "https://www.reservaentradas.com/sesiones/xirivella/abcgranturia/dune/237/"
-        },
-        {
-          "cinema": "abc_granturia",
-          "language": "ES",
-          "date": "2026-12-09",
-          "time": "18:00",
-          "url": "https://www.reservaentradas.com/sesiones/xirivella/abcgranturia/dune/237/"
-        },
-        {
-          "cinema": "abc_granturia",
-          "language": "ES",
-          "date": "2026-12-10",
-          "time": "18:00",
-          "url": "https://www.reservaentradas.com/sesiones/xirivella/abcgranturia/dune/237/"
-        },
-        {
-          "cinema": "kinepolis",
-          "language": "VO",
-          "date": "2026-12-09",
-          "time": "19:30",
-          "url": "https://kinepolis.es/movies/detail/8387/HO00003238/0/dune"
-        },
-        {
-          "cinema": "abc_elsaler",
-          "language": "ES",
-          "date": "2026-12-06",
-          "time": "18:00",
-          "url": "https://www.reservaentradas.com/sesiones/valencia/abcelsaler/dune/237/"
-        },
-        {
-          "cinema": "abc_elsaler",
-          "language": "ES",
-          "date": "2026-12-09",
-          "time": "18:00",
-          "url": "https://www.reservaentradas.com/sesiones/valencia/abcelsaler/dune/237/"
-        },
-        {
-          "cinema": "kinepolis",
-          "language": "ES",
-          "date": "2026-12-11",
-          "time": "17:30",
-          "url": "https://kinepolis.es/movies/detail/8387/HO00003237/0/dune"
-        },
-        {
-          "cinema": "kinepolis",
-          "language": "ES",
-          "date": "2026-12-12",
-          "time": "21:00",
-          "url": "https://kinepolis.es/movies/detail/8387/HO00003237/0/dune"
-        },
-        {
-          "cinema": "kinepolis",
-          "language": "ES",
-          "date": "2026-12-13",
-          "time": "21:00",
-          "url": "https://kinepolis.es/movies/detail/8387/HO00003237/0/dune"
-        },
-        {
-          "cinema": "kinepolis",
-          "language": "ES",
-          "date": "2026-12-13",
-          "time": "20:50",
-          "url": "https://kinepolis.es/movies/detail/8387/HO00003237/0/dune"
-        },
-        {
-          "cinema": "kinepolis",
-          "language": "ES",
-          "date": "2026-12-14",
-          "time": "16:00",
-          "url": "https://kinepolis.es/movies/detail/8387/HO00003237/0/dune"
-        },
-        {
-          "cinema": "kinepolis",
-          "language": "ES",
-          "date": "2026-12-16",
-          "time": "16:00",
-          "url": "https://kinepolis.es/movies/detail/8387/HO00003237/0/dune"
-        },
-        {
-          "cinema": "kinepolis",
-          "language": "ES",
-          "date": "2026-12-17",
-          "time": "21:00",
-          "url": "https://kinepolis.es/movies/detail/8387/HO00003237/0/dune"
         }
       ]
     },
@@ -14385,6 +14385,36 @@
       ]
     },
     {
+      "id": "tmdb-1572116",
+      "title": "Cine familiar – Monstruosa Mia",
+      "title_local": "Monstruosa Mia",
+      "poster": "posters/cine-familiar-monstruosa-mia.jpg",
+      "rating": 7.3,
+      "duration": 82,
+      "genres": [
+        "Animación",
+        "Fantasía",
+        "Familia"
+      ],
+      "trailer_youtube_id": "CbqDABPksnw",
+      "showtimes": [
+        {
+          "cinema": "babel",
+          "language": "VO",
+          "date": "2027-01-23",
+          "time": "12:00",
+          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/cine-familiar-monstruosa-mia/68828/?step=2"
+        },
+        {
+          "cinema": "babel",
+          "language": "VO",
+          "date": "2027-01-24",
+          "time": "12:00",
+          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/cine-familiar-monstruosa-mia/68829/?step=2"
+        }
+      ]
+    },
+    {
       "id": "tmdb-1404684",
       "title": "TIEMPOS DE ILUSIÓN",
       "title_local": "Tiempos de ilusión",
@@ -16405,6 +16435,27 @@
           "date": "2026-12-17",
           "time": "21:00",
           "url": "https://kinepolis.es/movies/detail/36364/HO00006642/0/noche-de-paz-2"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-14",
+          "time": "20:45",
+          "url": "https://kinepolis.es/movies/detail/36364/HO00006642/0/noche-de-paz-2"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-15",
+          "time": "20:45",
+          "url": "https://kinepolis.es/movies/detail/36364/HO00006642/0/noche-de-paz-2"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-16",
+          "time": "20:45",
+          "url": "https://kinepolis.es/movies/detail/36364/HO00006642/0/noche-de-paz-2"
         }
       ]
     },
@@ -16556,6 +16607,105 @@
           "date": "2026-12-17",
           "time": "19:40",
           "url": "https://kinepolis.es/movies/detail/16644/HO00006826/0/the-holiday-vacaciones"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-1581",
+      "title": "The Holiday (Vacaciones) (20 Aniversario)",
+      "title_local": "The Holiday (Vacaciones)",
+      "poster": "posters/the-holiday-vacaciones-20-aniversario.jpg",
+      "rating": 7.1,
+      "duration": 135,
+      "genres": [
+        "Comedia",
+        "Romance"
+      ],
+      "trailer_youtube_id": "NLVLsyE4uUA",
+      "showtimes": [
+        {
+          "cinema": "yelmo",
+          "language": "ES",
+          "date": "2026-12-12",
+          "time": "19:20",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "VOSE",
+          "date": "2026-12-12",
+          "time": "19:45",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "ES",
+          "date": "2026-12-13",
+          "time": "19:20",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "VOSE",
+          "date": "2026-12-13",
+          "time": "19:45",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "ES",
+          "date": "2026-12-14",
+          "time": "19:20",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "VOSE",
+          "date": "2026-12-14",
+          "time": "19:45",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "ES",
+          "date": "2026-12-15",
+          "time": "19:20",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "VOSE",
+          "date": "2026-12-15",
+          "time": "19:45",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "ES",
+          "date": "2026-12-16",
+          "time": "19:20",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "VOSE",
+          "date": "2026-12-16",
+          "time": "19:45",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "ES",
+          "date": "2026-12-17",
+          "time": "18:10",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "VOSE",
+          "date": "2026-12-17",
+          "time": "21:05",
+          "url": "https://cineyelmo.com/es"
         }
       ]
     },
@@ -16731,6 +16881,13 @@
           "cinema": "abc_elsaler",
           "language": "ES",
           "date": "2026-12-16",
+          "time": "20:00",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcelsaler/the-holiday-2006---20-aniversario/3639/"
+        },
+        {
+          "cinema": "abc_elsaler",
+          "language": "ES",
+          "date": "2026-12-12",
           "time": "20:00",
           "url": "https://www.reservaentradas.com/sesiones/valencia/abcelsaler/the-holiday-2006---20-aniversario/3639/"
         }
@@ -20619,6 +20776,27 @@
           "date": "2026-12-17",
           "time": "20:35",
           "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-14",
+          "time": "18:30",
+          "url": "https://kinepolis.es/movies/detail/36585/HO00006635/0/ahora-los-suegros-son-ellos"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-14",
+          "time": "20:50",
+          "url": "https://kinepolis.es/movies/detail/36585/HO00006635/0/ahora-los-suegros-son-ellos"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-16",
+          "time": "18:30",
+          "url": "https://kinepolis.es/movies/detail/36585/HO00006635/0/ahora-los-suegros-son-ellos"
         }
       ]
     },
@@ -23154,6 +23332,13 @@
           "date": "2026-12-16",
           "time": "20:35",
           "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/los-rivales-de-amziah-king/3555/"
+        },
+        {
+          "cinema": "abc_park",
+          "language": "ES",
+          "date": "2026-12-16",
+          "time": "22:25",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/los-rivales-de-amziah-king/3555/"
         }
       ]
     },
@@ -23224,6 +23409,20 @@
           "cinema": "dor",
           "language": "ES",
           "date": "2026-12-17",
+          "time": "20:25",
+          "url": "https://www.reservaentradas.com/cine/valencia/cinestudiodor"
+        },
+        {
+          "cinema": "dor",
+          "language": "ES",
+          "date": "2026-12-18",
+          "time": "16:45",
+          "url": "https://www.reservaentradas.com/cine/valencia/cinestudiodor"
+        },
+        {
+          "cinema": "dor",
+          "language": "ES",
+          "date": "2026-12-18",
           "time": "20:25",
           "url": "https://www.reservaentradas.com/cine/valencia/cinestudiodor"
         }
@@ -25128,6 +25327,20 @@
           "cinema": "dor",
           "language": "ES",
           "date": "2026-12-17",
+          "time": "22:20",
+          "url": "https://www.reservaentradas.com/cine/valencia/cinestudiodor"
+        },
+        {
+          "cinema": "dor",
+          "language": "ES",
+          "date": "2026-12-18",
+          "time": "18:40",
+          "url": "https://www.reservaentradas.com/cine/valencia/cinestudiodor"
+        },
+        {
+          "cinema": "dor",
+          "language": "ES",
+          "date": "2026-12-18",
           "time": "22:20",
           "url": "https://www.reservaentradas.com/cine/valencia/cinestudiodor"
         }
@@ -46285,6 +46498,36 @@
       ]
     },
     {
+      "id": "tmdb-1084728",
+      "title": "Cine familiar – Astérix. El reino de Nubia",
+      "title_local": "Astérix: El reino de Nubia",
+      "poster": "posters/cine-familiar-asterix-el-reino-de-nubia.jpg",
+      "rating": 5.9,
+      "duration": 86,
+      "genres": [
+        "Animación",
+        "Aventura",
+        "Comedia"
+      ],
+      "trailer_youtube_id": "JaRX_L9nlaQ",
+      "showtimes": [
+        {
+          "cinema": "babel",
+          "language": "VO",
+          "date": "2027-01-16",
+          "time": "12:00",
+          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/cine-familiar-asterix-el-reino-de-nubia/68830/?step=2"
+        },
+        {
+          "cinema": "babel",
+          "language": "VO",
+          "date": "2027-01-17",
+          "time": "12:00",
+          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/cine-familiar-asterix-el-reino-de-nubia/68831/?step=2"
+        }
+      ]
+    },
+    {
       "id": "tmdb-1304625",
       "title": "Cine familiar – Campamento Garra de Oso",
       "title_local": "Campamento Garra de Oso",
@@ -57998,6 +58241,72 @@
           "date": "2026-12-17",
           "time": "20:50",
           "url": "https://kinepolis.es/movies/detail/37208/HO00006765/0/scrooge-y-los-fantasmas-de-la-navidad"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-14",
+          "time": "20:35",
+          "url": "https://kinepolis.es/movies/detail/37208/HO00006765/0/scrooge-y-los-fantasmas-de-la-navidad"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-15",
+          "time": "20:45",
+          "url": "https://kinepolis.es/movies/detail/37208/HO00006765/0/scrooge-y-los-fantasmas-de-la-navidad"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-15",
+          "time": "18:10",
+          "url": "https://kinepolis.es/movies/detail/37208/HO00006765/0/scrooge-y-los-fantasmas-de-la-navidad"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-16",
+          "time": "20:45",
+          "url": "https://kinepolis.es/movies/detail/37208/HO00006765/0/scrooge-y-los-fantasmas-de-la-navidad"
+        }
+      ]
+    },
+    {
+      "id": "local-tejer-en-el-cine-ruega-por-nosotras",
+      "title": "Tejer en el cine – Ruega por nosotras",
+      "title_local": "Tejer en el cine – Ruega por nosotras",
+      "poster": null,
+      "rating": null,
+      "duration": null,
+      "genres": [],
+      "trailer_youtube_id": null,
+      "showtimes": [
+        {
+          "cinema": "babel",
+          "language": "ES",
+          "date": "2026-12-12",
+          "time": "12:00",
+          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/tejer-en-el-cine-ruega-por-nosotras/68645/?step=2"
+        }
+      ]
+    },
+    {
+      "id": "local-babelitos-jasmine-jambo",
+      "title": "Babelitos – Jasmine & Jambo",
+      "title_local": "Babelitos – Jasmine & Jambo",
+      "poster": null,
+      "rating": null,
+      "duration": null,
+      "genres": [],
+      "trailer_youtube_id": null,
+      "showtimes": [
+        {
+          "cinema": "babel",
+          "language": "VO",
+          "date": "2026-12-12",
+          "time": "12:00",
+          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/babelitos-jasmine-amp-jambo/68453/?step=2"
         }
       ]
     },
@@ -61414,25 +61723,6 @@
           "date": "2026-12-17",
           "time": "18:20",
           "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/salen-las-lobas/68787/?step=2"
-        }
-      ]
-    },
-    {
-      "id": "local-otra-vez-por-primera-vez-call-me-by-your-name",
-      "title": "Otra vez, por primera vez – Call Me by Your Name",
-      "title_local": "Otra vez, por primera vez – Call Me by Your Name",
-      "poster": null,
-      "rating": null,
-      "duration": null,
-      "genres": [],
-      "trailer_youtube_id": null,
-      "showtimes": [
-        {
-          "cinema": "babel",
-          "language": "VOSE",
-          "date": "2026-12-11",
-          "time": "20:10",
-          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/otra-vez-por-primera-vez-call-me-by-your-name/68653/?step=2"
         }
       ]
     },
@@ -66613,44 +66903,13 @@
           "date": "2026-12-13",
           "time": "18:00",
           "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/ruega-por-nosotras/3532/"
-        }
-      ]
-    },
-    {
-      "id": "local-tejer-en-el-cine-ruega-por-nosotras",
-      "title": "Tejer en el cine – Ruega por nosotras",
-      "title_local": "Tejer en el cine – Ruega por nosotras",
-      "poster": null,
-      "rating": null,
-      "duration": null,
-      "genres": [],
-      "trailer_youtube_id": null,
-      "showtimes": [
+        },
         {
-          "cinema": "babel",
+          "cinema": "abc_park",
           "language": "ES",
           "date": "2026-12-12",
-          "time": "12:00",
-          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/tejer-en-el-cine-ruega-por-nosotras/68645/?step=2"
-        }
-      ]
-    },
-    {
-      "id": "local-babelitos-jasmine-jambo",
-      "title": "Babelitos – Jasmine & Jambo",
-      "title_local": "Babelitos – Jasmine & Jambo",
-      "poster": null,
-      "rating": null,
-      "duration": null,
-      "genres": [],
-      "trailer_youtube_id": null,
-      "showtimes": [
-        {
-          "cinema": "babel",
-          "language": "VO",
-          "date": "2026-12-12",
-          "time": "12:00",
-          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/babelitos-jasmine-amp-jambo/68453/?step=2"
+          "time": "21:40",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/ruega-por-nosotras/3532/"
         }
       ]
     },
@@ -68819,6 +69078,13 @@
           "date": "2026-12-17",
           "time": "15:00",
           "url": "https://kinepolis.es/movies/detail/37592/HO00006812/0/burundanga"
+        },
+        {
+          "cinema": "abc_park",
+          "language": "ES",
+          "date": "2026-12-12",
+          "time": "16:00",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/burundanga/3630/"
         }
       ]
     },
@@ -85061,6 +85327,27 @@
           "date": "2026-12-17",
           "time": "20:55",
           "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-15",
+          "time": "17:50",
+          "url": "https://kinepolis.es/movies/detail/34235/HO00006559/0/los-juegos-del-hambre-amanecer-en-la-cosecha"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-16",
+          "time": "20:15",
+          "url": "https://kinepolis.es/movies/detail/34235/HO00006559/0/los-juegos-del-hambre-amanecer-en-la-cosecha"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-17",
+          "time": "15:00",
+          "url": "https://kinepolis.es/movies/detail/34235/HO00006559/0/los-juegos-del-hambre-amanecer-en-la-cosecha"
         }
       ]
     },
@@ -92815,6 +93102,167 @@
           "date": "2026-12-27",
           "time": "22:00",
           "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/dune-parte-tres/3492/"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "VO",
+          "date": "2026-12-18",
+          "time": "16:00",
+          "url": "https://kinepolis.es/movies/detail/36318/HO00006684/0/dune-parte-tres"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-18",
+          "time": "14:00",
+          "url": "https://kinepolis.es/movies/detail/36318/HO00006371/0/dune-parte-tres"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-18",
+          "time": "14:30",
+          "url": "https://kinepolis.es/movies/detail/36318/HO00006371/0/dune-parte-tres"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-18",
+          "time": "17:30",
+          "url": "https://kinepolis.es/movies/detail/36318/HO00006371/0/dune-parte-tres"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-18",
+          "time": "15:30",
+          "url": "https://kinepolis.es/movies/detail/36318/HO00006371/0/dune-parte-tres"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-18",
+          "time": "16:30",
+          "url": "https://kinepolis.es/movies/detail/36318/HO00006371/0/dune-parte-tres"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "VO",
+          "date": "2026-12-18",
+          "time": "19:45",
+          "url": "https://kinepolis.es/movies/detail/36318/HO00006684/0/dune-parte-tres"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-18",
+          "time": "21:15",
+          "url": "https://kinepolis.es/movies/detail/36318/HO00006371/0/dune-parte-tres"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-18",
+          "time": "18:15",
+          "url": "https://kinepolis.es/movies/detail/36318/HO00006371/0/dune-parte-tres"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-18",
+          "time": "21:45",
+          "url": "https://kinepolis.es/movies/detail/36318/HO00006371/0/dune-parte-tres"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-18",
+          "time": "18:00",
+          "url": "https://kinepolis.es/movies/detail/36318/HO00006371/0/dune-parte-tres"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-18",
+          "time": "22:00",
+          "url": "https://kinepolis.es/movies/detail/36318/HO00006371/0/dune-parte-tres"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-18",
+          "time": "19:15",
+          "url": "https://kinepolis.es/movies/detail/36318/HO00006371/0/dune-parte-tres"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-18",
+          "time": "20:15",
+          "url": "https://kinepolis.es/movies/detail/36318/HO00006371/0/dune-parte-tres"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "ES",
+          "date": "2026-12-18",
+          "time": "16:00",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "ES",
+          "date": "2026-12-18",
+          "time": "16:55",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "ES",
+          "date": "2026-12-18",
+          "time": "18:00",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "ES",
+          "date": "2026-12-18",
+          "time": "20:00",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "ES",
+          "date": "2026-12-18",
+          "time": "22:15",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "ES",
+          "date": "2026-12-18",
+          "time": "23:00",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "VOSE",
+          "date": "2026-12-18",
+          "time": "16:45",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "VOSE",
+          "date": "2026-12-18",
+          "time": "19:15",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "VOSE",
+          "date": "2026-12-18",
+          "time": "21:15",
+          "url": "https://cineyelmo.com/es"
         }
       ]
     },
@@ -93888,6 +94336,223 @@
           "date": "2026-12-17",
           "time": "22:50",
           "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-18",
+          "time": "13:00",
+          "url": "https://kinepolis.es/movies/detail/23946/HO00006382/0/vengadores-doomsday"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-18",
+          "time": "14:00",
+          "url": "https://kinepolis.es/movies/detail/23946/HO00006382/0/vengadores-doomsday"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-18",
+          "time": "14:30",
+          "url": "https://kinepolis.es/movies/detail/23946/HO00006382/0/vengadores-doomsday"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-18",
+          "time": "15:00",
+          "url": "https://kinepolis.es/movies/detail/23946/HO00006382/0/vengadores-doomsday"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-18",
+          "time": "16:00",
+          "url": "https://kinepolis.es/movies/detail/23946/HO00006382/0/vengadores-doomsday"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-18",
+          "time": "16:30",
+          "url": "https://kinepolis.es/movies/detail/23946/HO00006382/0/vengadores-doomsday"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "VO",
+          "date": "2026-12-18",
+          "time": "16:45",
+          "url": "https://kinepolis.es/movies/detail/23946/HO00006720/0/vengadores-doomsday"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-18",
+          "time": "16:55",
+          "url": "https://kinepolis.es/movies/detail/23946/HO00006382/0/vengadores-doomsday"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "VO",
+          "date": "2026-12-18",
+          "time": "17:45",
+          "url": "https://kinepolis.es/movies/detail/23946/HO00006720/0/vengadores-doomsday"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-18",
+          "time": "18:00",
+          "url": "https://kinepolis.es/movies/detail/23946/HO00006382/0/vengadores-doomsday"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-18",
+          "time": "18:30",
+          "url": "https://kinepolis.es/movies/detail/23946/HO00006382/0/vengadores-doomsday"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-18",
+          "time": "19:00",
+          "url": "https://kinepolis.es/movies/detail/23946/HO00006382/0/vengadores-doomsday"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-18",
+          "time": "20:00",
+          "url": "https://kinepolis.es/movies/detail/23946/HO00006382/0/vengadores-doomsday"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-18",
+          "time": "20:30",
+          "url": "https://kinepolis.es/movies/detail/23946/HO00006382/0/vengadores-doomsday"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "VO",
+          "date": "2026-12-18",
+          "time": "20:45",
+          "url": "https://kinepolis.es/movies/detail/23946/HO00006720/0/vengadores-doomsday"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-18",
+          "time": "21:00",
+          "url": "https://kinepolis.es/movies/detail/23946/HO00006382/0/vengadores-doomsday"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "VO",
+          "date": "2026-12-18",
+          "time": "21:45",
+          "url": "https://kinepolis.es/movies/detail/23946/HO00006720/0/vengadores-doomsday"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-17",
+          "time": "18:15",
+          "url": "https://kinepolis.es/movies/detail/23946/HO00006382/0/vengadores-doomsday"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "ES",
+          "date": "2026-12-18",
+          "time": "15:50",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "ES",
+          "date": "2026-12-18",
+          "time": "16:15",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "ES",
+          "date": "2026-12-18",
+          "time": "18:30",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "ES",
+          "date": "2026-12-18",
+          "time": "18:55",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "ES",
+          "date": "2026-12-18",
+          "time": "19:30",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "ES",
+          "date": "2026-12-18",
+          "time": "21:45",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "ES",
+          "date": "2026-12-18",
+          "time": "22:45",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "VOSE",
+          "date": "2026-12-18",
+          "time": "15:45",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "VOSE",
+          "date": "2026-12-18",
+          "time": "17:15",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "VOSE",
+          "date": "2026-12-18",
+          "time": "19:00",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "VOSE",
+          "date": "2026-12-18",
+          "time": "20:30",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "VOSE",
+          "date": "2026-12-18",
+          "time": "22:00",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "ocine",
+          "language": "ES",
+          "date": "2026-12-17",
+          "time": "21:15",
+          "url": "https://tickets.ocinepremiumaqua.es/?nocap=1#/DetallPelicula/10902"
         }
       ]
     },
@@ -94147,109 +94812,6 @@
       ]
     },
     {
-      "id": "tmdb-1831171",
-      "title": "EL CIELO ES PARA SIEMPRE",
-      "title_local": "El cielo es para siempre",
-      "poster": "posters/el-cielo-es-para-siempre.jpg",
-      "rating": null,
-      "duration": 78,
-      "genres": [],
-      "trailer_youtube_id": null,
-      "showtimes": [
-        {
-          "cinema": "abc_park",
-          "language": "ES",
-          "date": "2026-12-08",
-          "time": "18:15",
-          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/el-cielo-es-para-siempre/3561/"
-        },
-        {
-          "cinema": "abc_park",
-          "language": "ES",
-          "date": "2026-12-11",
-          "time": "18:00",
-          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/el-cielo-es-para-siempre/3561/"
-        },
-        {
-          "cinema": "abc_park",
-          "language": "ES",
-          "date": "2026-12-13",
-          "time": "18:35",
-          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/el-cielo-es-para-siempre/3561/"
-        },
-        {
-          "cinema": "abc_park",
-          "language": "ES",
-          "date": "2026-12-15",
-          "time": "16:15",
-          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/el-cielo-es-para-siempre/3561/"
-        },
-        {
-          "cinema": "abc_park",
-          "language": "ES",
-          "date": "2026-12-14",
-          "time": "16:15",
-          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/el-cielo-es-para-siempre/3561/"
-        },
-        {
-          "cinema": "abc_park",
-          "language": "ES",
-          "date": "2026-12-16",
-          "time": "18:00",
-          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/el-cielo-es-para-siempre/3561/"
-        }
-      ]
-    },
-    {
-      "id": "tmdb-1770715",
-      "title": "FORQUÉ. EL OFICIO DE HACER CINE",
-      "title_local": "Forqué. El oficio de hacer cine",
-      "poster": "posters/forque-el-oficio-de-hacer-cine.jpg",
-      "rating": null,
-      "duration": 103,
-      "genres": [
-        "Documental"
-      ],
-      "trailer_youtube_id": null,
-      "showtimes": [
-        {
-          "cinema": "abc_park",
-          "language": "ES",
-          "date": "2026-12-04",
-          "time": "18:15",
-          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/forque-el-oficio-de-hacer-cine/3635/"
-        },
-        {
-          "cinema": "abc_park",
-          "language": "ES",
-          "date": "2026-12-08",
-          "time": "16:15",
-          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/forque-el-oficio-de-hacer-cine/3635/"
-        },
-        {
-          "cinema": "abc_park",
-          "language": "ES",
-          "date": "2026-12-09",
-          "time": "18:30",
-          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/forque-el-oficio-de-hacer-cine/3635/"
-        },
-        {
-          "cinema": "abc_park",
-          "language": "ES",
-          "date": "2026-12-10",
-          "time": "18:15",
-          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/forque-el-oficio-de-hacer-cine/3635/"
-        },
-        {
-          "cinema": "abc_park",
-          "language": "ES",
-          "date": "2026-12-11",
-          "time": "17:50",
-          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/forque-el-oficio-de-hacer-cine/3635/"
-        }
-      ]
-    },
-    {
       "id": "local-jasmine-y-jambo",
       "title": "JASMINE Y JAMBO",
       "title_local": "JASMINE Y JAMBO",
@@ -94370,6 +94932,119 @@
           "date": "2026-12-11",
           "time": "19:40",
           "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/meditar/3653/"
+        }
+      ]
+    },
+    {
+      "id": "local-the-holiday-2006-35mm",
+      "title": "THE HOLIDAY (2006) - 35MM",
+      "title_local": "THE HOLIDAY (2006) - 35MM",
+      "poster": null,
+      "rating": null,
+      "duration": null,
+      "genres": [],
+      "trailer_youtube_id": null,
+      "showtimes": [
+        {
+          "cinema": "abc_park",
+          "language": "VOSE",
+          "date": "2026-12-11",
+          "time": "20:00",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/the-holiday-2006---35mm/3637/"
+        },
+        {
+          "cinema": "abc_park",
+          "language": "VOSE",
+          "date": "2026-12-12",
+          "time": "20:00",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/the-holiday-2006---35mm/3637/"
+        },
+        {
+          "cinema": "abc_park",
+          "language": "VOSE",
+          "date": "2026-12-13",
+          "time": "20:15",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/the-holiday-2006---35mm/3637/"
+        }
+      ]
+    },
+    {
+      "id": "local-ballet-el-lago-de-los-cisnes-ballet-opera-de-paris-26-27",
+      "title": "BALLET EL LAGO DE LOS CISNES - Ballet Ópera de París 26/27",
+      "title_local": "BALLET EL LAGO DE LOS CISNES - Ballet Ópera de París 26/27",
+      "poster": null,
+      "rating": null,
+      "duration": null,
+      "genres": [],
+      "trailer_youtube_id": null,
+      "showtimes": [
+        {
+          "cinema": "abc_park",
+          "language": "ES",
+          "date": "2026-12-13",
+          "time": "16:00",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/ballet-el-lago-de-los-cisnes---ballet-opera-de-paris-26-27/3252/"
+        },
+        {
+          "cinema": "abc_park",
+          "language": "ES",
+          "date": "2026-12-17",
+          "time": "19:00",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/ballet-el-lago-de-los-cisnes---ballet-opera-de-paris-26-27/3252/"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-1831171",
+      "title": "EL CIELO ES PARA SIEMPRE",
+      "title_local": "El cielo es para siempre",
+      "poster": "posters/el-cielo-es-para-siempre.jpg",
+      "rating": null,
+      "duration": 78,
+      "genres": [],
+      "trailer_youtube_id": null,
+      "showtimes": [
+        {
+          "cinema": "abc_park",
+          "language": "ES",
+          "date": "2026-12-08",
+          "time": "18:15",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/el-cielo-es-para-siempre/3561/"
+        },
+        {
+          "cinema": "abc_park",
+          "language": "ES",
+          "date": "2026-12-11",
+          "time": "18:00",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/el-cielo-es-para-siempre/3561/"
+        },
+        {
+          "cinema": "abc_park",
+          "language": "ES",
+          "date": "2026-12-13",
+          "time": "18:35",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/el-cielo-es-para-siempre/3561/"
+        },
+        {
+          "cinema": "abc_park",
+          "language": "ES",
+          "date": "2026-12-15",
+          "time": "16:15",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/el-cielo-es-para-siempre/3561/"
+        },
+        {
+          "cinema": "abc_park",
+          "language": "ES",
+          "date": "2026-12-14",
+          "time": "16:15",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/el-cielo-es-para-siempre/3561/"
+        },
+        {
+          "cinema": "abc_park",
+          "language": "ES",
+          "date": "2026-12-16",
+          "time": "18:00",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/el-cielo-es-para-siempre/3561/"
         }
       ]
     },
@@ -94829,65 +95504,6 @@
       ]
     },
     {
-      "id": "local-the-holiday-2006-35mm",
-      "title": "THE HOLIDAY (2006) - 35MM",
-      "title_local": "THE HOLIDAY (2006) - 35MM",
-      "poster": null,
-      "rating": null,
-      "duration": null,
-      "genres": [],
-      "trailer_youtube_id": null,
-      "showtimes": [
-        {
-          "cinema": "abc_park",
-          "language": "VOSE",
-          "date": "2026-12-11",
-          "time": "20:00",
-          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/the-holiday-2006---35mm/3637/"
-        },
-        {
-          "cinema": "abc_park",
-          "language": "VOSE",
-          "date": "2026-12-12",
-          "time": "20:00",
-          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/the-holiday-2006---35mm/3637/"
-        },
-        {
-          "cinema": "abc_park",
-          "language": "VOSE",
-          "date": "2026-12-13",
-          "time": "20:15",
-          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/the-holiday-2006---35mm/3637/"
-        }
-      ]
-    },
-    {
-      "id": "local-ballet-el-lago-de-los-cisnes-ballet-opera-de-paris-26-27",
-      "title": "BALLET EL LAGO DE LOS CISNES - Ballet Ópera de París 26/27",
-      "title_local": "BALLET EL LAGO DE LOS CISNES - Ballet Ópera de París 26/27",
-      "poster": null,
-      "rating": null,
-      "duration": null,
-      "genres": [],
-      "trailer_youtube_id": null,
-      "showtimes": [
-        {
-          "cinema": "abc_park",
-          "language": "ES",
-          "date": "2026-12-13",
-          "time": "16:00",
-          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/ballet-el-lago-de-los-cisnes---ballet-opera-de-paris-26-27/3252/"
-        },
-        {
-          "cinema": "abc_park",
-          "language": "ES",
-          "date": "2026-12-17",
-          "time": "19:00",
-          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/ballet-el-lago-de-los-cisnes---ballet-opera-de-paris-26-27/3252/"
-        }
-      ]
-    },
-    {
       "id": "local-solo-en-casa-35mm",
       "title": "SOLO EN CASA - 35MM",
       "title_local": "SOLO EN CASA - 35MM",
@@ -95136,6 +95752,32 @@
           "date": "2026-12-16",
           "time": "16:30",
           "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/club-rosebud-salen-las-lobas/3641/"
+        }
+      ]
+    },
+    {
+      "id": "local-el-activista",
+      "title": "EL ACTIVISTA",
+      "title_local": "EL ACTIVISTA",
+      "poster": null,
+      "rating": null,
+      "duration": null,
+      "genres": [],
+      "trailer_youtube_id": null,
+      "showtimes": [
+        {
+          "cinema": "abc_park",
+          "language": "VOSE",
+          "date": "2026-12-16",
+          "time": "20:35",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/el-activista/3664/"
+        },
+        {
+          "cinema": "abc_park",
+          "language": "VOSE",
+          "date": "2026-12-17",
+          "time": "16:00",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/el-activista/3664/"
         }
       ]
     },
