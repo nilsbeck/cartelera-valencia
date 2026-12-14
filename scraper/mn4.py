@@ -28,6 +28,39 @@ _UA = (
 )
 
 
+_LOAD_ATTEMPTS = 3
+
+
+def _load_cinema_page(page) -> str:
+    """Load the cinema page, retrying when the movie list doesn't render.
+
+    The page occasionally answers 200 but without the div.movie.row blocks
+    (slow JS or a transient interstitial), which used to yield a silent 0.
+    Returns "" on success, otherwise a description of the last attempt.
+    """
+    last = ""
+    for attempt in range(1, _LOAD_ATTEMPTS + 1):
+        resp = None
+        try:
+            resp = page.goto(f"{BASE_URL}{CINEMA_PATH}", timeout=30000,
+                             wait_until="domcontentloaded")
+            page.wait_for_selector("div.movie.row", timeout=20000)
+            return ""
+        except Exception as e:
+            status = resp.status if resp else None
+            try:
+                title, url = page.title(), page.url
+                text = " ".join(page.inner_text("body").split())[:200]
+            except Exception:
+                title = url = text = "?"
+            last = (f"attempt {attempt}: {type(e).__name__}; status={status} "
+                    f"url={url} title={title!r} text={text!r}")
+            print(f"  ⚠ MN4 cinema page not ready ({last})", flush=True)
+            if attempt < _LOAD_ATTEMPTS:
+                page.wait_for_timeout(5000 * attempt)
+    return last
+
+
 def _parse_sesiones_date(tab_text: str) -> "str | None":
     """Parse 'Ju 23 / 04' or 'Ju23/04' → '2026-04-23'. Returns None if unparseable."""
     m = re.search(r"(\d{1,2})\s*/\s*(\d{2})", tab_text)
@@ -134,12 +167,9 @@ def scrape() -> list[dict]:
         browser = p.chromium.launch(headless=True)
         page = browser.new_page(user_agent=_UA)
 
+        load_failure = ""
         try:
-            page.goto(f"{BASE_URL}{CINEMA_PATH}", timeout=30000, wait_until="domcontentloaded")
-            try:
-                page.wait_for_selector("div.movie.row", timeout=15000)
-            except Exception:
-                pass
+            load_failure = _load_cinema_page(page)
 
             for block in page.query_selector_all("div.movie.row"):
                 title_el = block.query_selector("div.title-movie-list a")
@@ -190,9 +220,16 @@ def scrape() -> list[dict]:
 
         except Exception as e:
             print(f"  ⚠ MN4 error: {e}")
-        else:
-            if not phase1:
-                print("  ⚠ MN4 page loaded but found no movie blocks")
+            load_failure = load_failure or f"error reading cinema page: {e}"
+
+        if not phase1:
+            # Report as a scraper error (not a silent 0) so health.json and
+            # the warning mail carry the reason.
+            browser.close()
+            raise RuntimeError(
+                f"cinema page had no movie blocks after {_LOAD_ATTEMPTS} attempts"
+                + (f" — {load_failure}" if load_failure else "")
+            )
 
         # Phase 2: fetch per-movie sesiones pages for multi-day sessions.
         # Reuse the same Playwright page so the /sesiones/ JS rendering works.
