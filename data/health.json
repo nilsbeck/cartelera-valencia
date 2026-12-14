@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-14T07:03:27+00:00",
+  "generated_at": "2026-12-14T11:43:36+00:00",
   "date": "2026-12-14",
-  "code_sha": "c0f069411a841ce136412969bb77e1eabd7f75fe",
+  "code_sha": "3fe26704aa719fdf0a1f5eda030ca2cba8db40eb",
   "cinemas": {
     "abc_elsaler": {
       "rows": 150,
@@ -38,10 +38,10 @@
       "diagnostics": []
     },
     "abc_park": {
-      "rows": 239,
+      "rows": 240,
       "days": {
         "2026-12-14": 42,
-        "2026-12-15": 39,
+        "2026-12-15": 40,
         "2026-12-16": 43,
         "2026-12-17": 37,
         "2026-12-18": 9,
@@ -91,12 +91,12 @@
       "diagnostics": []
     },
     "kinepolis": {
-      "rows": 228,
+      "rows": 229,
       "days": {
         "2026-12-14": 25,
         "2026-12-15": 24,
         "2026-12-16": 25,
-        "2026-12-17": 46,
+        "2026-12-17": 47,
         "2026-12-18": 31,
         "2026-12-19": 38,
         "2026-12-20": 39
@@ -106,27 +106,24 @@
       "missing_days": [],
       "error": null,
       "diagnostics": [
-        "HTTP 200, body 9982073 bytes",
-        "parsed 69 films, 4453 total sessions"
+        "HTTP 200, body 9718005 bytes",
+        "parsed 68 films, 4233 total sessions"
       ]
     },
     "lys": {
-      "rows": 0,
+      "rows": 132,
       "days": {
-        "2026-12-14": 0,
-        "2026-12-15": 0,
-        "2026-12-16": 0,
-        "2026-12-17": 0,
+        "2026-12-14": 32,
+        "2026-12-15": 31,
+        "2026-12-16": 47,
+        "2026-12-17": 22,
         "2026-12-18": 0,
         "2026-12-19": 0,
         "2026-12-20": 0
       },
       "expected_days": 6,
-      "covered_days": 0,
+      "covered_days": 3,
       "missing_days": [
-        "2026-12-15",
-        "2026-12-16",
-        "2026-12-17",
         "2026-12-18",
         "2026-12-19",
         "2026-12-20"
@@ -152,12 +149,12 @@
       "diagnostics": []
     },
     "ocine": {
-      "rows": 131,
+      "rows": 135,
       "days": {
         "2026-12-14": 35,
         "2026-12-15": 35,
         "2026-12-16": 35,
-        "2026-12-17": 26,
+        "2026-12-17": 30,
         "2026-12-18": 0,
         "2026-12-19": 0,
         "2026-12-20": 0
@@ -167,16 +164,16 @@
       "missing_days": [],
       "error": null,
       "diagnostics": [
-        "showtimes per day: {'2026-12-14': 35, '2026-12-15': 35, '2026-12-16': 35, '2026-12-17': 26}"
+        "showtimes per day: {'2026-12-14': 35, '2026-12-15': 35, '2026-12-16': 35, '2026-12-17': 30}"
       ]
     },
     "yelmo": {
-      "rows": 247,
+      "rows": 249,
       "days": {
         "2026-12-14": 48,
         "2026-12-15": 47,
         "2026-12-16": 48,
-        "2026-12-17": 41,
+        "2026-12-17": 43,
         "2026-12-18": 21,
         "2026-12-19": 21,
         "2026-12-20": 21
@@ -186,7 +183,7 @@
       "missing_days": [],
       "error": null,
       "diagnostics": [
-        "showtimes per day: {'2026-12-14': 48, '2026-12-15': 47, '2026-12-16': 48, '2026-12-17': 41, '2026-12-18': 21, '2026-12-19': 21, '2026-12-20': 21}",
+        "showtimes per day: {'2026-12-14': 48, '2026-12-15': 47, '2026-12-16': 48, '2026-12-17': 43, '2026-12-18': 21, '2026-12-19': 21, '2026-12-20': 21}",
         "languages seen: COR/COR → VOSE (BTS WORLD TOUR ARIRANG IN JAKARTA: LIVE VIEWING); ESP/ESPAÑOL → ES (Vengadores: Doomsday, Dune Parte Tres, The Holiday (Vacaciones) (20 Aniversario)); ING/INGLÉS → VO (Alicia en el País de las Maravillas - ROH 26-27, El Lago de los Cisnes - Ballet ROH 26-27, Romeo y Julieta - Ballet ROH 26-27); SUB ESP/SUB ESP → VOSE (Vengadores: Doomsday, Dune Parte Tres, The Holiday (Vacaciones) (20 Aniversario))"
       ]
     }
