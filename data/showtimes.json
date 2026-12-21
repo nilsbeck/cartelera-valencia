@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T07:00:00Z",
+  "updated_at": "2026-12-21T07:00:00Z",
   "movies": [
     {
       "id": "tmdb-791523",
@@ -4395,6 +4395,20 @@
           "cinema": "kinepolis",
           "language": "VO",
           "date": "2026-12-26",
+          "time": "20:15",
+          "url": "https://kinepolis.es/movies/detail/39297/HO00006793/0/puedes-verlo-todo"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-27",
+          "time": "16:30",
+          "url": "https://kinepolis.es/movies/detail/39297/HO00006796/0/puedes-verlo-todo"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "VO",
+          "date": "2026-12-27",
           "time": "20:15",
           "url": "https://kinepolis.es/movies/detail/39297/HO00006793/0/puedes-verlo-todo"
         }
@@ -12484,6 +12498,97 @@
           "date": "2026-12-26",
           "time": "21:30",
           "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "VO",
+          "date": "2026-12-27",
+          "time": "16:30",
+          "url": "https://kinepolis.es/movies/detail/35288/HO00006799/0/jumanji-mundo-abierto"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-27",
+          "time": "16:00",
+          "url": "https://kinepolis.es/movies/detail/35288/HO00006636/0/jumanji-mundo-abierto"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-27",
+          "time": "19:30",
+          "url": "https://kinepolis.es/movies/detail/35288/HO00006636/0/jumanji-mundo-abierto"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-27",
+          "time": "18:15",
+          "url": "https://kinepolis.es/movies/detail/35288/HO00006636/0/jumanji-mundo-abierto"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-27",
+          "time": "21:15",
+          "url": "https://kinepolis.es/movies/detail/35288/HO00006636/0/jumanji-mundo-abierto"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-27",
+          "time": "14:30",
+          "url": "https://kinepolis.es/movies/detail/35288/HO00006636/0/jumanji-mundo-abierto"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "ES",
+          "date": "2026-12-27",
+          "time": "15:50",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "ES",
+          "date": "2026-12-27",
+          "time": "17:00",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "ES",
+          "date": "2026-12-27",
+          "time": "19:40",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "ES",
+          "date": "2026-12-27",
+          "time": "22:30",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "VOSE",
+          "date": "2026-12-27",
+          "time": "16:10",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "VOSE",
+          "date": "2026-12-27",
+          "time": "18:50",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "VOSE",
+          "date": "2026-12-27",
+          "time": "21:30",
+          "url": "https://cineyelmo.com/es"
         }
       ]
     },
@@ -12535,36 +12640,6 @@
           "date": "2026-12-23",
           "time": "20:25",
           "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/30-anos-30-peliculas-relatos-salvajes/68963/?step=2"
-        }
-      ]
-    },
-    {
-      "id": "tmdb-1381071",
-      "title": "GODZILLA MINUS ZERO",
-      "title_local": "Godzilla Minus Zero",
-      "poster": "posters/godzilla-minus-zero.jpg",
-      "rating": 7.6,
-      "duration": 135,
-      "genres": [
-        "Ciencia ficción",
-        "Terror",
-        "Acción"
-      ],
-      "trailer_youtube_id": "XbWoyfA44qA",
-      "showtimes": [
-        {
-          "cinema": "abc_park",
-          "language": "VOSE",
-          "date": "2026-12-19",
-          "time": "11:45",
-          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/godzilla-minus-zero/3534/"
-        },
-        {
-          "cinema": "abc_park",
-          "language": "VOSE",
-          "date": "2026-12-20",
-          "time": "11:45",
-          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/godzilla-minus-zero/3534/"
         }
       ]
     },
@@ -12733,6 +12808,13 @@
           "cinema": "dor",
           "language": "ES",
           "date": "2026-12-26",
+          "time": "19:35",
+          "url": "https://www.reservaentradas.com/cine/valencia/cinestudiodor"
+        },
+        {
+          "cinema": "dor",
+          "language": "ES",
+          "date": "2026-12-27",
           "time": "19:35",
           "url": "https://www.reservaentradas.com/cine/valencia/cinestudiodor"
         }
@@ -13595,6 +13677,20 @@
           "cinema": "dor",
           "language": "ES",
           "date": "2026-12-26",
+          "time": "21:40",
+          "url": "https://www.reservaentradas.com/cine/valencia/cinestudiodor"
+        },
+        {
+          "cinema": "dor",
+          "language": "ES",
+          "date": "2026-12-27",
+          "time": "17:30",
+          "url": "https://www.reservaentradas.com/cine/valencia/cinestudiodor"
+        },
+        {
+          "cinema": "dor",
+          "language": "ES",
+          "date": "2026-12-27",
           "time": "21:40",
           "url": "https://www.reservaentradas.com/cine/valencia/cinestudiodor"
         }
@@ -22003,120 +22099,6 @@
       ]
     },
     {
-      "id": "tmdb-1299799",
-      "title": "CHOPIN",
-      "title_local": "Chopin",
-      "poster": "posters/chopin.jpg",
-      "rating": 6.6,
-      "duration": 114,
-      "genres": [
-        "Drama",
-        "Historia",
-        "Música"
-      ],
-      "trailer_youtube_id": "oXQ0valF-DI",
-      "showtimes": [
-        {
-          "cinema": "dor",
-          "language": "ES",
-          "date": "2026-12-14",
-          "time": "16:45",
-          "url": "https://www.reservaentradas.com/cine/valencia/cinestudiodor"
-        },
-        {
-          "cinema": "dor",
-          "language": "ES",
-          "date": "2026-12-14",
-          "time": "20:25",
-          "url": "https://www.reservaentradas.com/cine/valencia/cinestudiodor"
-        },
-        {
-          "cinema": "dor",
-          "language": "ES",
-          "date": "2026-12-15",
-          "time": "16:45",
-          "url": "https://www.reservaentradas.com/cine/valencia/cinestudiodor"
-        },
-        {
-          "cinema": "dor",
-          "language": "ES",
-          "date": "2026-12-15",
-          "time": "20:25",
-          "url": "https://www.reservaentradas.com/cine/valencia/cinestudiodor"
-        },
-        {
-          "cinema": "dor",
-          "language": "ES",
-          "date": "2026-12-16",
-          "time": "16:45",
-          "url": "https://www.reservaentradas.com/cine/valencia/cinestudiodor"
-        },
-        {
-          "cinema": "dor",
-          "language": "ES",
-          "date": "2026-12-16",
-          "time": "20:25",
-          "url": "https://www.reservaentradas.com/cine/valencia/cinestudiodor"
-        },
-        {
-          "cinema": "dor",
-          "language": "ES",
-          "date": "2026-12-17",
-          "time": "16:45",
-          "url": "https://www.reservaentradas.com/cine/valencia/cinestudiodor"
-        },
-        {
-          "cinema": "dor",
-          "language": "ES",
-          "date": "2026-12-17",
-          "time": "20:25",
-          "url": "https://www.reservaentradas.com/cine/valencia/cinestudiodor"
-        },
-        {
-          "cinema": "dor",
-          "language": "ES",
-          "date": "2026-12-18",
-          "time": "16:45",
-          "url": "https://www.reservaentradas.com/cine/valencia/cinestudiodor"
-        },
-        {
-          "cinema": "dor",
-          "language": "ES",
-          "date": "2026-12-18",
-          "time": "20:25",
-          "url": "https://www.reservaentradas.com/cine/valencia/cinestudiodor"
-        },
-        {
-          "cinema": "dor",
-          "language": "ES",
-          "date": "2026-12-19",
-          "time": "16:45",
-          "url": "https://www.reservaentradas.com/cine/valencia/cinestudiodor"
-        },
-        {
-          "cinema": "dor",
-          "language": "ES",
-          "date": "2026-12-19",
-          "time": "20:25",
-          "url": "https://www.reservaentradas.com/cine/valencia/cinestudiodor"
-        },
-        {
-          "cinema": "dor",
-          "language": "ES",
-          "date": "2026-12-20",
-          "time": "16:45",
-          "url": "https://www.reservaentradas.com/cine/valencia/cinestudiodor"
-        },
-        {
-          "cinema": "dor",
-          "language": "ES",
-          "date": "2026-12-20",
-          "time": "20:25",
-          "url": "https://www.reservaentradas.com/cine/valencia/cinestudiodor"
-        }
-      ]
-    },
-    {
       "id": "tmdb-1744346",
       "title": "Cine familiar – Superthings: La película",
       "title_local": "Superthings: La película",
@@ -24121,119 +24103,6 @@
           "date": "2026-12-24",
           "time": "17:45",
           "url": "https://tickets.ocinepremiumaqua.es/?nocap=1#/DetallPelicula/11155"
-        }
-      ]
-    },
-    {
-      "id": "tmdb-1258181",
-      "title": "LA VIDA DE UNA MUJER",
-      "title_local": "La vida de una mujer",
-      "poster": "posters/la-vida-de-una-mujer.jpg",
-      "rating": 6.4,
-      "duration": 98,
-      "genres": [
-        "Drama",
-        "Comedia"
-      ],
-      "trailer_youtube_id": null,
-      "showtimes": [
-        {
-          "cinema": "dor",
-          "language": "ES",
-          "date": "2026-12-14",
-          "time": "18:40",
-          "url": "https://www.reservaentradas.com/cine/valencia/cinestudiodor"
-        },
-        {
-          "cinema": "dor",
-          "language": "ES",
-          "date": "2026-12-14",
-          "time": "22:20",
-          "url": "https://www.reservaentradas.com/cine/valencia/cinestudiodor"
-        },
-        {
-          "cinema": "dor",
-          "language": "ES",
-          "date": "2026-12-15",
-          "time": "18:40",
-          "url": "https://www.reservaentradas.com/cine/valencia/cinestudiodor"
-        },
-        {
-          "cinema": "dor",
-          "language": "ES",
-          "date": "2026-12-15",
-          "time": "22:20",
-          "url": "https://www.reservaentradas.com/cine/valencia/cinestudiodor"
-        },
-        {
-          "cinema": "dor",
-          "language": "ES",
-          "date": "2026-12-16",
-          "time": "18:40",
-          "url": "https://www.reservaentradas.com/cine/valencia/cinestudiodor"
-        },
-        {
-          "cinema": "dor",
-          "language": "ES",
-          "date": "2026-12-16",
-          "time": "22:20",
-          "url": "https://www.reservaentradas.com/cine/valencia/cinestudiodor"
-        },
-        {
-          "cinema": "dor",
-          "language": "ES",
-          "date": "2026-12-17",
-          "time": "18:40",
-          "url": "https://www.reservaentradas.com/cine/valencia/cinestudiodor"
-        },
-        {
-          "cinema": "dor",
-          "language": "ES",
-          "date": "2026-12-17",
-          "time": "22:20",
-          "url": "https://www.reservaentradas.com/cine/valencia/cinestudiodor"
-        },
-        {
-          "cinema": "dor",
-          "language": "ES",
-          "date": "2026-12-18",
-          "time": "18:40",
-          "url": "https://www.reservaentradas.com/cine/valencia/cinestudiodor"
-        },
-        {
-          "cinema": "dor",
-          "language": "ES",
-          "date": "2026-12-18",
-          "time": "22:20",
-          "url": "https://www.reservaentradas.com/cine/valencia/cinestudiodor"
-        },
-        {
-          "cinema": "dor",
-          "language": "ES",
-          "date": "2026-12-19",
-          "time": "18:40",
-          "url": "https://www.reservaentradas.com/cine/valencia/cinestudiodor"
-        },
-        {
-          "cinema": "dor",
-          "language": "ES",
-          "date": "2026-12-19",
-          "time": "22:20",
-          "url": "https://www.reservaentradas.com/cine/valencia/cinestudiodor"
-        },
-        {
-          "cinema": "dor",
-          "language": "ES",
-          "date": "2026-12-20",
-          "time": "18:40",
-          "url": "https://www.reservaentradas.com/cine/valencia/cinestudiodor"
-        },
-        {
-          "cinema": "dor",
-          "language": "ES",
-          "date": "2026-12-20",
-          "time": "22:20",
-          "url": "https://www.reservaentradas.com/cine/valencia/cinestudiodor"
         }
       ]
     },
@@ -46205,41 +46074,6 @@
       ]
     },
     {
-      "id": "tmdb-267548",
-      "title": "EL CASCANUECES (BALLET)",
-      "title_local": "Pyotr Tchaikovsky Ballet 'The Nutcracker - Ballet in three acts with an epilogue' 2012 at the Mariinsky Theatre in St. Petersburg",
-      "poster": "posters/el-cascanueces-ballet.jpg",
-      "rating": 5.0,
-      "duration": 104,
-      "genres": [
-        "Música"
-      ],
-      "trailer_youtube_id": "dRuFN5SIl5A",
-      "showtimes": [
-        {
-          "cinema": "lys",
-          "language": "VOSE",
-          "date": "2026-12-17",
-          "time": "19:35",
-          "url": "https://www.reservaentradas.com/entrada/valencia/cineslys/el-cascanueces-ballet/388815/?step=2"
-        },
-        {
-          "cinema": "lys",
-          "language": "VOSE",
-          "date": "2026-12-20",
-          "time": "16:00",
-          "url": "https://www.reservaentradas.com/entrada/valencia/cineslys/el-cascanueces-ballet/388816/?step=2"
-        },
-        {
-          "cinema": "lys",
-          "language": "ES",
-          "date": "2026-12-20",
-          "time": "16:00",
-          "url": "https://www.reservaentradas.com/entrada/valencia/cineslys/el-cascanueces-ballet/388816/?step=2"
-        }
-      ]
-    },
-    {
       "id": "tmdb-12177",
       "title": "GURÚ",
       "title_local": "El gurú del buen rollo",
@@ -46257,6 +46091,13 @@
           "language": "ES",
           "date": "2026-12-20",
           "time": "22:25",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/guru/3651/"
+        },
+        {
+          "cinema": "abc_park",
+          "language": "ES",
+          "date": "2026-12-21",
+          "time": "22:30",
           "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/guru/3651/"
         }
       ]
@@ -56284,6 +56125,139 @@
           "date": "2026-12-26",
           "time": "21:20",
           "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "VO",
+          "date": "2026-12-27",
+          "time": "14:00",
+          "url": "https://kinepolis.es/movies/detail/36318/HO00006684/0/dune-parte-tres"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-27",
+          "time": "17:45",
+          "url": "https://kinepolis.es/movies/detail/36318/HO00006371/0/dune-parte-tres"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-27",
+          "time": "21:15",
+          "url": "https://kinepolis.es/movies/detail/36318/HO00006371/0/dune-parte-tres"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "VO",
+          "date": "2026-12-27",
+          "time": "10:30",
+          "url": "https://kinepolis.es/movies/detail/36318/HO00006684/0/dune-parte-tres"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "VO",
+          "date": "2026-12-27",
+          "time": "16:00",
+          "url": "https://kinepolis.es/movies/detail/36318/HO00006684/0/dune-parte-tres"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "VO",
+          "date": "2026-12-27",
+          "time": "19:45",
+          "url": "https://kinepolis.es/movies/detail/36318/HO00006684/0/dune-parte-tres"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-27",
+          "time": "17:00",
+          "url": "https://kinepolis.es/movies/detail/36318/HO00006371/0/dune-parte-tres"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-27",
+          "time": "20:45",
+          "url": "https://kinepolis.es/movies/detail/36318/HO00006371/0/dune-parte-tres"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "VO",
+          "date": "2026-12-27",
+          "time": "17:15",
+          "url": "https://kinepolis.es/movies/detail/36318/HO00006684/0/dune-parte-tres"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "VO",
+          "date": "2026-12-27",
+          "time": "21:00",
+          "url": "https://kinepolis.es/movies/detail/36318/HO00006684/0/dune-parte-tres"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-27",
+          "time": "16:15",
+          "url": "https://kinepolis.es/movies/detail/36318/HO00006371/0/dune-parte-tres"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-27",
+          "time": "19:45",
+          "url": "https://kinepolis.es/movies/detail/36318/HO00006371/0/dune-parte-tres"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "VO",
+          "date": "2026-12-27",
+          "time": "11:30",
+          "url": "https://kinepolis.es/movies/detail/36318/HO00006684/0/dune-parte-tres"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-27",
+          "time": "11:00",
+          "url": "https://kinepolis.es/movies/detail/36318/HO00006371/0/dune-parte-tres"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "ES",
+          "date": "2026-12-27",
+          "time": "16:00",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "ES",
+          "date": "2026-12-27",
+          "time": "19:10",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "ES",
+          "date": "2026-12-27",
+          "time": "22:20",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "VOSE",
+          "date": "2026-12-27",
+          "time": "18:10",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "VOSE",
+          "date": "2026-12-27",
+          "time": "21:20",
+          "url": "https://cineyelmo.com/es"
         }
       ]
     },
@@ -59623,6 +59597,32 @@
           "date": "2026-12-23",
           "time": "18:15",
           "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/el-director/68961/?step=2"
+        }
+      ]
+    },
+    {
+      "id": "local-wilder-cinema-que-bello-es-vivir",
+      "title": "Wilder Cinema – ¡Qué bello es vivir!",
+      "title_local": "Wilder Cinema – ¡Qué bello es vivir!",
+      "poster": null,
+      "rating": null,
+      "duration": null,
+      "genres": [],
+      "trailer_youtube_id": null,
+      "showtimes": [
+        {
+          "cinema": "babel",
+          "language": "ES",
+          "date": "2026-12-21",
+          "time": "20:15",
+          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/wilder-cinema-iexcl-que-bello-es-vivir/68487/?step=2"
+        },
+        {
+          "cinema": "babel",
+          "language": "VOSE",
+          "date": "2026-12-21",
+          "time": "20:15",
+          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/wilder-cinema-iexcl-que-bello-es-vivir/68487/?step=2"
         }
       ]
     },
@@ -65115,32 +65115,6 @@
       ]
     },
     {
-      "id": "local-wilder-cinema-que-bello-es-vivir",
-      "title": "Wilder Cinema – ¡Qué bello es vivir!",
-      "title_local": "Wilder Cinema – ¡Qué bello es vivir!",
-      "poster": null,
-      "rating": null,
-      "duration": null,
-      "genres": [],
-      "trailer_youtube_id": null,
-      "showtimes": [
-        {
-          "cinema": "babel",
-          "language": "ES",
-          "date": "2026-12-21",
-          "time": "20:15",
-          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/wilder-cinema-iexcl-que-bello-es-vivir/68487/?step=2"
-        },
-        {
-          "cinema": "babel",
-          "language": "VOSE",
-          "date": "2026-12-21",
-          "time": "20:15",
-          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/wilder-cinema-iexcl-que-bello-es-vivir/68487/?step=2"
-        }
-      ]
-    },
-    {
       "id": "tmdb-1855050",
       "title": "Cine familiar – Momonsters. Película de navidad.",
       "title_local": "Momonsters. La película de Navidad",
@@ -65249,6 +65223,25 @@
           "date": "2026-12-28",
           "time": "20:15",
           "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/wilder-cinema-fanny-y-alexander/68486/?step=2"
+        }
+      ]
+    },
+    {
+      "id": "local-preestreno-cobarde",
+      "title": "Preestreno – Cobarde",
+      "title_local": "Preestreno – Cobarde",
+      "poster": null,
+      "rating": null,
+      "duration": null,
+      "genres": [],
+      "trailer_youtube_id": null,
+      "showtimes": [
+        {
+          "cinema": "babel",
+          "language": "VOSE",
+          "date": "2026-12-29",
+          "time": "20:00",
+          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/preestreno-cobarde/68982/?step=2"
         }
       ]
     },
@@ -98046,6 +98039,315 @@
           "date": "2026-12-20",
           "time": "11:45",
           "url": "https://tickets.ocinepremiumaqua.es/?nocap=1#/DetallPelicula/10902"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-27",
+          "time": "16:00",
+          "url": "https://kinepolis.es/movies/detail/23946/HO00006382/0/vengadores-doomsday"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-27",
+          "time": "16:15",
+          "url": "https://kinepolis.es/movies/detail/23946/HO00006382/0/vengadores-doomsday"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "VO",
+          "date": "2026-12-27",
+          "time": "16:45",
+          "url": "https://kinepolis.es/movies/detail/23946/HO00006720/0/vengadores-doomsday"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "VO",
+          "date": "2026-12-27",
+          "time": "17:45",
+          "url": "https://kinepolis.es/movies/detail/23946/HO00006720/0/vengadores-doomsday"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-27",
+          "time": "18:00",
+          "url": "https://kinepolis.es/movies/detail/23946/HO00006382/0/vengadores-doomsday"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-27",
+          "time": "18:30",
+          "url": "https://kinepolis.es/movies/detail/23946/HO00006382/0/vengadores-doomsday"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-27",
+          "time": "19:00",
+          "url": "https://kinepolis.es/movies/detail/23946/HO00006382/0/vengadores-doomsday"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-27",
+          "time": "20:00",
+          "url": "https://kinepolis.es/movies/detail/23946/HO00006382/0/vengadores-doomsday"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-27",
+          "time": "20:15",
+          "url": "https://kinepolis.es/movies/detail/23946/HO00006382/0/vengadores-doomsday"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "VO",
+          "date": "2026-12-27",
+          "time": "20:45",
+          "url": "https://kinepolis.es/movies/detail/23946/HO00006720/0/vengadores-doomsday"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-27",
+          "time": "21:00",
+          "url": "https://kinepolis.es/movies/detail/23946/HO00006382/0/vengadores-doomsday"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "VO",
+          "date": "2026-12-27",
+          "time": "21:45",
+          "url": "https://kinepolis.es/movies/detail/23946/HO00006720/0/vengadores-doomsday"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-27",
+          "time": "17:15",
+          "url": "https://kinepolis.es/movies/detail/23946/HO00006382/0/vengadores-doomsday"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "VO",
+          "date": "2026-12-27",
+          "time": "10:45",
+          "url": "https://kinepolis.es/movies/detail/23946/HO00006720/0/vengadores-doomsday"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-27",
+          "time": "11:30",
+          "url": "https://kinepolis.es/movies/detail/23946/HO00006382/0/vengadores-doomsday"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-27",
+          "time": "10:00",
+          "url": "https://kinepolis.es/movies/detail/23946/HO00006382/0/vengadores-doomsday"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "ES",
+          "date": "2026-12-27",
+          "time": "16:10",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "ES",
+          "date": "2026-12-27",
+          "time": "18:25",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "ES",
+          "date": "2026-12-27",
+          "time": "19:20",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "ES",
+          "date": "2026-12-27",
+          "time": "21:45",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "ES",
+          "date": "2026-12-27",
+          "time": "22:45",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "VOSE",
+          "date": "2026-12-27",
+          "time": "15:45",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "VOSE",
+          "date": "2026-12-27",
+          "time": "17:10",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "VOSE",
+          "date": "2026-12-27",
+          "time": "18:45",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "VOSE",
+          "date": "2026-12-27",
+          "time": "20:30",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "VOSE",
+          "date": "2026-12-27",
+          "time": "21:45",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "ocine",
+          "language": "VOSE",
+          "date": "2026-12-21",
+          "time": "15:15",
+          "url": "https://tickets.ocinepremiumaqua.es/?nocap=1#/DetallPelicula/10902"
+        }
+      ]
+    },
+    {
+      "id": "local-cine-club-lys-rose",
+      "title": "CINE CLUB LYS, ROSE",
+      "title_local": "CINE CLUB LYS, ROSE",
+      "poster": null,
+      "rating": null,
+      "duration": null,
+      "genres": [],
+      "trailer_youtube_id": null,
+      "showtimes": [
+        {
+          "cinema": "lys",
+          "language": "ES",
+          "date": "2026-12-21",
+          "time": "16:30",
+          "url": "https://www.reservaentradas.com/entrada/valencia/cineslys/cine-club-lys-rose/390775/?step=2"
+        },
+        {
+          "cinema": "lys",
+          "language": "ES",
+          "date": "2026-12-21",
+          "time": "18:00",
+          "url": "https://www.reservaentradas.com/entrada/valencia/cineslys/cine-club-lys-rose/390777/?step=2"
+        },
+        {
+          "cinema": "lys",
+          "language": "ES",
+          "date": "2026-12-21",
+          "time": "19:30",
+          "url": "https://www.reservaentradas.com/entrada/valencia/cineslys/cine-club-lys-rose/390776/?step=2"
+        }
+      ]
+    },
+    {
+      "id": "local-raul-anton-yo-fui-al-cine-en-la-egb",
+      "title": "Raúl Antón. Yo fui al cine en la EGB",
+      "title_local": "Raúl Antón. Yo fui al cine en la EGB",
+      "poster": null,
+      "rating": null,
+      "duration": null,
+      "genres": [],
+      "trailer_youtube_id": null,
+      "showtimes": [
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2026-12-27",
+          "time": "18:00",
+          "url": "https://kinepolis.es/movies/detail/39081/HO00006692/0/raul-anton-yo-fui-al-cine-en-la-egb"
+        }
+      ]
+    },
+    {
+      "id": "local-club-rosebud-el-mal-padre",
+      "title": "CLUB ROSEBUD: EL MAL PADRE",
+      "title_local": "CLUB ROSEBUD: EL MAL PADRE",
+      "poster": null,
+      "rating": null,
+      "duration": null,
+      "genres": [],
+      "trailer_youtube_id": null,
+      "showtimes": [
+        {
+          "cinema": "abc_park",
+          "language": "ES",
+          "date": "2026-12-21",
+          "time": "16:30",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/club-rosebud-el-mal-padre/3584/"
+        },
+        {
+          "cinema": "abc_park",
+          "language": "ES",
+          "date": "2026-12-21",
+          "time": "17:30",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/club-rosebud-el-mal-padre/3584/"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-1774647",
+      "title": "KIRO",
+      "title_local": "Kiro",
+      "poster": "posters/kiro.jpg",
+      "rating": null,
+      "duration": 92,
+      "genres": [
+        "Documental"
+      ],
+      "trailer_youtube_id": null,
+      "showtimes": [
+        {
+          "cinema": "abc_park",
+          "language": "VOSE",
+          "date": "2026-12-21",
+          "time": "16:15",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/kiro/3654/"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-1651199",
+      "title": "MEDITAR",
+      "title_local": "Meditar",
+      "poster": "posters/meditar.jpg",
+      "rating": null,
+      "duration": 83,
+      "genres": [
+        "Documental"
+      ],
+      "trailer_youtube_id": null,
+      "showtimes": [
+        {
+          "cinema": "abc_park",
+          "language": "ES",
+          "date": "2026-12-21",
+          "time": "16:00",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/meditar/3653/"
         }
       ]
     },
@@ -98568,32 +98870,6 @@
       ]
     },
     {
-      "id": "local-solo-en-casa-35mm",
-      "title": "SOLO EN CASA - 35MM",
-      "title_local": "SOLO EN CASA - 35MM",
-      "poster": null,
-      "rating": null,
-      "duration": null,
-      "genres": [],
-      "trailer_youtube_id": null,
-      "showtimes": [
-        {
-          "cinema": "abc_park",
-          "language": "ES",
-          "date": "2026-12-19",
-          "time": "18:00",
-          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/solo-en-casa---35mm/3638/"
-        },
-        {
-          "cinema": "abc_park",
-          "language": "ES",
-          "date": "2026-12-20",
-          "time": "12:00",
-          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/solo-en-casa---35mm/3638/"
-        }
-      ]
-    },
-    {
       "id": "local-un-lobo-entre-los-cisnes",
       "title": "UN LOBO ENTRE LOS CISNES",
       "title_local": "UN LOBO ENTRE LOS CISNES",
@@ -98671,6 +98947,13 @@
           "language": "VOSE",
           "date": "2026-12-20",
           "time": "20:10",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/un-lobo-entre-los-cisnes/3667/"
+        },
+        {
+          "cinema": "abc_park",
+          "language": "VOSE",
+          "date": "2026-12-21",
+          "time": "20:20",
           "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/un-lobo-entre-los-cisnes/3667/"
         }
       ]
@@ -98789,6 +99072,64 @@
           "date": "2026-12-24",
           "time": "17:00",
           "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/vengadores-doomsday-3d/3416/"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-1277047",
+      "title": "EL CHICO AL BORDE DEL MUNDO",
+      "title_local": "El Chico al Borde del Mundo",
+      "poster": "posters/el-chico-al-borde-del-mundo.jpg",
+      "rating": null,
+      "duration": 93,
+      "genres": [
+        "Animación",
+        "Familia",
+        "Fantasía"
+      ],
+      "trailer_youtube_id": "v-ysFdZzI8U",
+      "showtimes": [
+        {
+          "cinema": "abc_granturia",
+          "language": "ES",
+          "date": "2026-12-18",
+          "time": "16:15",
+          "url": "https://www.reservaentradas.com/sesiones/xirivella/abcgranturia/el-chico-al-borde-del-mundo/3668/"
+        },
+        {
+          "cinema": "abc_granturia",
+          "language": "ES",
+          "date": "2026-12-19",
+          "time": "16:15",
+          "url": "https://www.reservaentradas.com/sesiones/xirivella/abcgranturia/el-chico-al-borde-del-mundo/3668/"
+        },
+        {
+          "cinema": "abc_granturia",
+          "language": "ES",
+          "date": "2026-12-20",
+          "time": "16:15",
+          "url": "https://www.reservaentradas.com/sesiones/xirivella/abcgranturia/el-chico-al-borde-del-mundo/3668/"
+        },
+        {
+          "cinema": "abc_granturia",
+          "language": "ES",
+          "date": "2026-12-21",
+          "time": "16:15",
+          "url": "https://www.reservaentradas.com/sesiones/xirivella/abcgranturia/el-chico-al-borde-del-mundo/3668/"
+        },
+        {
+          "cinema": "abc_granturia",
+          "language": "ES",
+          "date": "2026-12-22",
+          "time": "16:15",
+          "url": "https://www.reservaentradas.com/sesiones/xirivella/abcgranturia/el-chico-al-borde-del-mundo/3668/"
+        },
+        {
+          "cinema": "abc_granturia",
+          "language": "ES",
+          "date": "2026-12-23",
+          "time": "16:15",
+          "url": "https://www.reservaentradas.com/sesiones/xirivella/abcgranturia/el-chico-al-borde-del-mundo/3668/"
         }
       ]
     },
@@ -99370,64 +99711,6 @@
           "date": "2026-12-17",
           "time": "17:00",
           "url": "https://www.reservaentradas.com/sesiones/valencia/abcelsaler/momonsters-pelicula-de-navidad/3627/"
-        }
-      ]
-    },
-    {
-      "id": "tmdb-1277047",
-      "title": "EL CHICO AL BORDE DEL MUNDO",
-      "title_local": "El Chico al Borde del Mundo",
-      "poster": "posters/el-chico-al-borde-del-mundo.jpg",
-      "rating": null,
-      "duration": 93,
-      "genres": [
-        "Animación",
-        "Familia",
-        "Fantasía"
-      ],
-      "trailer_youtube_id": "v-ysFdZzI8U",
-      "showtimes": [
-        {
-          "cinema": "abc_granturia",
-          "language": "ES",
-          "date": "2026-12-18",
-          "time": "16:15",
-          "url": "https://www.reservaentradas.com/sesiones/xirivella/abcgranturia/el-chico-al-borde-del-mundo/3668/"
-        },
-        {
-          "cinema": "abc_granturia",
-          "language": "ES",
-          "date": "2026-12-19",
-          "time": "16:15",
-          "url": "https://www.reservaentradas.com/sesiones/xirivella/abcgranturia/el-chico-al-borde-del-mundo/3668/"
-        },
-        {
-          "cinema": "abc_granturia",
-          "language": "ES",
-          "date": "2026-12-20",
-          "time": "16:15",
-          "url": "https://www.reservaentradas.com/sesiones/xirivella/abcgranturia/el-chico-al-borde-del-mundo/3668/"
-        },
-        {
-          "cinema": "abc_granturia",
-          "language": "ES",
-          "date": "2026-12-21",
-          "time": "16:15",
-          "url": "https://www.reservaentradas.com/sesiones/xirivella/abcgranturia/el-chico-al-borde-del-mundo/3668/"
-        },
-        {
-          "cinema": "abc_granturia",
-          "language": "ES",
-          "date": "2026-12-22",
-          "time": "16:15",
-          "url": "https://www.reservaentradas.com/sesiones/xirivella/abcgranturia/el-chico-al-borde-del-mundo/3668/"
-        },
-        {
-          "cinema": "abc_granturia",
-          "language": "ES",
-          "date": "2026-12-23",
-          "time": "16:15",
-          "url": "https://www.reservaentradas.com/sesiones/xirivella/abcgranturia/el-chico-al-borde-del-mundo/3668/"
         }
       ]
     }
