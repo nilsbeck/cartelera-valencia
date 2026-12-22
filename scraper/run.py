@@ -152,6 +152,16 @@ def merge_showtimes(existing: list, new: list) -> list:
     return result
 
 
+def unpack_scrape_result(raw) -> "tuple[list[dict], list[str], str | None]":
+    """Scrapers return rows, (rows, diags) or (rows, diags, warning)."""
+    if not isinstance(raw, tuple):
+        raw = (raw,)
+    rows = raw[0]
+    diags = raw[1] if len(raw) > 1 else []
+    warning = raw[2] if len(raw) > 2 else None
+    return rows, diags, warning
+
+
 def run():
     print("── Cartelera Valencia Scraper ──")
     existing = load_existing()
@@ -180,24 +190,21 @@ def run():
     # Diagnostic strings returned by scrapers that support it (e.g. kinepolis).
     # Keyed by cinema_id; included in warning mail when the cinema has 0 results.
     cinema_diags: dict[str, list[str]] = {}
+    # Cinemas that returned rows but lost most of their movies (failures.py).
+    cinema_warnings: dict[str, str] = {}
 
     def _run(cinema_id: str, scrape_fn) -> list[tuple]:
         print(f"[{cinema_id}] Scraping…")
         try:
-            raw = scrape_fn()
-            # Scrapers may return (rows, diags) or just rows.
-            if isinstance(raw, tuple):
-                rows, diags = raw
-            else:
-                rows, diags = raw, []
+            rows, diags, warning = unpack_scrape_result(scrape_fn())
             for r in rows:
                 r["cinema"]   = cinema_id
                 r["language"] = normalize_lang(r.get("language", ""))
             print(f"[{cinema_id}] → {len(rows)} showtimes")
-            return [(cinema_id, rows, None, diags)]
+            return [(cinema_id, rows, None, diags, warning)]
         except Exception as e:
             print(f"[{cinema_id}] ✗ Failed: {e}")
-            return [(cinema_id, [], e, [])]
+            return [(cinema_id, [], e, [], None)]
 
     def _run_abc() -> list[tuple]:
         results = []
@@ -209,13 +216,15 @@ def run():
         futures = [pool.submit(_run, cid, fn) for cid, fn in solo_scrapers]
         futures.append(pool.submit(_run_abc))
         for future in as_completed(futures):
-            for cinema_id, rows, error, diags in future.result():
+            for cinema_id, rows, error, diags, warning in future.result():
                 if error:
                     scraper_errors.append((cinema_id, error))
                 else:
                     all_raw.extend(rows)
                     if diags:
                         cinema_diags[cinema_id] = diags
+                    if warning:
+                        cinema_warnings[cinema_id] = warning
 
     if scraper_errors:
         for cid, err in scraper_errors:
@@ -224,12 +233,14 @@ def run():
     # Health report for the GitHub "Scraper health" workflow. Written before
     # the slow TMDB step so a later crash still leaves an up-to-date report.
     health = build_health_report(all_raw, scraper_errors, cinema_diags,
-                                 code_sha=current_code_sha())
+                                 code_sha=current_code_sha(),
+                                 cinema_warnings=cinema_warnings)
     with open(HEALTH_FILE, "w", encoding="utf-8") as f:
         json.dump(health, f, ensure_ascii=False, indent=2)
         f.write("\n")
 
     warnings = [f"Scraper failed — {cid}: {err}" for cid, err in scraper_errors]
+    warnings += [f"Data incomplete — {cid}: {w}" for cid, w in sorted(cinema_warnings.items())]
     for w in validate_per_cinema_per_day(all_raw, scraper_errors):
         cinema = w.split(" ")[0]
         if cinema in cinema_diags:
@@ -392,6 +403,7 @@ def build_health_report(
     cinema_diags: "dict[str, list[str]] | None" = None,
     today: "date | None" = None,
     code_sha: "str | None" = None,
+    cinema_warnings: "dict[str, str] | None" = None,
 ) -> dict:
     """Per-cinema result of THIS run, written to data/health.json.
 
@@ -404,7 +416,8 @@ def build_health_report(
     cinema's expected window; "expected_days"/"covered_days"/"missing_days"
     use the per-cinema windows from expected_dates_by_cinema(). "code_sha"
     is the commit the scrapers ran from, so the workflow can tell whether
-    scraper code changed after the report was written.
+    scraper code changed after the report was written. "warning" is set when
+    the scraper returned rows but most of its movies failed (failures.py).
     """
     from datetime import datetime, timezone
 
@@ -430,6 +443,7 @@ def build_health_report(
             "covered_days":  len(covered),
             "missing_days":  sorted(expected - covered),
             "error":         errors.get(cid),
+            "warning":       (cinema_warnings or {}).get(cid),
             "diagnostics":   list(diags.get(cid, []))[:10],
         }
     return {

@@ -60,6 +60,8 @@ def cinema_problem(info: dict, report_date: "str | None" = None) -> "str | None"
         return f"scraper raised: {info['error']}"
     if not info.get("rows"):
         return "returned 0 showtimes"
+    if info.get("warning"):  # rows, but most movies failed (failures.py)
+        return info["warning"]
     days = info.get("days")
     if days:
         try:

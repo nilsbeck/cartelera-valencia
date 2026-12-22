@@ -36,6 +36,8 @@ from urllib.parse import parse_qs, urlsplit
 
 from playwright.async_api import async_playwright
 
+from failures import mostly_failed_warning
+
 SITE = "https://www.cinesabc.com"
 
 # (cinema_id, subdominio, recinto id)
@@ -222,7 +224,8 @@ async def _fetch_index(context, sub: str) -> dict:
 
 
 async def _fetch_event(context, sem, sub: str, recinto: int,
-                       ev_id: int, title: str) -> "dict | None":
+                       ev_id: int, title: str, failures: "list[str]") -> "dict | None":
+    """The movie's Evento, or None after adding the reason to `failures`."""
     url = _movie_url(sub, recinto, ev_id, title)
     async with sem:
         page = await context.new_page()
@@ -237,15 +240,19 @@ async def _fetch_event(context, sem, sub: str, recinto: int,
             evento = data.get("Evento") if isinstance(data, dict) else None
             if isinstance(evento, list):
                 evento = evento[0] if evento else None
-            return evento if isinstance(evento, dict) else None
+            if isinstance(evento, dict):
+                return evento
+            failures.append(f"{title}: response without an Evento")
+            return None
         except Exception as e:
+            failures.append(f"{title}: {e}")
             print(f"  ⚠ ABC ({sub}) sessions for '{title}' ({ev_id}) failed: {e}")
             return None
         finally:
             await page.close()
 
 
-async def _scrape_cinema(sub: str, recinto: int) -> list[dict]:
+async def _scrape_cinema(sub: str, recinto: int) -> "tuple[list[dict], list[str], str | None]":
     async with async_playwright() as p:
         browser = await p.chromium.launch(headless=True)
         context = await browser.new_context(user_agent=_UA)
@@ -254,12 +261,14 @@ async def _scrape_cinema(sub: str, recinto: int) -> list[dict]:
             events = _events_to_visit(index)
             if not events:
                 print(f"  ⚠ ABC ({sub}) cartelera loaded but listed no movies")
-                return []
+                return [], [], None
 
             sem = asyncio.Semaphore(_CONCURRENCY)
             ids = list(events)
+            failures: list[str] = []
             fetched = await asyncio.gather(*(
-                _fetch_event(context, sem, sub, recinto, i, events[i]) for i in ids
+                _fetch_event(context, sem, sub, recinto, i, events[i], failures)
+                for i in ids
             ))
 
             # Fallback: if a movie page failed, keep at least today's
@@ -275,23 +284,23 @@ async def _scrape_cinema(sub: str, recinto: int) -> list[dict]:
                 url = (evento.get("url_de_compra")
                        or _movie_url(sub, recinto, ev_id, events[ev_id]))
                 results.extend(_extract_sessions(evento, url))
-            return results
+            return results, [], mostly_failed_warning(failures, len(ids))
         finally:
             await browser.close()
 
 
-def _launch_and_scrape(sub: str, recinto: int) -> list[dict]:
+def _launch_and_scrape(sub: str, recinto: int) -> "tuple[list[dict], list[str], str | None]":
     # run.py calls scrapers from worker threads, which have no event loop.
     return asyncio.run(_scrape_cinema(sub, recinto))
 
 
 # ── Public entry points (one per cinema, registered in run.py) ──────────────
 
-def scrape_park() -> list[dict]:
+def scrape_park() -> "tuple[list[dict], list[str], str | None]":
     return _launch_and_scrape("abcpark", 2)
 
-def scrape_elsaler() -> list[dict]:
+def scrape_elsaler() -> "tuple[list[dict], list[str], str | None]":
     return _launch_and_scrape("abcelsaler", 172)
 
-def scrape_granturia() -> list[dict]:
+def scrape_granturia() -> "tuple[list[dict], list[str], str | None]":
     return _launch_and_scrape("abcgranturia", 171)

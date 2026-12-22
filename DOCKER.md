@@ -127,7 +127,9 @@ See the [Apprise wiki](https://github.com/caronc/apprise/wiki) for the
 exact URL format for each service.
 
 By default you only get pinged when the run finishes with warnings or
-crashes. To also get a daily "clean run" heartbeat email, set
+crashes. Warnings cover a scraper that fails, a cinema without showtimes, and
+a cinema where more than half of the movies could not be loaded ("Data
+incomplete"), which otherwise looks like a normal run with fewer showtimes. To also get a daily "clean run" heartbeat email, set
 `APPRISE_NOTIFY_ON_SUCCESS=1`.
 
 ## Disabling the old GitHub Actions schedule
@@ -150,7 +152,7 @@ that file with `scraper/healthcheck.py`:
 | Verdict  | Meaning | What happens |
 |----------|---------|--------------|
 | `ok`     | every cinema looks fine | nothing |
-| `broken` | a scraper raised, returned 0 showtimes, or has none for today or tomorrow | Claude (via `anthropics/claude-code-action`) reproduces the failure on the runner, fixes the scraper, runs the tests and opens a PR labelled `scraper-autofix`, assigned to you. If it can't reach the site (Ocine blocks GitHub IPs) or isn't confident, it opens an issue instead. |
+| `broken` | a scraper raised, returned 0 showtimes, has none for today or tomorrow, or could not load more than half of its movies | Claude (via `anthropics/claude-code-action`) reproduces the failure on the runner, fixes the scraper, runs the tests and opens a PR labelled `scraper-autofix`, assigned to you. If it can't reach the site (Ocine blocks GitHub IPs) or isn't confident, it opens an issue instead. |
 | `stale`  | the report is more than 36 h old | an issue labelled `scraper-health`: the Docker job stopped pushing (not running, or failing before the commit) — not a code problem |
 | `missing` | no report yet (before the first Docker run with this code) | nothing |
 | `pending` | scraper code on `main` changed after the report was produced | nothing; the next Docker run reports on the new code |
