@@ -19,6 +19,8 @@ from datetime import date, timedelta
 from bs4 import BeautifulSoup
 from playwright.sync_api import sync_playwright
 
+from failures import sesiones_warning
+
 BASE_URL    = "https://www.reservaentradas.com"
 CINEMA_PATH = "/cine/valencia/cinesmn4"
 
@@ -157,7 +159,7 @@ def _fetch_session_map(
     return result
 
 
-def scrape() -> list[dict]:
+def scrape() -> "tuple[list[dict], list[str], str | None]":
     results = []
     today = date.today().isoformat()
     phase1: list[dict] = []
@@ -269,4 +271,4 @@ def scrape() -> list[dict]:
                     **d,
                 })
 
-    return results
+    return results, [], sesiones_warning(phase1, session_cache)

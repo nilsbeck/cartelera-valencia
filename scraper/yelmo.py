@@ -36,6 +36,8 @@ from datetime import date, datetime, timedelta, timezone
 
 from playwright.sync_api import sync_playwright
 
+from failures import mostly_failed_warning
+
 SITE_URL     = "https://cineyelmo.com/es"
 BILLBOARDS   = "https://api-g.cinepolis.com/v2/billboards/graphql"
 COUNTRY_ID   = "ES"
@@ -340,7 +342,7 @@ def _open_api(p):
     return browser, _Api(ctx, page, _replayable(captured), refresh)
 
 
-def scrape() -> "tuple[list[dict], list[str]]":
+def scrape() -> "tuple[list[dict], list[str], str | None]":
     today = date.today()
     target_dates = {(today + timedelta(days=i)).isoformat() for i in range(7)}
     results: list[dict] = []
@@ -413,10 +415,13 @@ def scrape() -> "tuple[list[dict], list[str]]":
                 diags.append(f"{len(errors)} schedule requests failed, first: {errors[0]}")
                 if len(errors) == len(movies):
                     raise RuntimeError(f"Yelmo: every schedule request failed, first: {errors[0]}")
+            warning = mostly_failed_warning(errors, len(movies))
+            if not use_billboard and not warning:
+                warning = "the Billboard query was refused, so only today's sessions were returned"
         finally:
             browser.close()
 
-    return results, diags
+    return results, diags, warning
 
 
 def _debug(movie_id: str) -> None:

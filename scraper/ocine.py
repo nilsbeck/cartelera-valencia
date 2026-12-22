@@ -33,6 +33,8 @@ from datetime import date, timedelta
 
 from playwright.sync_api import sync_playwright
 
+from failures import mostly_failed_warning
+
 TICKETS = "https://tickets.ocinepremiumaqua.es"
 APP_URL = f"{TICKETS}/?nocap=1#/"
 FILM_URL = f"{TICKETS}/?nocap=1#/DetallPelicula/{{id}}"
@@ -175,7 +177,7 @@ class _Api:
         return self._parse(path, self.page.evaluate(_GET_JS, TICKETS + path))
 
 
-def scrape() -> "tuple[list[dict], list[str]]":
+def scrape() -> "tuple[list[dict], list[str], str | None]":
     dates = _dates_until_next_thursday()
     target_dates = set(dates)
     results: list[dict] = []
@@ -229,4 +231,4 @@ def scrape() -> "tuple[list[dict], list[str]]":
         finally:
             browser.close()
 
-    return results, diags
+    return results, diags, mostly_failed_warning(errors, len(films))
