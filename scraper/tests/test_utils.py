@@ -339,6 +339,10 @@ class TestBabelDetectLanguage:
         block = self._make_block(["Idioma: Castellano"])
         assert babel_detect_lang(block) == "es"
 
+    def test_dubbed_castellano_is_es(self):
+        block = self._make_block(["Idioma: Castellano (doblada)"])
+        assert babel_detect_lang(block) == "es"
+
     def test_empty_block_defaults_es(self):
         block = self._make_block([])
         assert babel_detect_lang(block) == "es"
