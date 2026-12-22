@@ -23,6 +23,10 @@ Phase 2 (requests + BeautifulSoup, per-movie sesiones page):
   Session sections: <div id="N"> containing <a href="/entrada/.../{id}/?step=2">HH:MM</a>
 
   Falls back to movie-level /sesiones/ URL if a sesiones page cannot be fetched.
+
+User-Agent: deliberately left at the requests default. cinesbabel.com's CDN
+(Hostinger) answers 403 with a "Checking your browser" page to clients that
+claim to be Chrome but don't behave like it; the plain client gets the page.
 """
 
 import re
@@ -36,13 +40,6 @@ BOOKING_BASE = "https://www.reservaentradas.com"
 _MONTHS = {
     "Ene": 1, "Feb": 2, "Mar": 3, "Abr": 4, "May": 5, "Jun": 6,
     "Jul": 7, "Ago": 8, "Sep": 9, "Oct": 10, "Nov": 11, "Dic": 12,
-}
-
-_HEADERS = {
-    "User-Agent": (
-        "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
-        "(KHTML, like Gecko) Chrome/136.0 Safari/537.36"
-    ),
 }
 
 
@@ -115,7 +112,7 @@ def _fetch_session_map(sesiones_url: str) -> "dict[tuple[str,str], str]":
     Returns empty dict on failure.
     """
     try:
-        r = requests.get(sesiones_url, headers=_HEADERS, timeout=15)
+        r = requests.get(sesiones_url, timeout=15)
         r.raise_for_status()
     except Exception:
         return {}
@@ -150,7 +147,7 @@ def scrape() -> list[dict]:
     results = []
     phase1: list[dict] = []
 
-    r = requests.get(f"{BASE_URL}/cartelera/", headers=_HEADERS, timeout=30)
+    r = requests.get(f"{BASE_URL}/cartelera/", timeout=30)
     r.raise_for_status()
 
     soup = BeautifulSoup(r.text, "html.parser")
