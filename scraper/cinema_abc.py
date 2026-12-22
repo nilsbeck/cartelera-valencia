@@ -17,7 +17,9 @@ Phase 1 — cinema page  (/cine/<sub>)
   Each event carries only today's sessions, so we only use it for the list.
 
 Phase 2 — movie page  (/e/<sub>/<slug>/<recinto>/<eventId>)
-  The app requests  <sub>.reservaentradas.com/<sub>/sesiones?…&evento=ID…
+  The app requests  www.cinesabc.com/lata/sesiones?recinto=N&evento=ID
+  (until mid-December 2026: <sub>.reservaentradas.com/<sub>/sesiones?…, so we
+  match on the endpoint name and movie id, not on the host)
   → {"Evento": {"Titulo", "Sesiones": [{"FechaSesion": "DD/MM/YYYY",
                                          "Horatxt": "HH:MM",
                                          "Formato": "(VOSE)" | "", ...}]}}
@@ -30,6 +32,7 @@ old site showed in .etiq-hora); an empty label means dubbed (ES).
 import asyncio
 import re
 from datetime import date, timedelta
+from urllib.parse import parse_qs, urlsplit
 
 from playwright.async_api import async_playwright
 
@@ -166,6 +169,13 @@ def _movie_url(sub: str, recinto: int, ev_id: int, title: str = "") -> str:
     return f"{SITE}/e/{sub}/{slug}/{recinto}/{ev_id}"
 
 
+def _is_sesiones_url(url: str, ev_id: int) -> bool:
+    """Whether url is the app's request for the sessions of movie ev_id."""
+    parts = urlsplit(url)
+    return (parts.path.endswith("/sesiones")
+            and parse_qs(parts.query).get("evento") == [str(ev_id)])
+
+
 def _extract_sessions(evento: dict, url: str, today: "date | None" = None) -> list[dict]:
     """Turn one Evento (with its Sesiones) into raw showtime rows."""
     today = today or date.today()
@@ -218,8 +228,7 @@ async def _fetch_event(context, sem, sub: str, recinto: int,
         page = await context.new_page()
         try:
             async with page.expect_response(
-                lambda r: f"/{sub}/sesiones?" in r.url
-                          and f"evento={ev_id}" in r.url and r.status == 200,
+                lambda r: _is_sesiones_url(r.url, ev_id) and r.status == 200,
                 timeout=_SESIONES_TIMEOUT_MS,
             ) as info:
                 await page.goto(url, wait_until="commit")

@@ -31,6 +31,7 @@ from cinema_abc import (
     _parse_ficha_date,
     _extract_sessions as abc_extract,
     _events_to_visit as abc_events,
+    _is_sesiones_url as abc_is_sesiones_url,
     _session_lang as abc_session_lang,
 )
 from lys import _parse_sesiones_date as lys_parse_date
@@ -767,6 +768,22 @@ class TestAbcJsonPayload:
         }
         assert abc_events(index) == {1: "A", 3: "C"}
         assert abc_events({}) == {}
+
+    def test_sesiones_url_is_recognised_on_any_host(self):
+        for url in (
+            "https://www.cinesabc.com/lata/sesiones?recinto=2&evento=3642",
+            "https://abcpark.reservaentradas.com/abcpark/sesiones?recinto=2&key=k&evento=3642",
+        ):
+            assert abc_is_sesiones_url(url, 3642), url
+
+    def test_other_requests_are_not_sesiones(self):
+        for url in (
+            "https://www.cinesabc.com/lata/sesiones?recinto=2&evento=36421",  # another movie
+            "https://www.cinesabc.com/lata/sesiones?recinto=2",
+            "https://abcpark.reservaentradas.com/abcpark/index?recinto=2&evento=3642",
+            "https://www.cinesabc.com/e/abcpark/sesiones-de-cine/2/3642",
+        ):
+            assert not abc_is_sesiones_url(url, 3642), url
 
 
 # ─────────────────────────────────────────────
