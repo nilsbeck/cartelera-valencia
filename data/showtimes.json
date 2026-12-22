@@ -4446,6 +4446,85 @@
           "date": "2026-12-31",
           "time": "17:00",
           "url": "https://www.reservaentradas.com/entrada/valencia/cinesmn4/you-can-see-everything-puedes-verlo-todo/95309/?step=2"
+        },
+        {
+          "cinema": "abc_park",
+          "language": "VOSE",
+          "date": "2026-12-25",
+          "time": "16:15",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/you-can-see-everything-puedes-verlo-todo/3581/"
+        },
+        {
+          "cinema": "abc_park",
+          "language": "VOSE",
+          "date": "2026-12-25",
+          "time": "19:30",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/you-can-see-everything-puedes-verlo-todo/3581/"
+        },
+        {
+          "cinema": "abc_park",
+          "language": "VOSE",
+          "date": "2026-12-26",
+          "time": "16:15",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/you-can-see-everything-puedes-verlo-todo/3581/"
+        },
+        {
+          "cinema": "abc_park",
+          "language": "VOSE",
+          "date": "2026-12-26",
+          "time": "19:30",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/you-can-see-everything-puedes-verlo-todo/3581/"
+        },
+        {
+          "cinema": "abc_park",
+          "language": "VOSE",
+          "date": "2026-12-27",
+          "time": "16:15",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/you-can-see-everything-puedes-verlo-todo/3581/"
+        },
+        {
+          "cinema": "abc_park",
+          "language": "VOSE",
+          "date": "2026-12-27",
+          "time": "19:30",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/you-can-see-everything-puedes-verlo-todo/3581/"
+        },
+        {
+          "cinema": "abc_elsaler",
+          "language": "ES",
+          "date": "2026-12-25",
+          "time": "19:00",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcelsaler/you-can-see-everything-puedes-verlo-todo/3581/"
+        },
+        {
+          "cinema": "abc_elsaler",
+          "language": "ES",
+          "date": "2026-12-26",
+          "time": "19:00",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcelsaler/you-can-see-everything-puedes-verlo-todo/3581/"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-969681",
+      "title": "SPIDER-MAN: BRAND NEW DAY",
+      "title_local": "Spider-Man: Brand New Day",
+      "poster": "posters/spider-man-brand-new-day.jpg",
+      "rating": 8.4,
+      "duration": 145,
+      "genres": [
+        "Ciencia ficción",
+        "Acción",
+        "Aventura"
+      ],
+      "trailer_youtube_id": "P3uI5sLosKU",
+      "showtimes": [
+        {
+          "cinema": "abc_granturia",
+          "language": "ES",
+          "date": "2026-12-24",
+          "time": "17:00",
+          "url": "https://www.reservaentradas.com/sesiones/xirivella/abcgranturia/spider-man-brand-new-day/3184/"
         }
       ]
     },
@@ -6169,6 +6248,29 @@
           "date": "2026-12-24",
           "time": "15:30",
           "url": "https://kinepolis.es/movies/detail/38769/HO00006588/0/la-bola-negra-sin-subtitulos"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-8587",
+      "title": "KING",
+      "title_local": "El rey león",
+      "poster": "posters/king.jpg",
+      "rating": 8.2,
+      "duration": 85,
+      "genres": [
+        "Animación",
+        "Familia",
+        "Drama"
+      ],
+      "trailer_youtube_id": "UgjEj5mXLlk",
+      "showtimes": [
+        {
+          "cinema": "abc_granturia",
+          "language": "VOSE",
+          "date": "2026-12-24",
+          "time": "16:15",
+          "url": "https://www.reservaentradas.com/sesiones/xirivella/abcgranturia/king/3669/"
         }
       ]
     },
@@ -12736,6 +12838,69 @@
           "date": "2026-12-28",
           "time": "14:30",
           "url": "https://kinepolis.es/movies/detail/35288/HO00006636/0/jumanji-mundo-abierto"
+        },
+        {
+          "cinema": "abc_park",
+          "language": "ES",
+          "date": "2026-12-25",
+          "time": "17:45",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/jumanji-mundo-abierto/3660/"
+        },
+        {
+          "cinema": "abc_park",
+          "language": "ES",
+          "date": "2026-12-25",
+          "time": "20:10",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/jumanji-mundo-abierto/3660/"
+        },
+        {
+          "cinema": "abc_park",
+          "language": "ES",
+          "date": "2026-12-26",
+          "time": "17:45",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/jumanji-mundo-abierto/3660/"
+        },
+        {
+          "cinema": "abc_park",
+          "language": "ES",
+          "date": "2026-12-26",
+          "time": "20:10",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/jumanji-mundo-abierto/3660/"
+        },
+        {
+          "cinema": "abc_park",
+          "language": "ES",
+          "date": "2026-12-27",
+          "time": "17:45",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/jumanji-mundo-abierto/3660/"
+        },
+        {
+          "cinema": "abc_park",
+          "language": "ES",
+          "date": "2026-12-27",
+          "time": "20:10",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/jumanji-mundo-abierto/3660/"
+        },
+        {
+          "cinema": "abc_elsaler",
+          "language": "ES",
+          "date": "2026-12-25",
+          "time": "18:00",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcelsaler/jumanji-mundo-abierto/3660/"
+        },
+        {
+          "cinema": "abc_elsaler",
+          "language": "ES",
+          "date": "2026-12-26",
+          "time": "18:00",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcelsaler/jumanji-mundo-abierto/3660/"
+        },
+        {
+          "cinema": "abc_elsaler",
+          "language": "ES",
+          "date": "2026-12-27",
+          "time": "18:00",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcelsaler/jumanji-mundo-abierto/3660/"
         }
       ]
     },
@@ -12770,6 +12935,29 @@
       ]
     },
     {
+      "id": "tmdb-313369",
+      "title": "LA LA LAND (10º ANIVERSARIO)",
+      "title_local": "La ciudad de las estrellas (La La Land)",
+      "poster": "posters/la-la-land-10-aniversario.jpg",
+      "rating": 7.9,
+      "duration": 128,
+      "genres": [
+        "Comedia",
+        "Drama",
+        "Romance"
+      ],
+      "trailer_youtube_id": "Zfy4rGzZDes",
+      "showtimes": [
+        {
+          "cinema": "abc_park",
+          "language": "VOSE",
+          "date": "2026-12-23",
+          "time": "20:15",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/la-la-land-10-aniversario/3250/"
+        }
+      ]
+    },
+    {
       "id": "tmdb-1408207",
       "title": "AÑO CERO: EL NACIMIENTO DE CRISTO - Preestreno",
       "title_local": "Año Cero: El Nacimiento De Cristo",
@@ -12792,6 +12980,105 @@
       ]
     },
     {
+      "id": "tmdb-1408207",
+      "title": "AÑO CERO: EL NACIMIENTO DE CRISTO",
+      "title_local": "Año Cero: El Nacimiento De Cristo",
+      "poster": "posters/a-o-cero-el-nacimiento-de-cristo.jpg",
+      "rating": 7.8,
+      "duration": 115,
+      "genres": [
+        "Drama",
+        "Suspense"
+      ],
+      "trailer_youtube_id": "lRF1Etsd4wo",
+      "showtimes": [
+        {
+          "cinema": "abc_park",
+          "language": "ES",
+          "date": "2026-12-25",
+          "time": "16:00",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/ano-cero-el-nacimiento-de-cristo/3662/"
+        },
+        {
+          "cinema": "abc_park",
+          "language": "ES",
+          "date": "2026-12-25",
+          "time": "18:10",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/ano-cero-el-nacimiento-de-cristo/3662/"
+        },
+        {
+          "cinema": "abc_park",
+          "language": "ES",
+          "date": "2026-12-25",
+          "time": "20:20",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/ano-cero-el-nacimiento-de-cristo/3662/"
+        },
+        {
+          "cinema": "abc_park",
+          "language": "VOSE",
+          "date": "2026-12-25",
+          "time": "22:30",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/ano-cero-el-nacimiento-de-cristo/3662/"
+        },
+        {
+          "cinema": "abc_park",
+          "language": "ES",
+          "date": "2026-12-26",
+          "time": "16:00",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/ano-cero-el-nacimiento-de-cristo/3662/"
+        },
+        {
+          "cinema": "abc_park",
+          "language": "ES",
+          "date": "2026-12-26",
+          "time": "18:10",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/ano-cero-el-nacimiento-de-cristo/3662/"
+        },
+        {
+          "cinema": "abc_park",
+          "language": "ES",
+          "date": "2026-12-26",
+          "time": "20:20",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/ano-cero-el-nacimiento-de-cristo/3662/"
+        },
+        {
+          "cinema": "abc_park",
+          "language": "VOSE",
+          "date": "2026-12-26",
+          "time": "22:30",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/ano-cero-el-nacimiento-de-cristo/3662/"
+        },
+        {
+          "cinema": "abc_park",
+          "language": "ES",
+          "date": "2026-12-27",
+          "time": "16:00",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/ano-cero-el-nacimiento-de-cristo/3662/"
+        },
+        {
+          "cinema": "abc_park",
+          "language": "ES",
+          "date": "2026-12-27",
+          "time": "18:10",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/ano-cero-el-nacimiento-de-cristo/3662/"
+        },
+        {
+          "cinema": "abc_park",
+          "language": "ES",
+          "date": "2026-12-27",
+          "time": "20:20",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/ano-cero-el-nacimiento-de-cristo/3662/"
+        },
+        {
+          "cinema": "abc_park",
+          "language": "ES",
+          "date": "2026-12-27",
+          "time": "22:30",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/ano-cero-el-nacimiento-de-cristo/3662/"
+        }
+      ]
+    },
+    {
       "id": "tmdb-1381071",
       "title": "GODZILLA MINUS ZERO",
       "title_local": "Godzilla Minus Zero",
@@ -12809,6 +13096,13 @@
           "cinema": "abc_park",
           "language": "VOSE",
           "date": "2026-12-22",
+          "time": "11:45",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/godzilla-minus-zero/3534/"
+        },
+        {
+          "cinema": "abc_park",
+          "language": "VOSE",
+          "date": "2026-12-23",
           "time": "11:45",
           "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/godzilla-minus-zero/3534/"
         }
@@ -46711,6 +47005,36 @@
           "date": "2027-01-17",
           "time": "12:00",
           "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/cine-familiar-asterix-el-reino-de-nubia/68831/?step=2"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-1300926",
+      "title": "ANGRY BIRDS 3: LA PELÍCULA - PREESTRENO",
+      "title_local": "Angry Birds 3: La Pelicula",
+      "poster": "posters/angry-birds-3-la-pelicula-preestreno.jpg",
+      "rating": 6.0,
+      "duration": 96,
+      "genres": [
+        "Aventura",
+        "Animación",
+        "Comedia"
+      ],
+      "trailer_youtube_id": "FjYzudbOzlY",
+      "showtimes": [
+        {
+          "cinema": "abc_elsaler",
+          "language": "ES",
+          "date": "2026-12-26",
+          "time": "18:00",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcelsaler/angry-birds-3-la-pelicula---preestreno/3672/"
+        },
+        {
+          "cinema": "abc_elsaler",
+          "language": "ES",
+          "date": "2026-12-27",
+          "time": "18:00",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcelsaler/angry-birds-3-la-pelicula---preestreno/3672/"
         }
       ]
     },
@@ -82866,6 +83190,13 @@
           "date": "2026-12-23",
           "time": "11:45",
           "url": "https://tickets.ocinepremiumaqua.es/?nocap=1#/DetallPelicula/10900"
+        },
+        {
+          "cinema": "abc_elsaler",
+          "language": "ES",
+          "date": "2026-12-25",
+          "time": "17:50",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcelsaler/hechizo-bienvenidos-a-hexe/3577/"
         }
       ]
     },
@@ -100377,25 +100708,118 @@
           "date": "2026-12-23",
           "time": "11:15",
           "url": "https://tickets.ocinepremiumaqua.es/?nocap=1#/DetallPelicula/10902"
-        }
-      ]
-    },
-    {
-      "id": "local-cita-a-ciegas-con-el-cine",
-      "title": "CITA A CIEGAS CON EL CINE",
-      "title_local": "CITA A CIEGAS CON EL CINE",
-      "poster": null,
-      "rating": null,
-      "duration": null,
-      "genres": [],
-      "trailer_youtube_id": null,
-      "showtimes": [
+        },
         {
-          "cinema": "lys",
+          "cinema": "abc_park",
+          "language": "ES",
+          "date": "2026-12-23",
+          "time": "18:30",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/vengadores-doomsday/3397/"
+        },
+        {
+          "cinema": "abc_park",
+          "language": "ES",
+          "date": "2026-12-23",
+          "time": "21:30",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/vengadores-doomsday/3397/"
+        },
+        {
+          "cinema": "abc_elsaler",
+          "language": "ES",
+          "date": "2026-12-24",
+          "time": "17:00",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcelsaler/vengadores-doomsday/3397/"
+        },
+        {
+          "cinema": "abc_elsaler",
+          "language": "ES",
+          "date": "2026-12-25",
+          "time": "16:15",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcelsaler/vengadores-doomsday/3397/"
+        },
+        {
+          "cinema": "abc_elsaler",
+          "language": "ES",
+          "date": "2026-12-25",
+          "time": "17:45",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcelsaler/vengadores-doomsday/3397/"
+        },
+        {
+          "cinema": "abc_elsaler",
+          "language": "ES",
+          "date": "2026-12-25",
+          "time": "19:15",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcelsaler/vengadores-doomsday/3397/"
+        },
+        {
+          "cinema": "abc_elsaler",
           "language": "VOSE",
-          "date": "2026-12-22",
-          "time": "19:30",
-          "url": "https://www.reservaentradas.com/entrada/valencia/cineslys/cita-a-ciegas-con-el-cine/392010/?step=2"
+          "date": "2026-12-25",
+          "time": "20:00",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcelsaler/vengadores-doomsday/3397/"
+        },
+        {
+          "cinema": "abc_elsaler",
+          "language": "ES",
+          "date": "2026-12-25",
+          "time": "22:15",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcelsaler/vengadores-doomsday/3397/"
+        },
+        {
+          "cinema": "abc_elsaler",
+          "language": "ES",
+          "date": "2026-12-26",
+          "time": "16:15",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcelsaler/vengadores-doomsday/3397/"
+        },
+        {
+          "cinema": "abc_elsaler",
+          "language": "ES",
+          "date": "2026-12-26",
+          "time": "17:45",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcelsaler/vengadores-doomsday/3397/"
+        },
+        {
+          "cinema": "abc_elsaler",
+          "language": "ES",
+          "date": "2026-12-26",
+          "time": "19:15",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcelsaler/vengadores-doomsday/3397/"
+        },
+        {
+          "cinema": "abc_elsaler",
+          "language": "VOSE",
+          "date": "2026-12-26",
+          "time": "20:00",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcelsaler/vengadores-doomsday/3397/"
+        },
+        {
+          "cinema": "abc_elsaler",
+          "language": "ES",
+          "date": "2026-12-26",
+          "time": "22:15",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcelsaler/vengadores-doomsday/3397/"
+        },
+        {
+          "cinema": "abc_elsaler",
+          "language": "ES",
+          "date": "2026-12-27",
+          "time": "16:15",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcelsaler/vengadores-doomsday/3397/"
+        },
+        {
+          "cinema": "abc_elsaler",
+          "language": "ES",
+          "date": "2026-12-27",
+          "time": "19:15",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcelsaler/vengadores-doomsday/3397/"
+        },
+        {
+          "cinema": "abc_elsaler",
+          "language": "ES",
+          "date": "2026-12-27",
+          "time": "22:15",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcelsaler/vengadores-doomsday/3397/"
         }
       ]
     },
@@ -100415,6 +100839,25 @@
           "date": "2026-12-27",
           "time": "18:00",
           "url": "https://kinepolis.es/movies/detail/39081/HO00006692/0/raul-anton-yo-fui-al-cine-en-la-egb"
+        }
+      ]
+    },
+    {
+      "id": "local-cita-a-ciegas-con-el-cine",
+      "title": "CITA A CIEGAS CON EL CINE",
+      "title_local": "CITA A CIEGAS CON EL CINE",
+      "poster": null,
+      "rating": null,
+      "duration": null,
+      "genres": [],
+      "trailer_youtube_id": null,
+      "showtimes": [
+        {
+          "cinema": "lys",
+          "language": "VOSE",
+          "date": "2026-12-22",
+          "time": "19:30",
+          "url": "https://www.reservaentradas.com/entrada/valencia/cineslys/cita-a-ciegas-con-el-cine/392010/?step=2"
         }
       ]
     },
@@ -101116,6 +101559,20 @@
           "date": "2026-12-22",
           "time": "20:30",
           "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/un-lobo-entre-los-cisnes/3667/"
+        },
+        {
+          "cinema": "abc_park",
+          "language": "VOSE",
+          "date": "2026-12-23",
+          "time": "22:45",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/un-lobo-entre-los-cisnes/3667/"
+        },
+        {
+          "cinema": "abc_park",
+          "language": "VOSE",
+          "date": "2026-12-24",
+          "time": "16:00",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/un-lobo-entre-los-cisnes/3667/"
         }
       ]
     },
@@ -101237,6 +101694,252 @@
       ]
     },
     {
+      "id": "tmdb-1495052",
+      "title": "EL SECRETO DEL PARK - 23/12",
+      "title_local": "Sira y el secreto del parque",
+      "poster": null,
+      "rating": null,
+      "duration": null,
+      "genres": [
+        "Animación",
+        "Aventura",
+        "Fantasía"
+      ],
+      "trailer_youtube_id": null,
+      "showtimes": [
+        {
+          "cinema": "abc_park",
+          "language": "VOSE",
+          "date": "2026-12-23",
+          "time": "20:00",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/el-secreto-del-park---23-12/3673/"
+        }
+      ]
+    },
+    {
+      "id": "local-love-actually-2003-35mm",
+      "title": "LOVE ACTUALLY (2003) - 35MM",
+      "title_local": "LOVE ACTUALLY (2003) - 35MM",
+      "poster": null,
+      "rating": null,
+      "duration": null,
+      "genres": [],
+      "trailer_youtube_id": null,
+      "showtimes": [
+        {
+          "cinema": "abc_park",
+          "language": "VOSE",
+          "date": "2026-12-26",
+          "time": "20:00",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/love-actually-2003---35mm/3681/"
+        },
+        {
+          "cinema": "abc_park",
+          "language": "VOSE",
+          "date": "2026-12-27",
+          "time": "18:00",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/love-actually-2003---35mm/3681/"
+        }
+      ]
+    },
+    {
+      "id": "local-club-rosebud-ruega-por-nosotras",
+      "title": "CLUB ROSEBUD: RUEGA POR NOSOTRAS",
+      "title_local": "CLUB ROSEBUD: RUEGA POR NOSOTRAS",
+      "poster": null,
+      "rating": null,
+      "duration": null,
+      "genres": [],
+      "trailer_youtube_id": null,
+      "showtimes": [
+        {
+          "cinema": "abc_park",
+          "language": "ES",
+          "date": "2026-12-28",
+          "time": "16:30",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/club-rosebud-ruega-por-nosotras/3665/"
+        }
+      ]
+    },
+    {
+      "id": "local-intocable-2011-wilder-cinema",
+      "title": "INTOCABLE (2011) - WILDER CINEMA",
+      "title_local": "INTOCABLE (2011) - WILDER CINEMA",
+      "poster": null,
+      "rating": null,
+      "duration": null,
+      "genres": [],
+      "trailer_youtube_id": null,
+      "showtimes": [
+        {
+          "cinema": "abc_park",
+          "language": "VOSE",
+          "date": "2026-12-29",
+          "time": "20:00",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/intocable-2011---wilder-cinema/3618/"
+        }
+      ]
+    },
+    {
+      "id": "local-mi-vecino-totoro-1988-wilder-cinema",
+      "title": "MI VECINO TOTORO (1988) -  WILDER CINEMA",
+      "title_local": "MI VECINO TOTORO (1988) -  WILDER CINEMA",
+      "poster": null,
+      "rating": null,
+      "duration": null,
+      "genres": [],
+      "trailer_youtube_id": null,
+      "showtimes": [
+        {
+          "cinema": "abc_park",
+          "language": "VOSE",
+          "date": "2027-01-07",
+          "time": "20:00",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/mi-vecino-totoro-1988---wilder-cinema/3674/"
+        }
+      ]
+    },
+    {
+      "id": "local-rocco-y-sus-hermanos-1960-wilder-cinema",
+      "title": "ROCCO Y SUS HERMANOS (1960) - WILDER CINEMA",
+      "title_local": "ROCCO Y SUS HERMANOS (1960) - WILDER CINEMA",
+      "poster": null,
+      "rating": null,
+      "duration": null,
+      "genres": [],
+      "trailer_youtube_id": null,
+      "showtimes": [
+        {
+          "cinema": "abc_park",
+          "language": "VOSE",
+          "date": "2027-01-12",
+          "time": "20:00",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/rocco-y-sus-hermanos-1960---wilder-cinema/3675/"
+        }
+      ]
+    },
+    {
+      "id": "local-atrapado-en-el-tiempo-1993-wilder-cinema",
+      "title": "ATRAPADO EN EL TIEMPO (1993) - WILDER CINEMA",
+      "title_local": "ATRAPADO EN EL TIEMPO (1993) - WILDER CINEMA",
+      "poster": null,
+      "rating": null,
+      "duration": null,
+      "genres": [],
+      "trailer_youtube_id": null,
+      "showtimes": [
+        {
+          "cinema": "abc_park",
+          "language": "VOSE",
+          "date": "2027-01-14",
+          "time": "18:30",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/atrapado-en-el-tiempo-1993---wilder-cinema/3676/"
+        }
+      ]
+    },
+    {
+      "id": "local-la-dama-de-shanghai-1947-wilder-cinema",
+      "title": "LA DAMA DE SHANGHÁI (1947) - WILDER CINEMA",
+      "title_local": "LA DAMA DE SHANGHÁI (1947) - WILDER CINEMA",
+      "poster": null,
+      "rating": null,
+      "duration": null,
+      "genres": [],
+      "trailer_youtube_id": null,
+      "showtimes": [
+        {
+          "cinema": "abc_park",
+          "language": "VOSE",
+          "date": "2027-01-19",
+          "time": "18:30",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/la-dama-de-shanghai-1947---wilder-cinema/3677/"
+        }
+      ]
+    },
+    {
+      "id": "local-parasitos-2019-wilder-cinema",
+      "title": "PARÁSITOS (2019) - WILDER CINEMA",
+      "title_local": "PARÁSITOS (2019) - WILDER CINEMA",
+      "poster": null,
+      "rating": null,
+      "duration": null,
+      "genres": [],
+      "trailer_youtube_id": null,
+      "showtimes": [
+        {
+          "cinema": "abc_park",
+          "language": "VOSE",
+          "date": "2027-01-21",
+          "time": "20:00",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/parasitos-2019---wilder-cinema/3678/"
+        }
+      ]
+    },
+    {
+      "id": "local-el-espiritu-de-la-colmena-1973-wilder-cinema",
+      "title": "EL ESPÍRITU DE LA COLMENA (1973) - WILDER CINEMA",
+      "title_local": "EL ESPÍRITU DE LA COLMENA (1973) - WILDER CINEMA",
+      "poster": null,
+      "rating": null,
+      "duration": null,
+      "genres": [],
+      "trailer_youtube_id": null,
+      "showtimes": [
+        {
+          "cinema": "abc_park",
+          "language": "ES",
+          "date": "2027-01-26",
+          "time": "18:30",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/el-espiritu-de-la-colmena-1973---wilder-cinema/3679/"
+        }
+      ]
+    },
+    {
+      "id": "local-leaving-las-vegas-1995-wilder-cinema",
+      "title": "LEAVING LAS VEGAS (1995) - WILDER CINEMA",
+      "title_local": "LEAVING LAS VEGAS (1995) - WILDER CINEMA",
+      "poster": null,
+      "rating": null,
+      "duration": null,
+      "genres": [],
+      "trailer_youtube_id": null,
+      "showtimes": [
+        {
+          "cinema": "abc_park",
+          "language": "VOSE",
+          "date": "2027-01-28",
+          "time": "20:00",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/leaving-las-vegas-1995---wilder-cinema/3680/"
+        }
+      ]
+    },
+    {
+      "id": "local-ballet-la-bayadere-ballet-opera-de-paris-26-27",
+      "title": "BALLET LA BAYADÈRE - Ballet Ópera de París 26/27",
+      "title_local": "BALLET LA BAYADÈRE - Ballet Ópera de París 26/27",
+      "poster": null,
+      "rating": null,
+      "duration": null,
+      "genres": [],
+      "trailer_youtube_id": null,
+      "showtimes": [
+        {
+          "cinema": "abc_park",
+          "language": "ES",
+          "date": "2027-01-31",
+          "time": "16:00",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/ballet-la-bayadere---ballet-opera-de-paris-26-27/3253/"
+        },
+        {
+          "cinema": "abc_park",
+          "language": "ES",
+          "date": "2027-02-04",
+          "time": "19:00",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/ballet-la-bayadere---ballet-opera-de-paris-26-27/3253/"
+        }
+      ]
+    },
+    {
       "id": "local-the-holiday-20-aniversario-by-frolik-run",
       "title": "THE HOLIDAY (20 ANIVERSARIO) by Frolik Run",
       "title_local": "THE HOLIDAY (20 ANIVERSARIO) by Frolik Run",
@@ -101252,64 +101955,6 @@
           "date": "2026-12-22",
           "time": "21:30",
           "url": "https://www.reservaentradas.com/sesiones/valencia/abcelsaler/the-holiday-20-aniversario-by-frolik-run/3666/"
-        }
-      ]
-    },
-    {
-      "id": "tmdb-1277047",
-      "title": "EL CHICO AL BORDE DEL MUNDO",
-      "title_local": "El Chico al Borde del Mundo",
-      "poster": "posters/el-chico-al-borde-del-mundo.jpg",
-      "rating": null,
-      "duration": 93,
-      "genres": [
-        "Animación",
-        "Familia",
-        "Fantasía"
-      ],
-      "trailer_youtube_id": "v-ysFdZzI8U",
-      "showtimes": [
-        {
-          "cinema": "abc_granturia",
-          "language": "ES",
-          "date": "2026-12-18",
-          "time": "16:15",
-          "url": "https://www.reservaentradas.com/sesiones/xirivella/abcgranturia/el-chico-al-borde-del-mundo/3668/"
-        },
-        {
-          "cinema": "abc_granturia",
-          "language": "ES",
-          "date": "2026-12-19",
-          "time": "16:15",
-          "url": "https://www.reservaentradas.com/sesiones/xirivella/abcgranturia/el-chico-al-borde-del-mundo/3668/"
-        },
-        {
-          "cinema": "abc_granturia",
-          "language": "ES",
-          "date": "2026-12-20",
-          "time": "16:15",
-          "url": "https://www.reservaentradas.com/sesiones/xirivella/abcgranturia/el-chico-al-borde-del-mundo/3668/"
-        },
-        {
-          "cinema": "abc_granturia",
-          "language": "ES",
-          "date": "2026-12-21",
-          "time": "16:15",
-          "url": "https://www.reservaentradas.com/sesiones/xirivella/abcgranturia/el-chico-al-borde-del-mundo/3668/"
-        },
-        {
-          "cinema": "abc_granturia",
-          "language": "ES",
-          "date": "2026-12-22",
-          "time": "16:15",
-          "url": "https://www.reservaentradas.com/sesiones/xirivella/abcgranturia/el-chico-al-borde-del-mundo/3668/"
-        },
-        {
-          "cinema": "abc_granturia",
-          "language": "ES",
-          "date": "2026-12-23",
-          "time": "16:15",
-          "url": "https://www.reservaentradas.com/sesiones/xirivella/abcgranturia/el-chico-al-borde-del-mundo/3668/"
         }
       ]
     },
@@ -101891,6 +102536,64 @@
           "date": "2026-12-17",
           "time": "17:00",
           "url": "https://www.reservaentradas.com/sesiones/valencia/abcelsaler/momonsters-pelicula-de-navidad/3627/"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-1277047",
+      "title": "EL CHICO AL BORDE DEL MUNDO",
+      "title_local": "El Chico al Borde del Mundo",
+      "poster": "posters/el-chico-al-borde-del-mundo.jpg",
+      "rating": null,
+      "duration": 93,
+      "genres": [
+        "Animación",
+        "Familia",
+        "Fantasía"
+      ],
+      "trailer_youtube_id": "v-ysFdZzI8U",
+      "showtimes": [
+        {
+          "cinema": "abc_granturia",
+          "language": "ES",
+          "date": "2026-12-18",
+          "time": "16:15",
+          "url": "https://www.reservaentradas.com/sesiones/xirivella/abcgranturia/el-chico-al-borde-del-mundo/3668/"
+        },
+        {
+          "cinema": "abc_granturia",
+          "language": "ES",
+          "date": "2026-12-19",
+          "time": "16:15",
+          "url": "https://www.reservaentradas.com/sesiones/xirivella/abcgranturia/el-chico-al-borde-del-mundo/3668/"
+        },
+        {
+          "cinema": "abc_granturia",
+          "language": "ES",
+          "date": "2026-12-20",
+          "time": "16:15",
+          "url": "https://www.reservaentradas.com/sesiones/xirivella/abcgranturia/el-chico-al-borde-del-mundo/3668/"
+        },
+        {
+          "cinema": "abc_granturia",
+          "language": "ES",
+          "date": "2026-12-21",
+          "time": "16:15",
+          "url": "https://www.reservaentradas.com/sesiones/xirivella/abcgranturia/el-chico-al-borde-del-mundo/3668/"
+        },
+        {
+          "cinema": "abc_granturia",
+          "language": "ES",
+          "date": "2026-12-22",
+          "time": "16:15",
+          "url": "https://www.reservaentradas.com/sesiones/xirivella/abcgranturia/el-chico-al-borde-del-mundo/3668/"
+        },
+        {
+          "cinema": "abc_granturia",
+          "language": "ES",
+          "date": "2026-12-23",
+          "time": "16:15",
+          "url": "https://www.reservaentradas.com/sesiones/xirivella/abcgranturia/el-chico-al-borde-del-mundo/3668/"
         }
       ]
     }
