@@ -91,6 +91,8 @@ def _detect_language_texts(texts: list) -> str:
     for text in texts:
         if text.startswith("Idioma:"):
             idioma = text.split(":", 1)[1].strip().lower()
+            # Drop notes in brackets: "Castellano (doblada)" → "castellano"
+            idioma = re.sub(r"\s*\([^)]*\)", "", idioma).strip()
         elif text.startswith("Subtítulos:"):
             subtitulos = text.split(":", 1)[1].strip().lower()
     if subtitulos and subtitulos not in ("", "no"):
