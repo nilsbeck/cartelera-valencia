@@ -21,7 +21,7 @@ _after_scrape = pytest.mark.skipif(
 # Make scraper modules importable
 sys.path.insert(0, str(Path(__file__).parent.parent))
 
-from run import normalize_lang, normalize_title_key, slugify, merge_showtimes, build_movie_index, validate_per_cinema_per_day
+from run import normalize_lang, normalize_title_key, slugify, merge_showtimes, build_movie_index, movies_only_at_failed_cinemas, validate_per_cinema_per_day
 from babel import _parse_date as babel_parse_date, _detect_language as babel_detect_lang
 from cinestudio_dor import _parse_date_range, _parse_times, _detect_language as dor_detect_lang
 from kinepolis import _detect_language as kine_detect_lang, _extract_json_array
@@ -183,6 +183,45 @@ class TestMergeShowtimes:
         new = [{"cinema": "babel", "language": "VO", "date": "2026-04-22", "time": "18:00", "url": "#"}]
         result = merge_showtimes(self.BASE, new)
         assert len(result) == 3
+
+
+# ─────────────────────────────────────────────
+# movies_only_at_failed_cinemas
+# ─────────────────────────────────────────────
+
+class TestMoviesOnlyAtFailedCinemas:
+    TODAY = date(2026, 12, 31)
+
+    @staticmethod
+    def _index(*showtimes):
+        return {"king": {"id": 1, "title": "KING", "poster": "posters/king.jpg", "showtimes": [
+            {"cinema": c, "language": "ES", "date": d, "time": "18:00", "url": "#"}
+            for c, d in showtimes
+        ]}}
+
+    def _kept(self, index, scraped=(), failed=("abc_granturia",)):
+        return movies_only_at_failed_cinemas(index, set(scraped), set(failed), self.TODAY)
+
+    def test_keeps_movie_of_failed_cinema(self):
+        index = self._index(("abc_granturia", "2026-12-31"), ("abc_granturia", "2027-01-02"))
+        assert self._kept(index) == [index["king"]]
+
+    def test_drops_past_sessions_and_other_cinemas(self):
+        index = self._index(("abc_granturia", "2026-12-30"), ("abc_granturia", "2027-01-01"),
+                            ("abc_park", "2027-01-01"))
+        [movie] = self._kept(index)
+        assert [(s["cinema"], s["date"]) for s in movie["showtimes"]] == [("abc_granturia", "2027-01-01")]
+        assert len(index["king"]["showtimes"]) == 3  # input untouched
+
+    def test_nothing_kept_when_only_past_sessions(self):
+        assert self._kept(self._index(("abc_granturia", "2026-12-30"))) == []
+
+    def test_nothing_kept_when_cinema_answered(self):
+        assert self._kept(self._index(("abc_granturia", "2027-01-01")), failed=()) == []
+
+    def test_scraped_movie_not_duplicated(self):
+        index = self._index(("abc_granturia", "2027-01-01"))
+        assert self._kept(index, scraped=["king"]) == []
 
 
 # ─────────────────────────────────────────────

@@ -152,6 +152,27 @@ def merge_showtimes(existing: list, new: list) -> list:
     return result
 
 
+def movies_only_at_failed_cinemas(movie_index: dict, scraped_keys, failed: "set[str]",
+                                  today: "date | None" = None) -> list[dict]:
+    """Known movies nobody listed this run, but that a failed cinema was showing.
+
+    The final list is built from this run's rows, so a movie showing only at a
+    cinema whose scraper failed would vanish from the site although we still
+    know its upcoming sessions. Keep those sessions, and only those: the other
+    cinemas answered and no longer list the movie.
+    """
+    today_iso = (today or date.today()).isoformat()
+    kept = []
+    for key, movie in movie_index.items():
+        if key in scraped_keys:
+            continue
+        showtimes = [s for s in movie.get("showtimes", [])
+                     if s["cinema"] in failed and s["date"] >= today_iso]
+        if showtimes:
+            kept.append({**movie, "showtimes": showtimes})
+    return kept
+
+
 def unpack_scrape_result(raw) -> "tuple[list[dict], list[str], str | None]":
     """Scrapers return rows, (rows, diags) or (rows, diags, warning)."""
     if not isinstance(raw, tuple):
@@ -304,6 +325,9 @@ def run():
             }
 
         final_movies.append(movie)
+
+    final_movies.extend(movies_only_at_failed_cinemas(
+        movie_index, by_title, {cid for cid, _ in scraper_errors}))
 
     # Sort by rating desc, unrated last
     final_movies.sort(
