@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T07:00:00Z",
+  "updated_at": "2027-01-02T07:00:00Z",
   "movies": [
     {
       "id": "tmdb-1855050",
@@ -9400,6 +9400,29 @@
           "date": "2027-01-07",
           "time": "20:35",
           "url": "https://www.reservaentradas.com/entrada/valencia/cineslys/wild-horse-nine/392660/?step=2"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-149871",
+      "title": "El cuento de la princesa Kaguya",
+      "title_local": "El cuento de la princesa Kaguya",
+      "poster": "posters/el-cuento-de-la-princesa-kaguya.jpg",
+      "rating": 8.1,
+      "duration": 137,
+      "genres": [
+        "Animación",
+        "Drama",
+        "Fantasía"
+      ],
+      "trailer_youtube_id": "iPm7HfO3mis",
+      "showtimes": [
+        {
+          "cinema": "yelmo",
+          "language": "VOSE",
+          "date": "2027-01-08",
+          "time": "19:15",
+          "url": "https://cineyelmo.com/es"
         }
       ]
     },
@@ -19339,6 +19362,76 @@
           "date": "2027-01-09",
           "time": "20:30",
           "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/licantropo/3697/"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2027-01-08",
+          "time": "17:45",
+          "url": "https://kinepolis.es/movies/detail/36588/HO00006644/0/licantropo"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2027-01-08",
+          "time": "20:45",
+          "url": "https://kinepolis.es/movies/detail/36588/HO00006644/0/licantropo"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "VO",
+          "date": "2027-01-08",
+          "time": "16:15",
+          "url": "https://kinepolis.es/movies/detail/36588/HO00006645/0/licantropo"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "VO",
+          "date": "2027-01-08",
+          "time": "19:15",
+          "url": "https://kinepolis.es/movies/detail/36588/HO00006645/0/licantropo"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "ES",
+          "date": "2027-01-08",
+          "time": "17:30",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "ES",
+          "date": "2027-01-08",
+          "time": "20:00",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "ES",
+          "date": "2027-01-08",
+          "time": "22:30",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "VOSE",
+          "date": "2027-01-08",
+          "time": "16:30",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "VOSE",
+          "date": "2027-01-08",
+          "time": "19:00",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "VOSE",
+          "date": "2027-01-08",
+          "time": "21:30",
+          "url": "https://cineyelmo.com/es"
         }
       ]
     },
@@ -19586,6 +19679,20 @@
           "cinema": "dor",
           "language": "ES",
           "date": "2027-01-07",
+          "time": "22:15",
+          "url": "https://www.reservaentradas.com/cine/valencia/cinestudiodor"
+        },
+        {
+          "cinema": "dor",
+          "language": "ES",
+          "date": "2027-01-08",
+          "time": "18:15",
+          "url": "https://www.reservaentradas.com/cine/valencia/cinestudiodor"
+        },
+        {
+          "cinema": "dor",
+          "language": "ES",
+          "date": "2027-01-08",
           "time": "22:15",
           "url": "https://www.reservaentradas.com/cine/valencia/cinestudiodor"
         }
@@ -31305,658 +31412,6 @@
       ]
     },
     {
-      "id": "tmdb-1532610",
-      "title": "Ink. El escándalo es noticia",
-      "title_local": "Ink. El escándalo es noticia",
-      "poster": "posters/ink-el-escandalo-es-noticia.jpg",
-      "rating": 6.3,
-      "duration": 116,
-      "genres": [
-        "Historia",
-        "Drama"
-      ],
-      "trailer_youtube_id": "-IK_cCkRqfU",
-      "showtimes": [
-        {
-          "cinema": "kinepolis",
-          "language": "VO",
-          "date": "2027-01-02",
-          "time": "21:00",
-          "url": "https://kinepolis.es/movies/detail/38901/HO00006898/0/ink-el-escandalo-es-noticia"
-        },
-        {
-          "cinema": "kinepolis",
-          "language": "ES",
-          "date": "2027-01-02",
-          "time": "18:30",
-          "url": "https://kinepolis.es/movies/detail/38901/HO00006897/0/ink-el-escandalo-es-noticia"
-        },
-        {
-          "cinema": "kinepolis",
-          "language": "ES",
-          "date": "2027-01-03",
-          "time": "18:30",
-          "url": "https://kinepolis.es/movies/detail/38901/HO00006897/0/ink-el-escandalo-es-noticia"
-        },
-        {
-          "cinema": "kinepolis",
-          "language": "VO",
-          "date": "2027-01-03",
-          "time": "21:00",
-          "url": "https://kinepolis.es/movies/detail/38901/HO00006898/0/ink-el-escandalo-es-noticia"
-        },
-        {
-          "cinema": "kinepolis",
-          "language": "ES",
-          "date": "2027-01-01",
-          "time": "19:30",
-          "url": "https://kinepolis.es/movies/detail/38901/HO00006897/0/ink-el-escandalo-es-noticia"
-        },
-        {
-          "cinema": "kinepolis",
-          "language": "VO",
-          "date": "2027-01-01",
-          "time": "21:10",
-          "url": "https://kinepolis.es/movies/detail/38901/HO00006898/0/ink-el-escandalo-es-noticia"
-        },
-        {
-          "cinema": "kinepolis",
-          "language": "ES",
-          "date": "2027-01-04",
-          "time": "16:30",
-          "url": "https://kinepolis.es/movies/detail/38901/HO00006897/0/ink-el-escandalo-es-noticia"
-        },
-        {
-          "cinema": "kinepolis",
-          "language": "VO",
-          "date": "2027-01-04",
-          "time": "19:30",
-          "url": "https://kinepolis.es/movies/detail/38901/HO00006898/0/ink-el-escandalo-es-noticia"
-        },
-        {
-          "cinema": "kinepolis",
-          "language": "ES",
-          "date": "2027-01-05",
-          "time": "15:00",
-          "url": "https://kinepolis.es/movies/detail/38901/HO00006897/0/ink-el-escandalo-es-noticia"
-        },
-        {
-          "cinema": "kinepolis",
-          "language": "VO",
-          "date": "2027-01-05",
-          "time": "17:40",
-          "url": "https://kinepolis.es/movies/detail/38901/HO00006898/0/ink-el-escandalo-es-noticia"
-        },
-        {
-          "cinema": "yelmo",
-          "language": "ES",
-          "date": "2027-01-01",
-          "time": "17:20",
-          "url": "https://cineyelmo.com/es"
-        },
-        {
-          "cinema": "yelmo",
-          "language": "ES",
-          "date": "2027-01-01",
-          "time": "22:10",
-          "url": "https://cineyelmo.com/es"
-        },
-        {
-          "cinema": "yelmo",
-          "language": "VOSE",
-          "date": "2027-01-01",
-          "time": "19:40",
-          "url": "https://cineyelmo.com/es"
-        },
-        {
-          "cinema": "yelmo",
-          "language": "ES",
-          "date": "2027-01-02",
-          "time": "16:50",
-          "url": "https://cineyelmo.com/es"
-        },
-        {
-          "cinema": "yelmo",
-          "language": "ES",
-          "date": "2027-01-02",
-          "time": "22:00",
-          "url": "https://cineyelmo.com/es"
-        },
-        {
-          "cinema": "yelmo",
-          "language": "VOSE",
-          "date": "2027-01-02",
-          "time": "19:25",
-          "url": "https://cineyelmo.com/es"
-        },
-        {
-          "cinema": "yelmo",
-          "language": "ES",
-          "date": "2027-01-03",
-          "time": "16:50",
-          "url": "https://cineyelmo.com/es"
-        },
-        {
-          "cinema": "yelmo",
-          "language": "ES",
-          "date": "2027-01-03",
-          "time": "22:00",
-          "url": "https://cineyelmo.com/es"
-        },
-        {
-          "cinema": "yelmo",
-          "language": "VOSE",
-          "date": "2027-01-03",
-          "time": "19:25",
-          "url": "https://cineyelmo.com/es"
-        },
-        {
-          "cinema": "yelmo",
-          "language": "ES",
-          "date": "2027-01-04",
-          "time": "16:50",
-          "url": "https://cineyelmo.com/es"
-        },
-        {
-          "cinema": "yelmo",
-          "language": "ES",
-          "date": "2027-01-04",
-          "time": "22:00",
-          "url": "https://cineyelmo.com/es"
-        },
-        {
-          "cinema": "yelmo",
-          "language": "VOSE",
-          "date": "2027-01-04",
-          "time": "19:25",
-          "url": "https://cineyelmo.com/es"
-        },
-        {
-          "cinema": "yelmo",
-          "language": "ES",
-          "date": "2027-01-05",
-          "time": "16:50",
-          "url": "https://cineyelmo.com/es"
-        },
-        {
-          "cinema": "yelmo",
-          "language": "ES",
-          "date": "2027-01-05",
-          "time": "22:00",
-          "url": "https://cineyelmo.com/es"
-        },
-        {
-          "cinema": "yelmo",
-          "language": "VOSE",
-          "date": "2027-01-05",
-          "time": "19:25",
-          "url": "https://cineyelmo.com/es"
-        },
-        {
-          "cinema": "abc_park",
-          "language": "ES",
-          "date": "2027-01-01",
-          "time": "20:15",
-          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/ink-el-escandalo-es-noticia/3689/"
-        },
-        {
-          "cinema": "abc_park",
-          "language": "VOSE",
-          "date": "2027-01-02",
-          "time": "20:15",
-          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/ink-el-escandalo-es-noticia/3689/"
-        },
-        {
-          "cinema": "abc_park",
-          "language": "ES",
-          "date": "2027-01-03",
-          "time": "20:15",
-          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/ink-el-escandalo-es-noticia/3689/"
-        },
-        {
-          "cinema": "abc_park",
-          "language": "VOSE",
-          "date": "2027-01-04",
-          "time": "20:15",
-          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/ink-el-escandalo-es-noticia/3689/"
-        },
-        {
-          "cinema": "abc_park",
-          "language": "ES",
-          "date": "2027-01-05",
-          "time": "22:30",
-          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/ink-el-escandalo-es-noticia/3689/"
-        },
-        {
-          "cinema": "abc_park",
-          "language": "ES",
-          "date": "2027-01-06",
-          "time": "20:15",
-          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/ink-el-escandalo-es-noticia/3689/"
-        },
-        {
-          "cinema": "abc_park",
-          "language": "VOSE",
-          "date": "2027-01-07",
-          "time": "22:10",
-          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/ink-el-escandalo-es-noticia/3689/"
-        },
-        {
-          "cinema": "abc_elsaler",
-          "language": "ES",
-          "date": "2027-01-01",
-          "time": "16:00",
-          "url": "https://www.reservaentradas.com/sesiones/valencia/abcelsaler/ink-el-escandalo-es-noticia/3689/"
-        },
-        {
-          "cinema": "abc_elsaler",
-          "language": "ES",
-          "date": "2027-01-01",
-          "time": "22:45",
-          "url": "https://www.reservaentradas.com/sesiones/valencia/abcelsaler/ink-el-escandalo-es-noticia/3689/"
-        },
-        {
-          "cinema": "abc_elsaler",
-          "language": "ES",
-          "date": "2027-01-02",
-          "time": "16:00",
-          "url": "https://www.reservaentradas.com/sesiones/valencia/abcelsaler/ink-el-escandalo-es-noticia/3689/"
-        },
-        {
-          "cinema": "abc_elsaler",
-          "language": "ES",
-          "date": "2027-01-02",
-          "time": "22:45",
-          "url": "https://www.reservaentradas.com/sesiones/valencia/abcelsaler/ink-el-escandalo-es-noticia/3689/"
-        },
-        {
-          "cinema": "abc_elsaler",
-          "language": "ES",
-          "date": "2027-01-03",
-          "time": "16:00",
-          "url": "https://www.reservaentradas.com/sesiones/valencia/abcelsaler/ink-el-escandalo-es-noticia/3689/"
-        },
-        {
-          "cinema": "abc_elsaler",
-          "language": "ES",
-          "date": "2027-01-03",
-          "time": "22:45",
-          "url": "https://www.reservaentradas.com/sesiones/valencia/abcelsaler/ink-el-escandalo-es-noticia/3689/"
-        },
-        {
-          "cinema": "abc_elsaler",
-          "language": "ES",
-          "date": "2027-01-04",
-          "time": "16:00",
-          "url": "https://www.reservaentradas.com/sesiones/valencia/abcelsaler/ink-el-escandalo-es-noticia/3689/"
-        },
-        {
-          "cinema": "abc_elsaler",
-          "language": "ES",
-          "date": "2027-01-04",
-          "time": "22:45",
-          "url": "https://www.reservaentradas.com/sesiones/valencia/abcelsaler/ink-el-escandalo-es-noticia/3689/"
-        },
-        {
-          "cinema": "abc_elsaler",
-          "language": "ES",
-          "date": "2027-01-05",
-          "time": "16:00",
-          "url": "https://www.reservaentradas.com/sesiones/valencia/abcelsaler/ink-el-escandalo-es-noticia/3689/"
-        },
-        {
-          "cinema": "abc_elsaler",
-          "language": "ES",
-          "date": "2027-01-05",
-          "time": "22:45",
-          "url": "https://www.reservaentradas.com/sesiones/valencia/abcelsaler/ink-el-escandalo-es-noticia/3689/"
-        },
-        {
-          "cinema": "abc_elsaler",
-          "language": "ES",
-          "date": "2027-01-06",
-          "time": "16:00",
-          "url": "https://www.reservaentradas.com/sesiones/valencia/abcelsaler/ink-el-escandalo-es-noticia/3689/"
-        },
-        {
-          "cinema": "abc_elsaler",
-          "language": "ES",
-          "date": "2027-01-06",
-          "time": "22:45",
-          "url": "https://www.reservaentradas.com/sesiones/valencia/abcelsaler/ink-el-escandalo-es-noticia/3689/"
-        },
-        {
-          "cinema": "abc_elsaler",
-          "language": "ES",
-          "date": "2027-01-07",
-          "time": "16:00",
-          "url": "https://www.reservaentradas.com/sesiones/valencia/abcelsaler/ink-el-escandalo-es-noticia/3689/"
-        },
-        {
-          "cinema": "abc_elsaler",
-          "language": "ES",
-          "date": "2027-01-07",
-          "time": "22:45",
-          "url": "https://www.reservaentradas.com/sesiones/valencia/abcelsaler/ink-el-escandalo-es-noticia/3689/"
-        },
-        {
-          "cinema": "abc_granturia",
-          "language": "ES",
-          "date": "2027-01-01",
-          "time": "20:30",
-          "url": "https://www.reservaentradas.com/sesiones/xirivella/abcgranturia/ink-el-escandalo-es-noticia/3689/"
-        },
-        {
-          "cinema": "abc_granturia",
-          "language": "ES",
-          "date": "2027-01-02",
-          "time": "20:30",
-          "url": "https://www.reservaentradas.com/sesiones/xirivella/abcgranturia/ink-el-escandalo-es-noticia/3689/"
-        },
-        {
-          "cinema": "abc_granturia",
-          "language": "ES",
-          "date": "2027-01-03",
-          "time": "20:30",
-          "url": "https://www.reservaentradas.com/sesiones/xirivella/abcgranturia/ink-el-escandalo-es-noticia/3689/"
-        },
-        {
-          "cinema": "abc_granturia",
-          "language": "ES",
-          "date": "2027-01-04",
-          "time": "20:30",
-          "url": "https://www.reservaentradas.com/sesiones/xirivella/abcgranturia/ink-el-escandalo-es-noticia/3689/"
-        },
-        {
-          "cinema": "abc_granturia",
-          "language": "ES",
-          "date": "2027-01-05",
-          "time": "20:30",
-          "url": "https://www.reservaentradas.com/sesiones/xirivella/abcgranturia/ink-el-escandalo-es-noticia/3689/"
-        },
-        {
-          "cinema": "abc_granturia",
-          "language": "ES",
-          "date": "2027-01-06",
-          "time": "20:30",
-          "url": "https://www.reservaentradas.com/sesiones/xirivella/abcgranturia/ink-el-escandalo-es-noticia/3689/"
-        },
-        {
-          "cinema": "abc_granturia",
-          "language": "ES",
-          "date": "2027-01-07",
-          "time": "20:30",
-          "url": "https://www.reservaentradas.com/sesiones/xirivella/abcgranturia/ink-el-escandalo-es-noticia/3689/"
-        },
-        {
-          "cinema": "babel",
-          "language": "VOSE",
-          "date": "2027-01-01",
-          "time": "16:00",
-          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/ink-el-escandalo-es-noticia/69104/?step=2"
-        },
-        {
-          "cinema": "babel",
-          "language": "VOSE",
-          "date": "2027-01-01",
-          "time": "18:00",
-          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/ink-el-escandalo-es-noticia/69118/?step=2"
-        },
-        {
-          "cinema": "babel",
-          "language": "VOSE",
-          "date": "2027-01-01",
-          "time": "22:20",
-          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/ink-el-escandalo-es-noticia/69117/?step=2"
-        },
-        {
-          "cinema": "babel",
-          "language": "VOSE",
-          "date": "2027-01-02",
-          "time": "16:00",
-          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/ink-el-escandalo-es-noticia/69129/?step=2"
-        },
-        {
-          "cinema": "babel",
-          "language": "VOSE",
-          "date": "2027-01-02",
-          "time": "18:00",
-          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/ink-el-escandalo-es-noticia/69143/?step=2"
-        },
-        {
-          "cinema": "babel",
-          "language": "VOSE",
-          "date": "2027-01-02",
-          "time": "22:20",
-          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/ink-el-escandalo-es-noticia/69142/?step=2"
-        },
-        {
-          "cinema": "babel",
-          "language": "VOSE",
-          "date": "2027-01-03",
-          "time": "16:00",
-          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/ink-el-escandalo-es-noticia/69146/?step=2"
-        },
-        {
-          "cinema": "babel",
-          "language": "VOSE",
-          "date": "2027-01-03",
-          "time": "18:15",
-          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/ink-el-escandalo-es-noticia/69154/?step=2"
-        },
-        {
-          "cinema": "babel",
-          "language": "VOSE",
-          "date": "2027-01-03",
-          "time": "22:20",
-          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/ink-el-escandalo-es-noticia/69159/?step=2"
-        },
-        {
-          "cinema": "babel",
-          "language": "VOSE",
-          "date": "2027-01-04",
-          "time": "16:00",
-          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/ink-el-escandalo-es-noticia/69163/?step=2"
-        },
-        {
-          "cinema": "babel",
-          "language": "VOSE",
-          "date": "2027-01-04",
-          "time": "18:00",
-          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/ink-el-escandalo-es-noticia/69177/?step=2"
-        },
-        {
-          "cinema": "babel",
-          "language": "VOSE",
-          "date": "2027-01-04",
-          "time": "22:20",
-          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/ink-el-escandalo-es-noticia/69175/?step=2"
-        },
-        {
-          "cinema": "babel",
-          "language": "VOSE",
-          "date": "2027-01-05",
-          "time": "16:00",
-          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/ink-el-escandalo-es-noticia/69180/?step=2"
-        },
-        {
-          "cinema": "babel",
-          "language": "VOSE",
-          "date": "2027-01-05",
-          "time": "18:15",
-          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/ink-el-escandalo-es-noticia/69188/?step=2"
-        },
-        {
-          "cinema": "babel",
-          "language": "VOSE",
-          "date": "2027-01-05",
-          "time": "22:20",
-          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/ink-el-escandalo-es-noticia/69193/?step=2"
-        },
-        {
-          "cinema": "babel",
-          "language": "VOSE",
-          "date": "2027-01-06",
-          "time": "16:00",
-          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/ink-el-escandalo-es-noticia/69197/?step=2"
-        },
-        {
-          "cinema": "babel",
-          "language": "VOSE",
-          "date": "2027-01-06",
-          "time": "18:00",
-          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/ink-el-escandalo-es-noticia/69211/?step=2"
-        },
-        {
-          "cinema": "babel",
-          "language": "VOSE",
-          "date": "2027-01-06",
-          "time": "22:20",
-          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/ink-el-escandalo-es-noticia/69210/?step=2"
-        },
-        {
-          "cinema": "babel",
-          "language": "VOSE",
-          "date": "2027-01-07",
-          "time": "16:00",
-          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/ink-el-escandalo-es-noticia/69229/?step=2"
-        },
-        {
-          "cinema": "babel",
-          "language": "VOSE",
-          "date": "2027-01-07",
-          "time": "18:10",
-          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/ink-el-escandalo-es-noticia/69230/?step=2"
-        },
-        {
-          "cinema": "babel",
-          "language": "VOSE",
-          "date": "2027-01-07",
-          "time": "22:20",
-          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/ink-el-escandalo-es-noticia/69214/?step=2"
-        },
-        {
-          "cinema": "kinepolis",
-          "language": "VO",
-          "date": "2027-01-06",
-          "time": "19:30",
-          "url": "https://kinepolis.es/movies/detail/38901/HO00006898/0/ink-el-escandalo-es-noticia"
-        },
-        {
-          "cinema": "kinepolis",
-          "language": "ES",
-          "date": "2027-01-06",
-          "time": "16:30",
-          "url": "https://kinepolis.es/movies/detail/38901/HO00006897/0/ink-el-escandalo-es-noticia"
-        },
-        {
-          "cinema": "yelmo",
-          "language": "ES",
-          "date": "2027-01-06",
-          "time": "16:50",
-          "url": "https://cineyelmo.com/es"
-        },
-        {
-          "cinema": "yelmo",
-          "language": "ES",
-          "date": "2027-01-06",
-          "time": "22:00",
-          "url": "https://cineyelmo.com/es"
-        },
-        {
-          "cinema": "yelmo",
-          "language": "VOSE",
-          "date": "2027-01-06",
-          "time": "19:25",
-          "url": "https://cineyelmo.com/es"
-        },
-        {
-          "cinema": "mn4",
-          "language": "ES",
-          "date": "2027-01-01",
-          "time": "22:40",
-          "url": "https://www.reservaentradas.com/entrada/valencia/cinesmn4/ink-el-escandalo-es-noticia/95360/?step=2"
-        },
-        {
-          "cinema": "mn4",
-          "language": "ES",
-          "date": "2027-01-02",
-          "time": "22:40",
-          "url": "https://www.reservaentradas.com/entrada/valencia/cinesmn4/ink-el-escandalo-es-noticia/95361/?step=2"
-        },
-        {
-          "cinema": "mn4",
-          "language": "ES",
-          "date": "2027-01-03",
-          "time": "22:40",
-          "url": "https://www.reservaentradas.com/entrada/valencia/cinesmn4/ink-el-escandalo-es-noticia/95362/?step=2"
-        },
-        {
-          "cinema": "mn4",
-          "language": "ES",
-          "date": "2027-01-04",
-          "time": "22:40",
-          "url": "https://www.reservaentradas.com/entrada/valencia/cinesmn4/ink-el-escandalo-es-noticia/95363/?step=2"
-        },
-        {
-          "cinema": "mn4",
-          "language": "ES",
-          "date": "2027-01-05",
-          "time": "22:40",
-          "url": "https://www.reservaentradas.com/entrada/valencia/cinesmn4/ink-el-escandalo-es-noticia/95364/?step=2"
-        },
-        {
-          "cinema": "mn4",
-          "language": "ES",
-          "date": "2027-01-06",
-          "time": "22:40",
-          "url": "https://www.reservaentradas.com/entrada/valencia/cinesmn4/ink-el-escandalo-es-noticia/95365/?step=2"
-        },
-        {
-          "cinema": "mn4",
-          "language": "ES",
-          "date": "2027-01-07",
-          "time": "22:40",
-          "url": "https://www.reservaentradas.com/entrada/valencia/cinesmn4/ink-el-escandalo-es-noticia/95366/?step=2"
-        },
-        {
-          "cinema": "kinepolis",
-          "language": "VO",
-          "date": "2027-01-07",
-          "time": "18:10",
-          "url": "https://kinepolis.es/movies/detail/38901/HO00006898/0/ink-el-escandalo-es-noticia"
-        },
-        {
-          "cinema": "kinepolis",
-          "language": "ES",
-          "date": "2027-01-07",
-          "time": "15:20",
-          "url": "https://kinepolis.es/movies/detail/38901/HO00006897/0/ink-el-escandalo-es-noticia"
-        },
-        {
-          "cinema": "yelmo",
-          "language": "ES",
-          "date": "2027-01-07",
-          "time": "16:50",
-          "url": "https://cineyelmo.com/es"
-        },
-        {
-          "cinema": "yelmo",
-          "language": "ES",
-          "date": "2027-01-07",
-          "time": "22:00",
-          "url": "https://cineyelmo.com/es"
-        },
-        {
-          "cinema": "yelmo",
-          "language": "VOSE",
-          "date": "2027-01-07",
-          "time": "19:25",
-          "url": "https://cineyelmo.com/es"
-        }
-      ]
-    },
-    {
       "id": "tmdb-11248",
       "title": "Fatherland",
       "title_local": "Patria",
@@ -34139,6 +33594,658 @@
           "date": "2027-01-07",
           "time": "22:25",
           "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/fatherland/69224/?step=2"
+        }
+      ]
+    },
+    {
+      "id": "tmdb-1532610",
+      "title": "Ink. El escándalo es noticia",
+      "title_local": "Ink. El escándalo es noticia",
+      "poster": "posters/ink-el-escandalo-es-noticia.jpg",
+      "rating": 6.3,
+      "duration": 116,
+      "genres": [
+        "Historia",
+        "Drama"
+      ],
+      "trailer_youtube_id": "-IK_cCkRqfU",
+      "showtimes": [
+        {
+          "cinema": "kinepolis",
+          "language": "VO",
+          "date": "2027-01-02",
+          "time": "21:00",
+          "url": "https://kinepolis.es/movies/detail/38901/HO00006898/0/ink-el-escandalo-es-noticia"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2027-01-02",
+          "time": "18:30",
+          "url": "https://kinepolis.es/movies/detail/38901/HO00006897/0/ink-el-escandalo-es-noticia"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2027-01-03",
+          "time": "18:30",
+          "url": "https://kinepolis.es/movies/detail/38901/HO00006897/0/ink-el-escandalo-es-noticia"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "VO",
+          "date": "2027-01-03",
+          "time": "21:00",
+          "url": "https://kinepolis.es/movies/detail/38901/HO00006898/0/ink-el-escandalo-es-noticia"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2027-01-01",
+          "time": "19:30",
+          "url": "https://kinepolis.es/movies/detail/38901/HO00006897/0/ink-el-escandalo-es-noticia"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "VO",
+          "date": "2027-01-01",
+          "time": "21:10",
+          "url": "https://kinepolis.es/movies/detail/38901/HO00006898/0/ink-el-escandalo-es-noticia"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2027-01-04",
+          "time": "16:30",
+          "url": "https://kinepolis.es/movies/detail/38901/HO00006897/0/ink-el-escandalo-es-noticia"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "VO",
+          "date": "2027-01-04",
+          "time": "19:30",
+          "url": "https://kinepolis.es/movies/detail/38901/HO00006898/0/ink-el-escandalo-es-noticia"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2027-01-05",
+          "time": "15:00",
+          "url": "https://kinepolis.es/movies/detail/38901/HO00006897/0/ink-el-escandalo-es-noticia"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "VO",
+          "date": "2027-01-05",
+          "time": "17:40",
+          "url": "https://kinepolis.es/movies/detail/38901/HO00006898/0/ink-el-escandalo-es-noticia"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "ES",
+          "date": "2027-01-01",
+          "time": "17:20",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "ES",
+          "date": "2027-01-01",
+          "time": "22:10",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "VOSE",
+          "date": "2027-01-01",
+          "time": "19:40",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "ES",
+          "date": "2027-01-02",
+          "time": "16:50",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "ES",
+          "date": "2027-01-02",
+          "time": "22:00",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "VOSE",
+          "date": "2027-01-02",
+          "time": "19:25",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "ES",
+          "date": "2027-01-03",
+          "time": "16:50",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "ES",
+          "date": "2027-01-03",
+          "time": "22:00",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "VOSE",
+          "date": "2027-01-03",
+          "time": "19:25",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "ES",
+          "date": "2027-01-04",
+          "time": "16:50",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "ES",
+          "date": "2027-01-04",
+          "time": "22:00",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "VOSE",
+          "date": "2027-01-04",
+          "time": "19:25",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "ES",
+          "date": "2027-01-05",
+          "time": "16:50",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "ES",
+          "date": "2027-01-05",
+          "time": "22:00",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "VOSE",
+          "date": "2027-01-05",
+          "time": "19:25",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "abc_park",
+          "language": "ES",
+          "date": "2027-01-01",
+          "time": "20:15",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/ink-el-escandalo-es-noticia/3689/"
+        },
+        {
+          "cinema": "abc_park",
+          "language": "VOSE",
+          "date": "2027-01-02",
+          "time": "20:15",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/ink-el-escandalo-es-noticia/3689/"
+        },
+        {
+          "cinema": "abc_park",
+          "language": "ES",
+          "date": "2027-01-03",
+          "time": "20:15",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/ink-el-escandalo-es-noticia/3689/"
+        },
+        {
+          "cinema": "abc_park",
+          "language": "VOSE",
+          "date": "2027-01-04",
+          "time": "20:15",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/ink-el-escandalo-es-noticia/3689/"
+        },
+        {
+          "cinema": "abc_park",
+          "language": "ES",
+          "date": "2027-01-05",
+          "time": "22:30",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/ink-el-escandalo-es-noticia/3689/"
+        },
+        {
+          "cinema": "abc_park",
+          "language": "ES",
+          "date": "2027-01-06",
+          "time": "20:15",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/ink-el-escandalo-es-noticia/3689/"
+        },
+        {
+          "cinema": "abc_park",
+          "language": "VOSE",
+          "date": "2027-01-07",
+          "time": "22:10",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/ink-el-escandalo-es-noticia/3689/"
+        },
+        {
+          "cinema": "abc_elsaler",
+          "language": "ES",
+          "date": "2027-01-01",
+          "time": "16:00",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcelsaler/ink-el-escandalo-es-noticia/3689/"
+        },
+        {
+          "cinema": "abc_elsaler",
+          "language": "ES",
+          "date": "2027-01-01",
+          "time": "22:45",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcelsaler/ink-el-escandalo-es-noticia/3689/"
+        },
+        {
+          "cinema": "abc_elsaler",
+          "language": "ES",
+          "date": "2027-01-02",
+          "time": "16:00",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcelsaler/ink-el-escandalo-es-noticia/3689/"
+        },
+        {
+          "cinema": "abc_elsaler",
+          "language": "ES",
+          "date": "2027-01-02",
+          "time": "22:45",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcelsaler/ink-el-escandalo-es-noticia/3689/"
+        },
+        {
+          "cinema": "abc_elsaler",
+          "language": "ES",
+          "date": "2027-01-03",
+          "time": "16:00",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcelsaler/ink-el-escandalo-es-noticia/3689/"
+        },
+        {
+          "cinema": "abc_elsaler",
+          "language": "ES",
+          "date": "2027-01-03",
+          "time": "22:45",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcelsaler/ink-el-escandalo-es-noticia/3689/"
+        },
+        {
+          "cinema": "abc_elsaler",
+          "language": "ES",
+          "date": "2027-01-04",
+          "time": "16:00",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcelsaler/ink-el-escandalo-es-noticia/3689/"
+        },
+        {
+          "cinema": "abc_elsaler",
+          "language": "ES",
+          "date": "2027-01-04",
+          "time": "22:45",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcelsaler/ink-el-escandalo-es-noticia/3689/"
+        },
+        {
+          "cinema": "abc_elsaler",
+          "language": "ES",
+          "date": "2027-01-05",
+          "time": "16:00",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcelsaler/ink-el-escandalo-es-noticia/3689/"
+        },
+        {
+          "cinema": "abc_elsaler",
+          "language": "ES",
+          "date": "2027-01-05",
+          "time": "22:45",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcelsaler/ink-el-escandalo-es-noticia/3689/"
+        },
+        {
+          "cinema": "abc_elsaler",
+          "language": "ES",
+          "date": "2027-01-06",
+          "time": "16:00",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcelsaler/ink-el-escandalo-es-noticia/3689/"
+        },
+        {
+          "cinema": "abc_elsaler",
+          "language": "ES",
+          "date": "2027-01-06",
+          "time": "22:45",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcelsaler/ink-el-escandalo-es-noticia/3689/"
+        },
+        {
+          "cinema": "abc_elsaler",
+          "language": "ES",
+          "date": "2027-01-07",
+          "time": "16:00",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcelsaler/ink-el-escandalo-es-noticia/3689/"
+        },
+        {
+          "cinema": "abc_elsaler",
+          "language": "ES",
+          "date": "2027-01-07",
+          "time": "22:45",
+          "url": "https://www.reservaentradas.com/sesiones/valencia/abcelsaler/ink-el-escandalo-es-noticia/3689/"
+        },
+        {
+          "cinema": "abc_granturia",
+          "language": "ES",
+          "date": "2027-01-01",
+          "time": "20:30",
+          "url": "https://www.reservaentradas.com/sesiones/xirivella/abcgranturia/ink-el-escandalo-es-noticia/3689/"
+        },
+        {
+          "cinema": "abc_granturia",
+          "language": "ES",
+          "date": "2027-01-02",
+          "time": "20:30",
+          "url": "https://www.reservaentradas.com/sesiones/xirivella/abcgranturia/ink-el-escandalo-es-noticia/3689/"
+        },
+        {
+          "cinema": "abc_granturia",
+          "language": "ES",
+          "date": "2027-01-03",
+          "time": "20:30",
+          "url": "https://www.reservaentradas.com/sesiones/xirivella/abcgranturia/ink-el-escandalo-es-noticia/3689/"
+        },
+        {
+          "cinema": "abc_granturia",
+          "language": "ES",
+          "date": "2027-01-04",
+          "time": "20:30",
+          "url": "https://www.reservaentradas.com/sesiones/xirivella/abcgranturia/ink-el-escandalo-es-noticia/3689/"
+        },
+        {
+          "cinema": "abc_granturia",
+          "language": "ES",
+          "date": "2027-01-05",
+          "time": "20:30",
+          "url": "https://www.reservaentradas.com/sesiones/xirivella/abcgranturia/ink-el-escandalo-es-noticia/3689/"
+        },
+        {
+          "cinema": "abc_granturia",
+          "language": "ES",
+          "date": "2027-01-06",
+          "time": "20:30",
+          "url": "https://www.reservaentradas.com/sesiones/xirivella/abcgranturia/ink-el-escandalo-es-noticia/3689/"
+        },
+        {
+          "cinema": "abc_granturia",
+          "language": "ES",
+          "date": "2027-01-07",
+          "time": "20:30",
+          "url": "https://www.reservaentradas.com/sesiones/xirivella/abcgranturia/ink-el-escandalo-es-noticia/3689/"
+        },
+        {
+          "cinema": "babel",
+          "language": "VOSE",
+          "date": "2027-01-01",
+          "time": "16:00",
+          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/ink-el-escandalo-es-noticia/69104/?step=2"
+        },
+        {
+          "cinema": "babel",
+          "language": "VOSE",
+          "date": "2027-01-01",
+          "time": "18:00",
+          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/ink-el-escandalo-es-noticia/69118/?step=2"
+        },
+        {
+          "cinema": "babel",
+          "language": "VOSE",
+          "date": "2027-01-01",
+          "time": "22:20",
+          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/ink-el-escandalo-es-noticia/69117/?step=2"
+        },
+        {
+          "cinema": "babel",
+          "language": "VOSE",
+          "date": "2027-01-02",
+          "time": "16:00",
+          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/ink-el-escandalo-es-noticia/69129/?step=2"
+        },
+        {
+          "cinema": "babel",
+          "language": "VOSE",
+          "date": "2027-01-02",
+          "time": "18:00",
+          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/ink-el-escandalo-es-noticia/69143/?step=2"
+        },
+        {
+          "cinema": "babel",
+          "language": "VOSE",
+          "date": "2027-01-02",
+          "time": "22:20",
+          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/ink-el-escandalo-es-noticia/69142/?step=2"
+        },
+        {
+          "cinema": "babel",
+          "language": "VOSE",
+          "date": "2027-01-03",
+          "time": "16:00",
+          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/ink-el-escandalo-es-noticia/69146/?step=2"
+        },
+        {
+          "cinema": "babel",
+          "language": "VOSE",
+          "date": "2027-01-03",
+          "time": "18:15",
+          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/ink-el-escandalo-es-noticia/69154/?step=2"
+        },
+        {
+          "cinema": "babel",
+          "language": "VOSE",
+          "date": "2027-01-03",
+          "time": "22:20",
+          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/ink-el-escandalo-es-noticia/69159/?step=2"
+        },
+        {
+          "cinema": "babel",
+          "language": "VOSE",
+          "date": "2027-01-04",
+          "time": "16:00",
+          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/ink-el-escandalo-es-noticia/69163/?step=2"
+        },
+        {
+          "cinema": "babel",
+          "language": "VOSE",
+          "date": "2027-01-04",
+          "time": "18:00",
+          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/ink-el-escandalo-es-noticia/69177/?step=2"
+        },
+        {
+          "cinema": "babel",
+          "language": "VOSE",
+          "date": "2027-01-04",
+          "time": "22:20",
+          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/ink-el-escandalo-es-noticia/69175/?step=2"
+        },
+        {
+          "cinema": "babel",
+          "language": "VOSE",
+          "date": "2027-01-05",
+          "time": "16:00",
+          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/ink-el-escandalo-es-noticia/69180/?step=2"
+        },
+        {
+          "cinema": "babel",
+          "language": "VOSE",
+          "date": "2027-01-05",
+          "time": "18:15",
+          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/ink-el-escandalo-es-noticia/69188/?step=2"
+        },
+        {
+          "cinema": "babel",
+          "language": "VOSE",
+          "date": "2027-01-05",
+          "time": "22:20",
+          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/ink-el-escandalo-es-noticia/69193/?step=2"
+        },
+        {
+          "cinema": "babel",
+          "language": "VOSE",
+          "date": "2027-01-06",
+          "time": "16:00",
+          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/ink-el-escandalo-es-noticia/69197/?step=2"
+        },
+        {
+          "cinema": "babel",
+          "language": "VOSE",
+          "date": "2027-01-06",
+          "time": "18:00",
+          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/ink-el-escandalo-es-noticia/69211/?step=2"
+        },
+        {
+          "cinema": "babel",
+          "language": "VOSE",
+          "date": "2027-01-06",
+          "time": "22:20",
+          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/ink-el-escandalo-es-noticia/69210/?step=2"
+        },
+        {
+          "cinema": "babel",
+          "language": "VOSE",
+          "date": "2027-01-07",
+          "time": "16:00",
+          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/ink-el-escandalo-es-noticia/69229/?step=2"
+        },
+        {
+          "cinema": "babel",
+          "language": "VOSE",
+          "date": "2027-01-07",
+          "time": "18:10",
+          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/ink-el-escandalo-es-noticia/69230/?step=2"
+        },
+        {
+          "cinema": "babel",
+          "language": "VOSE",
+          "date": "2027-01-07",
+          "time": "22:20",
+          "url": "https://www.reservaentradas.com/entrada/valencia/cinesbabel/ink-el-escandalo-es-noticia/69214/?step=2"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "VO",
+          "date": "2027-01-06",
+          "time": "19:30",
+          "url": "https://kinepolis.es/movies/detail/38901/HO00006898/0/ink-el-escandalo-es-noticia"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2027-01-06",
+          "time": "16:30",
+          "url": "https://kinepolis.es/movies/detail/38901/HO00006897/0/ink-el-escandalo-es-noticia"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "ES",
+          "date": "2027-01-06",
+          "time": "16:50",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "ES",
+          "date": "2027-01-06",
+          "time": "22:00",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "VOSE",
+          "date": "2027-01-06",
+          "time": "19:25",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "mn4",
+          "language": "ES",
+          "date": "2027-01-01",
+          "time": "22:40",
+          "url": "https://www.reservaentradas.com/entrada/valencia/cinesmn4/ink-el-escandalo-es-noticia/95360/?step=2"
+        },
+        {
+          "cinema": "mn4",
+          "language": "ES",
+          "date": "2027-01-02",
+          "time": "22:40",
+          "url": "https://www.reservaentradas.com/entrada/valencia/cinesmn4/ink-el-escandalo-es-noticia/95361/?step=2"
+        },
+        {
+          "cinema": "mn4",
+          "language": "ES",
+          "date": "2027-01-03",
+          "time": "22:40",
+          "url": "https://www.reservaentradas.com/entrada/valencia/cinesmn4/ink-el-escandalo-es-noticia/95362/?step=2"
+        },
+        {
+          "cinema": "mn4",
+          "language": "ES",
+          "date": "2027-01-04",
+          "time": "22:40",
+          "url": "https://www.reservaentradas.com/entrada/valencia/cinesmn4/ink-el-escandalo-es-noticia/95363/?step=2"
+        },
+        {
+          "cinema": "mn4",
+          "language": "ES",
+          "date": "2027-01-05",
+          "time": "22:40",
+          "url": "https://www.reservaentradas.com/entrada/valencia/cinesmn4/ink-el-escandalo-es-noticia/95364/?step=2"
+        },
+        {
+          "cinema": "mn4",
+          "language": "ES",
+          "date": "2027-01-06",
+          "time": "22:40",
+          "url": "https://www.reservaentradas.com/entrada/valencia/cinesmn4/ink-el-escandalo-es-noticia/95365/?step=2"
+        },
+        {
+          "cinema": "mn4",
+          "language": "ES",
+          "date": "2027-01-07",
+          "time": "22:40",
+          "url": "https://www.reservaentradas.com/entrada/valencia/cinesmn4/ink-el-escandalo-es-noticia/95366/?step=2"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "VO",
+          "date": "2027-01-07",
+          "time": "18:10",
+          "url": "https://kinepolis.es/movies/detail/38901/HO00006898/0/ink-el-escandalo-es-noticia"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2027-01-07",
+          "time": "15:20",
+          "url": "https://kinepolis.es/movies/detail/38901/HO00006897/0/ink-el-escandalo-es-noticia"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "ES",
+          "date": "2027-01-07",
+          "time": "16:50",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "ES",
+          "date": "2027-01-07",
+          "time": "22:00",
+          "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "yelmo",
+          "language": "VOSE",
+          "date": "2027-01-07",
+          "time": "19:25",
+          "url": "https://cineyelmo.com/es"
         }
       ]
     },
@@ -61421,6 +61528,20 @@
           "cinema": "dor",
           "language": "ES",
           "date": "2027-01-07",
+          "time": "20:30",
+          "url": "https://www.reservaentradas.com/cine/valencia/cinestudiodor"
+        },
+        {
+          "cinema": "dor",
+          "language": "ES",
+          "date": "2027-01-08",
+          "time": "16:30",
+          "url": "https://www.reservaentradas.com/cine/valencia/cinestudiodor"
+        },
+        {
+          "cinema": "dor",
+          "language": "ES",
+          "date": "2027-01-08",
           "time": "20:30",
           "url": "https://www.reservaentradas.com/cine/valencia/cinestudiodor"
         }
@@ -97189,6 +97310,13 @@
           "date": "2027-01-07",
           "time": "19:15",
           "url": "https://cineyelmo.com/es"
+        },
+        {
+          "cinema": "kinepolis",
+          "language": "ES",
+          "date": "2027-01-02",
+          "time": "21:00",
+          "url": "https://kinepolis.es/movies/detail/34235/HO00006559/0/los-juegos-del-hambre-amanecer-en-la-cosecha"
         }
       ]
     },
@@ -118674,6 +118802,25 @@
           "date": "2027-01-07",
           "time": "16:25",
           "url": "https://www.reservaentradas.com/sesiones/valencia/abcpark/ruega-por-nosotras/3532/"
+        }
+      ]
+    },
+    {
+      "id": "local-simon-boccanegra-teatro-real-26-27",
+      "title": "SIMON BOCCANEGRA - Teatro real 26-27",
+      "title_local": "SIMON BOCCANEGRA - Teatro real 26-27",
+      "poster": null,
+      "rating": null,
+      "duration": null,
+      "genres": [],
+      "trailer_youtube_id": null,
+      "showtimes": [
+        {
+          "cinema": "yelmo",
+          "language": "VOSE",
+          "date": "2027-01-08",
+          "time": "19:20",
+          "url": "https://cineyelmo.com/es"
         }
       ]
     },
